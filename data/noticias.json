@@ -1,20 +1,202 @@
 {
   "fecha": "2026-11-30",
-  "hora": "01:43",
-  "total": 46,
+  "hora": "10:49",
+  "total": 41,
   "noticias": [
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "categoria": "politica",
+      "fuente": "https://www.diariodecuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Buscan a un cubano y otros cuatro migrantes tras escapar de un centro de detención migratoria en Trinidad y Tobago",
-      "resumen": "",
+      "titulo": "El régimen cubano recibe una mala noticia con el resultado de las elecciones en España",
+      "resumen": "La victoria del Partido Popular en las elecciones de España y la probable formación de gobierno con Vox permiten augurar la pérdida de un aliado para La Habana en la UE, según pronunciamientos previos de ambos partidos.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-11-30-u1-e208933-s27061-nid346974-buscan-cubano-otros-cuatro-migrantes-tras-escapar",
+      "enlace_original": "https://diariodecuba.com/cuba/1796031404_70073.html",
       "destacada": true,
-      "tema": "buscan",
-      "fecha": "Mon, 30 Nov 2026 01:35:56 +0100",
+      "tema": "régimen",
+      "fecha": "Mon, 30 Nov 2026 10:36:44 +0100",
       "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El cineasta cubano-salvadoreño Jorge Dalton triunfa en el Festival Ícaro de Guatemala",
+      "resumen": "Su obra ‘El día que los mapas cambiaron de color’ obtiene el premio al mejor cortometraje documental centroamericano",
+      "imagen_url": "https://static.14ymedio.com/clip/9f63ba26-75a5-4a1a-8418-88a888ad1842_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cultura/cineasta-cubano-salvadoreno-jorge-dalton_1_1133868.html",
+      "destacada": true,
+      "tema": "cineasta",
+      "fecha": "Mon, 30 Nov 2026 09:40:05 +0000",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Conocido Youtuber de Miami rompe escandalosamente con varias de las campañas de mentiras contra Cuba",
+      "resumen": "Guerrero Cubano con su verdad al desnudo",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126389-conocido-youtuber-de-miami-rompe-escandalosamente-con-varias-de-las-campanas-de-mentiras-contra-cuba.jpg?t=1796027419",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261130/126389/126389-conocido-youtuber-de-miami-rompe-escandalosamente-con-varias-de-las-campanas-de-mentiras-contra-cuba",
+      "destacada": true,
+      "tema": "conocido",
+      "fecha": "Mon, 30 Nov 26 09:30:00 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Why Is It So Hard to Get Medical Aid to Cuba?",
+      "resumen": "Belly of The Beast Cuba",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126388-why-is-it-so-hard-to-get-medical-aid-to-cuba.jpg?t=1796027360",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261130/126388/126388-why-is-it-so-hard-to-get-medical-aid-to-cuba",
+      "destacada": true,
+      "tema": "medical",
+      "fecha": "Mon, 30 Nov 26 09:29:00 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Lo que dijeron en Miami. A reclamarle a ellos",
+      "resumen": "CUBA No Es Miami",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126387-lo-que-dijeron-en-miami-a-reclamarle-a-ellos.jpg?t=1796027326",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261130/126387/126387-lo-que-dijeron-en-miami-a-reclamarle-a-ellos",
+      "destacada": true,
+      "tema": "dijeron",
+      "fecha": "Mon, 30 Nov 26 09:28:00 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Masones alemanes denuncian robo por parte de los mismos que juzgaron las autoridades cubanas",
+      "resumen": "Guerrero Cubano con su verdad al desnudo",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126386-masones-alemanes-denuncian-robo-por-parte-de-los-mismos-que-juzgaron-las-autoridades-cubanas.jpg?t=1796027275",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261130/126386/126386-masones-alemanes-denuncian-robo-por-parte-de-los-mismos-que-juzgaron-las-autoridades-cubanas",
+      "destacada": false,
+      "tema": "masones",
+      "fecha": "Mon, 30 Nov 26 09:27:00 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Concentración frente a la Embajada de Cuba en Madrid por el Día de los Derechos Humanos, pisoteados en la Isla por el bloqueo de EE. UU.: 10 de diciembre",
+      "resumen": "Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126385-concentracion-frente-a-la-embajada-de-cuba-en-madrid-por-el-dia-de-los-derechos-humanos-pisoteados-en-la-isla-por-el-bloqueo-de-ee-uu-10-de-diciembre.jpg?t=1796026273",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261130/126385/126385-concentracion-frente-a-la-embajada-de-cuba-en-madrid-por-el-dia-de-los-derechos-humanos-pisoteados-en-la-isla-por-el-bloqueo-de-ee-uu-10-de-diciembre",
+      "destacada": false,
+      "tema": "concentración",
+      "fecha": "Mon, 30 Nov 26 09:08:00 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Proyecto Abrazos Naturales, dirigido por la cantautora Annie Garcés",
+      "resumen": "Canal Caribe.- El primer secretario del Partido y presidente de la República, Miguel Díaz-Canel Berm...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126382-proyecto-abrazos-naturales-dirigido-por-la-cantautora-annie-garces.jpg?t=1796022690",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261130/126382/126382-proyecto-abrazos-naturales-dirigido-por-la-cantautora-annie-garces",
+      "destacada": false,
+      "tema": "proyecto",
+      "fecha": "Mon, 30 Nov 26 08:10:00 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Brigadas internacionales Fidel Castro, Calixto García y Nórdica, con activistas de 25 países, llegan a Santiago de Cuba",
+      "resumen": "Foto: José Oliveros.",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126381-brigadas-internacionales-fidel-castro-calixto-garcia-y-nordica-con-activistas-de-25-paises-llegan-a-santiago-de-cuba.jpg?t=1796022445",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261130/126381/126381-brigadas-internacionales-fidel-castro-calixto-garcia-y-nordica-con-activistas-de-25-paises-llegan-a-santiago-de-cuba",
+      "destacada": false,
+      "tema": "brigadas",
+      "fecha": "Mon, 30 Nov 26 08:03:00 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "“Insto a EE.UU. a levantar las sanciones a Cuba, por el bien de los niños y niñas que no deben pagar por disputas políticas”: Tedros Adhanom Ghebreyesus, director general de la OMS",
+      "resumen": "El director general de la Organización Mundial de la Salud (OMS), Tedros Adhanom Ghebreyesus en su v...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126380-insto-a-ee-uu-a-levantar-las-sanciones-a-cuba-por-el-bien-de-los-ninos-y-ninas-que-no-deben-pagar-por-disputas-politicas-tedros-adhanom-ghebreyesus-director-general-de-la-oms.jpg?t=1796022185",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261130/126380/126380-insto-a-ee-uu-a-levantar-las-sanciones-a-cuba-por-el-bien-de-los-ninos-y-ninas-que-no-deben-pagar-por-disputas-politicas-tedros-adhanom-ghebreyesus-director-general-de-la-oms",
+      "destacada": false,
+      "tema": "insto",
+      "fecha": "Mon, 30 Nov 26 08:01:00 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Empresas de Cuba y Rusia acuerdan proyecto para ensamblar autos eléctricos y de gama económica",
+      "resumen": "En julio de 2025 fue entregado el primer lote de todoterrenos rusos UAZ Patriot, ensamblados a travé...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126379-empresas-de-cuba-y-rusia-acuerdan-proyecto-para-ensamblar-autos-electricos-y-de-gama-economica.jpg?t=1796022060",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261130/126379/126379-empresas-de-cuba-y-rusia-acuerdan-proyecto-para-ensamblar-autos-electricos-y-de-gama-economica",
+      "destacada": false,
+      "tema": "empresas",
+      "fecha": "Mon, 30 Nov 26 08:00:00 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Archivo CD: Instantes de la caravana “Tributo a Fidel”",
+      "resumen": "Del 30 de noviembre hasta el 4 de diciembre de 2016, las cenizas del Comandante en Jefe Fidel Castro peregrinaron desde La Habana hasta Santiago de Cuba. Aquí les compartimos algunas de las fotografías que publicamos por aquellos días. The post Archivo CD: Instantes de la caravana “Tributo a Fidel” ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/fotorreportajes/2026/11/30/archivo-cd-instantes-de-la-caravana-tributo-a-fidel/",
+      "destacada": false,
+      "tema": "archivo",
+      "fecha": "Mon, 30 Nov 2026 04:15:53 +0000",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La coartada de la “válvula de escape”: la contradicción entre asfixiar a Cuba y acusarla de no funcionar",
+      "resumen": "En agosto de 2026, el secretario de Estado de Estados Unidos, Marco Rubio, resumió en pocas palabras la estrategia de la Casa Blanca hacia La Habana: “No hay válvulas de escape”. Pronunciada en una entrevista con el medio estadounidense Axios y amplificada de inmediato por el Departamento de Estado ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/11/30/la-coartada-de-la-valvula-de-escape-la-contradiccion-entre-asfixiar-a-cuba-y-acusarla-de-no-funcionar/",
+      "destacada": false,
+      "tema": "coartada",
+      "fecha": "Mon, 30 Nov 2026 04:15:13 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El sindicato es hoy más importante que nunca",
+      "resumen": "EL CXVII Pleno del Consejo Nacional de la Central de Trabajadores de Cuba (CTC) reafirmó el papel de vanguardia que tienen los trabajadores en el empeño común de millones de cubanos, de llevar adelante las transformaciones económicas y sociales",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261129/el-sindicato-es-hoy-mas-importante-que-nunca/",
+      "destacada": false,
+      "tema": "sindicato",
+      "fecha": "Mon, 30 Nov 2026 02:37:49 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La Parroquial Mayor",
+      "resumen": "La primera iglesia con que contó La Habana estuvo emplazada en un edificio de embarrado y guano, prácticamente uh bohío, erigido donde mucho después se construiría el Palacio del Segundo Cabo. Allí, a lo largo de décadas, se celebraron los oficios religiosos hasta que en 1538 durante un ataque pirat",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/11/29/la-parroquial-mayor/",
+      "destacada": false,
+      "tema": "parroquial",
+      "fecha": "Mon, 30 Nov 2026 02:04:47 +0000",
+      "id": 15
     },
     {
       "categoria": "salud",
@@ -24,62 +206,10 @@
       "resumen": "El director general de la Organización Mundial de la Salud (OMS), Tedros Adhanom Ghebreyesus, publicó este fin de semana un mensaje en su cuenta de la red social X en el que relató sus impresiones tras una reciente visita a Cuba. En su publicación, el máximo responsable del organismo sanitario inter",
       "imagen_url": "",
       "enlace_original": "http://www.cubadebate.cu/noticias/2026/11/29/los-ninos-no-deberian-pagar-por-disputas-politicas-director-general-de-la-oms-tras-visita-a-cuba/",
-      "destacada": true,
+      "destacada": false,
       "tema": "niños",
       "fecha": "Mon, 30 Nov 2026 01:30:31 +0000",
-      "id": 2
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Realizan evento cultural de solidaridad con Cuba en Recife, Brasil",
-      "resumen": "Brasilia, 29 nov (Prensa Latina) Un evento cultural de solidaridad con Cuba reunió hoy en Recife, capital del estado brasileño de Pernambuco, a artistas, intelectuales y representantes de organizaciones sociales, en una manifestación de amistad y rechazo al bloqueo estadounidense. The post Realizan ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/11/29/realizan-evento-cultural-de-solidaridad-con-cuba-en-recife-brasil/",
-      "destacada": true,
-      "tema": "realizan",
-      "fecha": "Mon, 30 Nov 2026 01:10:03 +0000",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Muestra fotográfica en Gambia refleja lazos de Fidel con África",
-      "resumen": "Banjul, 29 nov (Prensa Latina) Más de una veintena de imágenes que demuestran los lazos de amistad con África del líder histórico de la Revolución cubana, Fidel Castro, componen la exposición que se encuentra hoy en el Museo Nacional de Gambia. The post Muestra fotográfica en Gambia refleja lazos de",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/11/29/muestra-fotografica-en-gambia-refleja-lazos-de-fidel-con-africa/",
-      "destacada": true,
-      "tema": "muestra",
-      "fecha": "Mon, 30 Nov 2026 00:43:30 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Qué puede cambiar para los cubanos con la victoria de Feijóo?: Ley de Nietos, nacionalidad española y expedientes pendientes",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-11-30-u1-e209395-s27061-nid346967-puede-cambiar-cubanos-victoria-feijoo-ley-nietos",
-      "destacada": true,
-      "tema": "cambiar",
-      "fecha": "Mon, 30 Nov 2026 00:27:20 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "“Si al niño no le gustó, habrá alguien que sí le guste”: la insólita respuesta al reclamo por una leche en polvo en La Habana",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-11-30-u1-e209363-s27061-nid346943-al-nino-le-gusto-habra-alguien-le-guste-insolita",
-      "destacada": false,
-      "tema": "gustó",
-      "fecha": "Mon, 30 Nov 2026 00:12:57 +0100",
-      "id": 6
+      "id": 16
     },
     {
       "categoria": "sociedad",
@@ -92,7 +222,7 @@
       "destacada": false,
       "tema": "ciudad",
       "fecha": "Sun, 29 Nov 2026 23:12:46 +0000",
-      "id": 7
+      "id": 17
     },
     {
       "categoria": "sociedad",
@@ -105,20 +235,7 @@
       "destacada": false,
       "tema": "silvio",
       "fecha": "Sun, 29 Nov 2026 23:06:44 +0000",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cubanos residentes en Argentina por unidad y contra agresión militar",
-      "resumen": "Buenos Aires, 29 nov (Prensa Latina) Cubanos residentes en Argentina celebraron hoy su encuentro nacional en el cual compartieron opiniones, no todas coincidentes, aunque reiteraron la necesidad de fortalecer la unidad frente a la desinformación y las amenazas de guerra contra su Patria. The post Cu",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/11/29/cubanos-residentes-en-argentina-por-unidad-y-contra-agresion-militar/",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Sun, 29 Nov 2026 22:50:48 +0000",
-      "id": 9
+      "id": 18
     },
     {
       "categoria": "sociedad",
@@ -131,7 +248,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Sun, 29 Nov 2026 22:36:52 +0100",
-      "id": 10
+      "id": 19
     },
     {
       "categoria": "politica",
@@ -144,7 +261,7 @@
       "destacada": false,
       "tema": "asistió",
       "fecha": "Sun, 29 Nov 2026 21:16:55 +0000",
-      "id": 11
+      "id": 20
     },
     {
       "categoria": "politica",
@@ -157,7 +274,7 @@
       "destacada": false,
       "tema": "alzugaray",
       "fecha": "Sun, 29 Nov 2026 20:22:18 +0100",
-      "id": 12
+      "id": 21
     },
     {
       "categoria": "politica",
@@ -170,7 +287,7 @@
       "destacada": false,
       "tema": "culpa",
       "fecha": "Sun, 29 Nov 2026 20:08:43 +0000",
-      "id": 13
+      "id": 22
     },
     {
       "categoria": "economia",
@@ -183,7 +300,7 @@
       "destacada": false,
       "tema": "venden",
       "fecha": "Sun, 29 Nov 2026 19:59:23 +0000",
-      "id": 14
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -196,7 +313,7 @@
       "destacada": false,
       "tema": "labor",
       "fecha": "Sun, 29 Nov 2026 18:49:09 +0000",
-      "id": 15
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -209,20 +326,7 @@
       "destacada": false,
       "tema": "estrategia",
       "fecha": "Sun, 29 Nov 2026 18:31:45 +0000",
-      "id": 16
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Ley de leyes laborales en Cuba",
-      "resumen": "El actual Código de Trabajo en Cuba fue aprobado por la Asamblea Nacional del Poder Popular en julio pasado, y previamente recibió el escrutinio de más de 2 millones de trabajadores en el país, quienes sugirieron unas 97 mil propuestas en su fase de anteproyecto",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261129/ley-de-leyes-laborales-en-cuba/",
-      "destacada": false,
-      "tema": "leyes",
-      "fecha": "Sun, 29 Nov 2026 18:17:27 +0000",
-      "id": 17
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -235,7 +339,7 @@
       "destacada": false,
       "tema": "cubanos",
       "fecha": "Sun, 29 Nov 2026 18:01:07 +0100",
-      "id": 18
+      "id": 26
     },
     {
       "categoria": "sociedad",
@@ -248,20 +352,7 @@
       "destacada": false,
       "tema": "américas",
       "fecha": "Sun, 29 Nov 2026 17:34:13 +0000",
-      "id": 19
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Clásicos Restaurados: una mirada renovada al cine latinoamericano",
-      "resumen": "El Festival Internacional del Nuevo Cine Latinoamericano volverá a convertir a La Habana en un espacio de encuentro para las cinematografías de la región",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261129/clasicos-restaurados-una-mirada-renovada-al-cine-latinoamericano/",
-      "destacada": false,
-      "tema": "clásicos",
-      "fecha": "Sun, 29 Nov 2026 17:33:49 +0000",
-      "id": 20
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -274,7 +365,7 @@
       "destacada": false,
       "tema": "escribí",
       "fecha": "Sun, 29 Nov 2026 17:24:06 +0100",
-      "id": 21
+      "id": 28
     },
     {
       "categoria": "politica",
@@ -287,7 +378,7 @@
       "destacada": false,
       "tema": "caída",
       "fecha": "Sun, 29 Nov 2026 16:11:46 -0500",
-      "id": 22
+      "id": 29
     },
     {
       "categoria": "politica",
@@ -300,7 +391,7 @@
       "destacada": false,
       "tema": "encabeza",
       "fecha": "Sun, 29 Nov 2026 16:08:47 +0000",
-      "id": 23
+      "id": 30
     },
     {
       "categoria": "politica",
@@ -313,7 +404,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sun, 29 Nov 2026 15:05:58 +0000",
-      "id": 24
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -326,7 +417,7 @@
       "destacada": false,
       "tema": "director",
       "fecha": "Sun, 29 Nov 2026 14:41:45 +0000",
-      "id": 25
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -339,7 +430,7 @@
       "destacada": false,
       "tema": "sidra",
       "fecha": "Sun, 29 Nov 2026 14:17:25 +0100",
-      "id": 26
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -352,7 +443,7 @@
       "destacada": false,
       "tema": "amigos",
       "fecha": "Sun, 29 Nov 2026 14:11:17 -0500",
-      "id": 27
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -365,97 +456,6 @@
       "destacada": false,
       "tema": "liberan",
       "fecha": "Sun, 29 Nov 2026 13:53:40 -0500",
-      "id": 28
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Juan Bautista y sus más de 60 años apostando por el café cubano",
-      "resumen": "Cubadebate - En las montañas de Tercer Frente, Santiago de Cuba, Juan Bautista lleva más de seis déc...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126372-juan-bautista-y-sus-mas-de-60-anos-apostando-por-el-cafe-cubano.jpg?t=1795955523",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261129/126372/126372-juan-bautista-y-sus-mas-de-60-anos-apostando-por-el-cafe-cubano",
-      "destacada": false,
-      "tema": "bautista",
-      "fecha": "Sun, 29 Nov 26 13:31:00 +0100",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Autonomía municipal: Más facultades para decidir, gestionar y transformar los territorios",
-      "resumen": "Por Randy Alonso Falcón, Oscar Figueredo Reinaldo, Frank Martínez Rivero - Cubadebate - El municipio...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126371-autonomia-municipal-mas-facultades-para-decidir-gestionar-y-transformar-los-territorios.jpg?t=1795955439",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261129/126371/126371-autonomia-municipal-mas-facultades-para-decidir-gestionar-y-transformar-los-territorios",
-      "destacada": false,
-      "tema": "autonomía",
-      "fecha": "Sun, 29 Nov 26 13:26:00 +0100",
-      "id": 30
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel impone a Silvio Rodríguez la Orden José Martí",
-      "resumen": "Por Nubia Piqueras Grosso - Imagen: Randy Alonso Falcón - El presidente de la República de Cuba, Mig...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126370-diaz-canel-impone-a-silvio-rodriguez-la-orden-jose-marti.jpg?t=1795955162",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261129/126370/126370-diaz-canel-impone-a-silvio-rodriguez-la-orden-jose-marti",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Sun, 29 Nov 26 13:23:00 +0100",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Embajador de Francia en Cuba reconoce impacto del bloqueo de EE.UU.",
-      "resumen": "Prensa Latina - El embajador de Francia en Cuba, Raphaël Trannoy, subrayó hoy aquí el negativo impac...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126369-embajador-de-francia-en-cuba-reconoce-impacto-del-bloqueo-de-ee-uu.jpg?t=1795954883",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261129/126369/126369-embajador-de-francia-en-cuba-reconoce-impacto-del-bloqueo-de-ee-uu",
-      "destacada": false,
-      "tema": "embajador",
-      "fecha": "Sun, 29 Nov 26 13:20:00 +0100",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "XXI Encuentro de Solidaridad con Cuba comenzó trabajos en Perú",
-      "resumen": "Prensa Latina - El XXI Encuentro Nacional de Solidaridad con Cuba comenzó hoy con el objetivo de int...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126368-xxi-encuentro-de-solidaridad-con-cuba-comenzo-trabajos-en-peru.jpg?t=1795954776",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261129/126368/126368-xxi-encuentro-de-solidaridad-con-cuba-comenzo-trabajos-en-peru",
-      "destacada": false,
-      "tema": "encuentro",
-      "fecha": "Sun, 29 Nov 26 13:17:00 +0100",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Chile: un Abrazo por Cuba, por la solidaridad y contra el bloqueo",
-      "resumen": "Por Carmen Esquivel (Prensa Latina) - Imágen: Cubainformación (Archivo) - El estadio municipal de la...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126367-chile-un-abrazo-por-cuba-por-la-solidaridad-y-contra-el-bloqueo.jpg?t=1795954641",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261129/126367/126367-chile-un-abrazo-por-cuba-por-la-solidaridad-y-contra-el-bloqueo",
-      "destacada": false,
-      "tema": "chile",
-      "fecha": "Sun, 29 Nov 26 13:12:00 +0100",
-      "id": 34
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Las canciones de Silvio Rodríguez también echaron raíces en Italia",
-      "resumen": "Mario Muñoz Lozano (Prensa Latina) - Imagen: Cubadebate (archivo) Con su guitarra, una poesía capaz ...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126366-las-canciones-de-silvio-rodriguez-tambien-echaron-raices-en-italia.jpg?t=1795954220",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261129/126366/126366-las-canciones-de-silvio-rodriguez-tambien-echaron-raices-en-italia",
-      "destacada": false,
-      "tema": "canciones",
-      "fecha": "Sun, 29 Nov 26 13:06:00 +0100",
       "id": 35
     },
     {
@@ -473,19 +473,6 @@
     },
     {
       "categoria": "politica",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Presidente de Cuba asiste a gala en homenaje a Silvio Rodríguez",
-      "resumen": "Prensa Latina - Imágenes: Vladimir Molina - El presidente de Cuba, Miguel Díaz-Canel, asiste hoy a l...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/11/126365-presidente-de-cuba-asiste-a-gala-en-homenaje-a-silvio-rodriguez.jpg?t=1795953942",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261129/126365/126365-presidente-de-cuba-asiste-a-gala-en-homenaje-a-silvio-rodriguez",
-      "destacada": false,
-      "tema": "presidente",
-      "fecha": "Sun, 29 Nov 26 13:03:00 +0100",
-      "id": 37
-    },
-    {
-      "categoria": "politica",
       "fuente": "https://www.diariodecuba.com",
       "fuente_tipo": "alternativa",
       "titulo": "¿Volveremos a tener Palacio Presidencial?",
@@ -495,7 +482,7 @@
       "destacada": false,
       "tema": "volveremos",
       "fecha": "Sun, 29 Nov 2026 13:01:22 +0100",
-      "id": 38
+      "id": 37
     },
     {
       "categoria": "politica",
@@ -508,7 +495,7 @@
       "destacada": false,
       "tema": "plaza",
       "fecha": "Sun, 29 Nov 2026 13:00:00 GMT",
-      "id": 39
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -521,7 +508,7 @@
       "destacada": false,
       "tema": "",
       "fecha": "Sun, 29 Nov 2026 12:29:02 +0100",
-      "id": 40
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -534,7 +521,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Sun, 29 Nov 2026 12:00:00 -0500",
-      "id": 41
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -547,59 +534,7 @@
       "destacada": false,
       "tema": "encabeza",
       "fecha": "Sun, 29 Nov 2026 11:58:00 -0500",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "WestJet elimina sus vuelos a Cuba hasta octubre de 2027 por la crisis de combustible",
-      "resumen": "La crisis del turismo en Cuba suma un nuevo golpe con la salida de WestJet, la segunda mayor aerolínea de Canadá, que eliminó de su programación todos los vuelos hacia la isla al menos hasta octubre de 2027.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/westjet-elimina-sus-vuelos-a-cuba-hasta-octubre-de-2027-por-la-crisis-de-combustible/485264.html",
-      "destacada": false,
-      "tema": "westjet",
-      "fecha": "Sun, 29 Nov 2026 10:32:40 -0500",
-      "id": 43
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Cubano y su Fe",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/484278.html",
-      "destacada": false,
-      "tema": "cubano",
-      "fecha": "Sun, 29 Nov 2026 08:00:00 -0500",
-      "id": 44
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Santa Misa",
-      "resumen": "La misa dominical transmitida para Cuba desde el Santuario Nacional de Nuestra Señor de la Caridad, un templo católico de la Arquidiócesis de Miami dedicado a la Patrona de Cuba.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/484277.html",
-      "destacada": false,
-      "tema": "santa",
-      "fecha": "Sun, 29 Nov 2026 07:00:30 -0500",
-      "id": 45
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba Habla: \"Un salario aquí es como decir, nada”",
-      "resumen": "Habanero habla de las necesidades cotidianas en la isla y asegura que el máximo responsable es “el presidente”.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/cuba-habla-un-salario-aqu%c3%ad-es-como-decir-nada/484689.html",
-      "destacada": false,
-      "tema": "habla",
-      "fecha": "Sun, 29 Nov 2026 07:00:00 -0500",
-      "id": 46
+      "id": 41
     }
   ]
 }
