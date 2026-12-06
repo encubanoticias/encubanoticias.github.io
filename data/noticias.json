@@ -1,20 +1,423 @@
 {
   "fecha": "2026-12-06",
-  "hora": "04:59",
-  "total": 41,
+  "hora": "14:14",
+  "total": 50,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Entregar espacios estatales a gestores privados: La Habana descarga sus incapacidades",
+      "resumen": "El régimen cubano apuesta por trasladar a empresas privadas los costos de rehabilitar y mantener instalaciones que ya no puede gestionar. Así es la estrategia de Islazul para sus casas abandonadas en las playas de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1796563023_70149.html",
+      "destacada": true,
+      "tema": "entregar",
+      "fecha": "Sun, 06 Dec 2026 14:17:03 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Honras fúnebres a Alcides Sagarra se realizarán el martes",
+      "resumen": "Se realizaran el próximo martes 8 de diciembre, entre las 9:00 a. m. y las 12:00 en el Coliseo de la Ciudad Deportiva de La Habana La entrada Honras fúnebres a Alcides Sagarra se realizarán el martes se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/honras-funebres-a-alcides-sagarra-se-realizaran-el-martes/",
+      "destacada": true,
+      "tema": "honras",
+      "fecha": "Sun, 06 Dec 2026 14:14:28 +0000",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Prosiguen en La Habana los Barrio Debates contra las drogas",
+      "resumen": "Los Consejos Populares de Magdalena-Torriente y de Lotería, en el habanero municipio de Cotorro, unieron fuerzas en la mañana de este sábado para juntos realizar el Barrio Debate 99 que tiene lugar en la capital contra las drogas La entrada Prosiguen en La Habana los Barrio Debates contra las drogas",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/prosiguen-en-la-habana-los-barrio-debates-contra-las-drogas/",
+      "destacada": true,
+      "tema": "prosiguen",
+      "fecha": "Sun, 06 Dec 2026 14:13:08 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Miami gana terreno como capital editorial de la literatura cubana",
+      "resumen": "Las novedades de noviembre incluyen una investigación sobre la censura cinematográfica, una revisión crítica de la Revolución y el rescate de la poesía de Juan Carlos Flores",
+      "imagen_url": "https://static.14ymedio.com/clip/4d08df2c-a046-47ee-a053-85d753a09b7e_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cultura/miami-gana-terreno-capital-editorial_1_1134174.html",
+      "destacada": true,
+      "tema": "miami",
+      "fecha": "Sun, 06 Dec 2026 13:51:46 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Director de la CIA confirma que su campaña para captar colaboradores en Cuba está dando resultados",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e207888-s27061-nid347504-director-cia-confirma-campana-captar-colaboradores",
+      "destacada": true,
+      "tema": "director",
+      "fecha": "Sun, 06 Dec 2026 13:48:38 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Violar espacio aéreo de Cuba es una provocación altamente peligrosa",
+      "resumen": "Santiago de Chile, 6 dic (Prensa Latina) Juan Andrés Lagos, miembro de la Comisión Política del Partido Comunista de Chile, condenó hoy la violación del espacio aéreo cubano y llamó a los pueblos y gobiernos democráticos a repudiar categóricamente este tipo de acciones. The post Violar espacio aéreo",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/violar-espacio-aereo-de-cuba-es-una-provocacion-altamente-peligrosa/",
+      "destacada": false,
+      "tema": "violar",
+      "fecha": "Sun, 06 Dec 2026 13:34:33 +0000",
+      "id": 6
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.prensa-latina.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Lizt Alfonso Dance Cuba baila a pantalla grande en La Habana",
-      "resumen": "La Habana, 6 dic (Prensa Latina) Maestría, arte y compás distinguen a Lizt Alfonso Dance Cuba (LADC), cuya obra retrata el documental “Mi sueño cubano”, el cual tendrá hoy una presentación especial en el 47 Festival Internacional del Nuevo Cine Latinoamericano, en La Habana. The post Lizt Alfonso Da",
+      "titulo": "Denuncian en Francia grave violación del espacio aéreo de Cuba",
+      "resumen": "París, 6 dic (Prensa Latina) La asociación francesa Ozano Club des Amis de Cuba condenó hoy enérgicamente el sobrevuelo de una avioneta sobre La Habana y el lanzamiento de panfletos de propaganda sobre zonas habitadas (Malecón, Capitolio y Miramar). The post Denuncian en Francia grave violación del ",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/lizt-alfonso-dance-cuba-baila-a-pantalla-grande-en-la-habana/",
-      "destacada": true,
-      "tema": "alfonso",
-      "fecha": "Sun, 06 Dec 2026 04:06:03 +0000",
-      "id": 1
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/denuncian-en-francia-grave-violacion-del-espacio-aereo-de-cuba/",
+      "destacada": false,
+      "tema": "denuncian",
+      "fecha": "Sun, 06 Dec 2026 13:29:31 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Filme Feito Pipa, retrato íntimo de una infancia queer en Brasil",
+      "resumen": "La Habana, 6 dic (Prensa Latina) El largometraje Feito Pipa, de Allan Deberton, llega al 47 Festival Internacional del Nuevo Cine Latinoamericano como una obra que, sin estridencias, retrata hoy una infancia queer en el sertón brasileño con una mirada íntima de otra cotidianidad. The post Filme Feit",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/filme-feito-pipa-retrato-intimo-de-una-infancia-queer-en-brasil/",
+      "destacada": false,
+      "tema": "filme",
+      "fecha": "Sun, 06 Dec 2026 13:28:32 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba y Brasil, hermanados también por su cinematografía",
+      "resumen": "La Habana, 6 dic (Prensa Latina) Brasil y Cuba son países hermanos, una condición que también se refleja en sus cinematografías, afirmó hoy la secretaria de Audiovisual del Ministerio de Cultura de Brasil, Joelma Oliveira Gonzaga. The post Cuba y Brasil, hermanados también por su cinematografía firs",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/cuba-y-brasil-hermanados-tambien-por-su-cinematografia/",
+      "destacada": false,
+      "tema": "brasil",
+      "fecha": "Sun, 06 Dec 2026 13:25:28 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "¿Hay luz? Así funciona la aplicación que siguen miles de cubanos (+ App)",
+      "resumen": "Lanzada el 5 de octubre, la herramienta alcanzó las 100 000 descargas en menos de dos meses. Lo que comenzó como una alarma para saber cuándo regresaba la electricidad y encender el motor de agua es hoy una aplicación que combina información de la Empresa Eléctrica de La Habana, reportes ciudadanos ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/06/hay-luz-asi-funciona-la-aplicacion-que-siguen-miles-de-cubanos-app/",
+      "destacada": false,
+      "tema": "funciona",
+      "fecha": "Sun, 06 Dec 2026 13:22:23 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Rituales que han acompañado las construcciones cubanas",
+      "resumen": "Por estos días el #MuseoNacionalArtesDecorativas, en #LaHabana, exhibe de manera especial unas cucharas de albañil ceremoniales.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cultura/1796559508_70135.html",
+      "destacada": false,
+      "tema": "rituales",
+      "fecha": "Sun, 06 Dec 2026 13:18:28 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Volverán las hoteleras españolas a una Cuba sin GAESA?",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u207888-e207888-s27061-nid347503-volveran-hoteleras-espanolas-cuba-gaesa",
+      "destacada": false,
+      "tema": "volverán",
+      "fecha": "Sun, 06 Dec 2026 13:17:41 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "EYEIFE celebrará su X edición con fusión de música electrónica y cubana",
+      "resumen": "La X Edición del Festival Internacional de Música Electrónica EYEIFE se celebrará los días 11 y 12 de diciembre en la Fábrica de Arte Cubano (FAC), con una programación que combina formación profesional, showcases y conciertos donde la electrónica dialoga con la música cubana, la danza y las artes v",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/06/eyeife-celebrara-su-x-edicion-con-fusion-de-musica-electronica-y-cubana/",
+      "destacada": false,
+      "tema": "eyeife",
+      "fecha": "Sun, 06 Dec 2026 13:14:25 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "A 20.000 pesos el saco de cemento, reparar la casa en Matanzas depende de una remesa",
+      "resumen": "Cuba tiene un déficit de 831.151 viviendas, hasta comprar arena se vuelve un dolor de cabeza",
+      "imagen_url": "https://static.14ymedio.com/clip/5bc02932-159e-4909-9810-500c79b3c45c_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/20-000-pesos-saco-cemento_1_1134164.html",
+      "destacada": false,
+      "tema": "pesos",
+      "fecha": "Sun, 06 Dec 2026 13:07:59 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Activistas estadounidenses condenan provocación",
+      "resumen": "Una avioneta sobrevoló ilegalmente el territorio cubano este viernes 4 de diciembre. Múltiples han sido las declaraciones de protesta en el mundo",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261206/activistas-estadounidenses-condenan-provocacion/",
+      "destacada": false,
+      "tema": "activistas",
+      "fecha": "Sun, 06 Dec 2026 12:33:29 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Qué trae la prensa cubana, domingo 6 de diciembre de 2026",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/06/que-trae-la-prensa-cubana-domingo-6-de-diciembre-de-2026/",
+      "destacada": false,
+      "tema": "prensa",
+      "fecha": "Sun, 06 Dec 2026 12:30:00 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba, políticas de asfixia y los deseos de Trump",
+      "resumen": "(Prensa Latina) El diario estadounidense The New York Times publicó hoy que el objetivo final de Don...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126522-cuba-politicas-de-asfixia-y-los-deseos-de-trump.jpg?t=1796556735",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261206/126522/126522-cuba-politicas-de-asfixia-y-los-deseos-de-trump",
+      "destacada": false,
+      "tema": "políticas",
+      "fecha": "Sun, 06 Dec 26 12:30:00 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Angola reitera en ONU llamado a levantamiento de bloqueo a Cuba",
+      "resumen": "(Prensa Latina) El representante permanente de Angola ante Naciones Unidas, Francisco da Cruz, reite...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126521-angola-reitera-en-onu-llamado-a-levantamiento-de-bloqueo-a-cuba.jpg?t=1796556603",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261206/126521/126521-angola-reitera-en-onu-llamado-a-levantamiento-de-bloqueo-a-cuba",
+      "destacada": false,
+      "tema": "angola",
+      "fecha": "Sun, 06 Dec 26 12:28:00 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Sovintern Afrique condena violación de espacio aéreo de Cuba",
+      "resumen": "(Prensa Latina) La organización Sovintern Afrique condenó la reciente violación del espacio aéreo de...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126520-sovintern-afrique-condena-violacion-de-espacio-aereo-de-cuba.jpg?t=1796556356",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261206/126520/126520-sovintern-afrique-condena-violacion-de-espacio-aereo-de-cuba",
+      "destacada": false,
+      "tema": "sovintern",
+      "fecha": "Sun, 06 Dec 26 12:24:00 +0100",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Legisladoras de Brasil defienden soberanía de Cuba",
+      "resumen": "Imagen: Red Social X - Prensa Latina - Las diputadas brasileñas Natália Bonavides y Bella Gonçalves ...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126519-legisladoras-de-brasil-defienden-soberania-de-cuba.jpg?t=1796556207",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261206/126519/126519-legisladoras-de-brasil-defienden-soberania-de-cuba",
+      "destacada": false,
+      "tema": "legisladoras",
+      "fecha": "Sun, 06 Dec 26 12:20:00 +0100",
+      "id": 20
+    },
+    {
+      "categoria": "salud",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Dispositivo cubano mejora la vida de pacientes con epilepsia que no responden a los medicamentos",
+      "resumen": "La ingeniera Tania Guerra Pérez, directora adjunta del Centro de Neurociencias de Cuba (CNEURO), calificó de sumamente prometedores los resultados observados en los 21 pacientes mayores de 16 años tratados con el dispositivo, que en 2023 obtuvo su registro médico otorgado por el Centro para el Contr",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/06/dispositivo-cubano-mejora-la-vida-de-pacientes-con-epilepsia-que-no-responden-a-los-medicamentos/",
+      "destacada": false,
+      "tema": "dispositivo",
+      "fecha": "Sun, 06 Dec 2026 12:17:53 +0000",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El jefe de la CIA advirtió al régimen cubano: \"No dejen que les pase lo que le pasó a Maduro\"",
+      "resumen": "John Ratcliffe revela que durante su visita a La Habana en mayo dijo a las autoridades que EE UU no iba a \"tolerar que Irán, Rusia y China sigan actuando con total impunidad\" en la Isla",
+      "imagen_url": "https://static.14ymedio.com/clip/73646ea1-28f6-43d6-911c-e4ea861b77ef_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/jefe-cia-advirtio-regimen-cubano_1_1134163.html",
+      "destacada": false,
+      "tema": "advirtió",
+      "fecha": "Sun, 06 Dec 2026 12:02:03 +0000",
+      "id": 22
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Recibió Díaz-Canel delegación de congresistas de Colombia",
+      "resumen": "Por: René Tamayo - Cubadebate - Vídeo: Canal Caribe - El Primer Secretario del Comité Central del Pa...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126513-recibio-diaz-canel-delegacion-de-congresistas-de-colombia.jpg?t=1796554813",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261206/126513/126513-recibio-diaz-canel-delegacion-de-congresistas-de-colombia",
+      "destacada": false,
+      "tema": "recibió",
+      "fecha": "Sun, 06 Dec 26 11:58:00 +0100",
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Brigadas de solidaridad expresan apoyo a Cuba desde tierras santiagueras",
+      "resumen": "Cerca de un centenar de personas de naciones de América del Norte y del Sur, así como de Europa, miembros de grupos solidarios con la mayor de las Antillas, visitan por estos días la provincia de Santiago de Cuba",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261206/brigadas-de-solidaridad-expresan-apoyo-a-cuba-desde-tierras-santiagueras/",
+      "destacada": false,
+      "tema": "brigadas",
+      "fecha": "Sun, 06 Dec 2026 11:55:06 +0000",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "'No dejen que les pase lo que a Maduro': el mensaje de la CIA que La Habana ignora",
+      "resumen": "El director de la CIA, John Ratcliffe, advierte a La Habana que los responsables de la operación contra Maduro tienen ahora su atención puesta en Cuba.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1796554441_70148.html",
+      "destacada": false,
+      "tema": "dejen",
+      "fecha": "Sun, 06 Dec 2026 11:54:01 +0100",
+      "id": 25
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Liberan en Estados Unidos al piloto de la avioneta que sobrevoló La Habana: ¿quién es?",
+      "resumen": "Cubadebate - Publicado en Diferendo Estados Unidos - Cuba - Las autoridades de Aduanas y Protección ...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126512-liberan-en-estados-unidos-al-piloto-de-la-avioneta-que-sobrevolo-la-habana-quien-es.jpg?t=1796554634",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261206/126512/126512-liberan-en-estados-unidos-al-piloto-de-la-avioneta-que-sobrevolo-la-habana-quien-es",
+      "destacada": false,
+      "tema": "liberan",
+      "fecha": "Sun, 06 Dec 26 11:52:00 +0100",
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cargan en Prat de Llobregat el contenedor número 19 de la iniciativa &quot;Tones de solidaritat contra el bloqueig a Cuba&quot; (+Fotos)",
+      "resumen": "Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126511-cargan-en-prat-de-llobregat-el-contenedor-numero-19-de-la-iniciativa-tones-de-solidaritat-contra-el-bloqueig-a-cuba-fotos.jpg?t=1796551804",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261206/126511/126511-cargan-en-prat-de-llobregat-el-contenedor-numero-19-de-la-iniciativa-tones-de-solidaritat-contra-el-bloqueig-a-cuba-fotos",
+      "destacada": false,
+      "tema": "cargan",
+      "fecha": "Sun, 06 Dec 26 11:09:00 +0100",
+      "id": 27
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cambió el diseño laboral, ¿y el sindicato?",
+      "resumen": "Osnay Miguel Colina Rodríguez, secretario de la Central de Trabajadores de Cuba, presidió el pleno de la CTC en Artemisa, dedicado a la implementación de las 176 Transformaciones Económicas y Sociales y al Código de Trabajo",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261206/cambio-el-diseno-laboral-y-el-sindicato/",
+      "destacada": false,
+      "tema": "cambió",
+      "fecha": "Sun, 06 Dec 2026 11:05:18 +0000",
+      "id": 28
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El Cubano y su Fe",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/484763.html",
+      "destacada": false,
+      "tema": "cubano",
+      "fecha": "Sun, 06 Dec 2026 08:00:00 -0500",
+      "id": 29
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Recibió Díaz-Canel delegación de congresistas colombianos",
+      "resumen": "El Primer Secretario del Partido Comunista y Presidente de la República, Miguel Díaz-Canel Bermúdez, recibió a una delegación de congresistas colombianos miembros del Pacto Histórico, encabezada por la senadora Alejandra Omaña. The post Recibió Díaz-Canel delegación de congresistas colombianos first",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/06/recibio-diaz-canel-delegacion-de-congresistas-colombianos/",
+      "destacada": false,
+      "tema": "recibió",
+      "fecha": "Sun, 06 Dec 2026 07:09:05 +0000",
+      "id": 30
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Santa Misa",
+      "resumen": "La misa dominical transmitida para Cuba desde el Santuario Nacional de Nuestra Señor de la Caridad, un templo católico de la Arquidiócesis de Miami dedicado a la Patrona de Cuba.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/484762.html",
+      "destacada": false,
+      "tema": "santa",
+      "fecha": "Sun, 06 Dec 2026 07:00:30 -0500",
+      "id": 31
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba Habla: \"No hay de donde comer”",
+      "resumen": "“No veo mejoría” afirma ciudadano cubano desde la capital de la isla acerca de la crisis económica.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/cuba-habla-no-hay-de-donde-comer/485556.html",
+      "destacada": false,
+      "tema": "habla",
+      "fecha": "Sun, 06 Dec 2026 07:00:00 -0500",
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -24,10 +427,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347501-aparece-santiago-cuba-auto-turismo-fue-robado",
-      "destacada": true,
+      "destacada": false,
       "tema": "aparece",
       "fecha": "Sun, 06 Dec 2026 03:55:16 +0100",
-      "id": 2
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -37,10 +440,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347500-director-cia-revela-cual-fue-mensaje-durante-visita",
-      "destacada": true,
+      "destacada": false,
       "tema": "director",
       "fecha": "Sun, 06 Dec 2026 03:34:47 +0100",
-      "id": 3
+      "id": 34
     },
     {
       "categoria": "politica",
@@ -50,23 +453,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208512-s27061-nid347499-supremo-escucha-este-miercoles-caso-deportaciones",
-      "destacada": true,
+      "destacada": false,
       "tema": "supremo",
       "fecha": "Sun, 06 Dec 2026 03:26:53 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://actualidad.rt.com",
-      "fuente_tipo": "internacional",
-      "titulo": "Díaz-Canel recibe a congresistas colombianos solidarios con Cuba frente al bloqueo de EE.UU.",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://actualidad-rt.com/actualidad/641369-diaz-canel-recibe-congresistas-colombianos?utm_source=rss&utm_medium=rss&utm_campaign=all",
-      "destacada": true,
-      "tema": "canel",
-      "fecha": "Sun, 06 Dec 2026 02:29:28 +0000",
-      "id": 5
+      "id": 35
     },
     {
       "categoria": "politica",
@@ -79,7 +469,7 @@
       "destacada": false,
       "tema": "congresistas",
       "fecha": "Sun, 06 Dec 2026 02:25:26 +0100",
-      "id": 6
+      "id": 36
     },
     {
       "categoria": "economia",
@@ -92,7 +482,20 @@
       "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Sun, 06 Dec 2026 01:48:22 +0100",
-      "id": 7
+      "id": 37
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cederistas en La Habana Vieja cierran filas al vandalismo a las redes de telecomunicaciones",
+      "resumen": "En un barrio debate realizado en el Consejo Popular Belén, convocado por los CDR, se repudiaron los hechos vandálicos contra la infraestructura de telecomunicaciones, que afectan la calidad y continuidad de los servicios que recibe la población La entrada Cederistas en La Habana Vieja cierran filas ",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/cederistas-en-la-habana-vieja-cierran-filas-al-vandalismo-a-las-redes-de-telecomunicaciones/",
+      "destacada": false,
+      "tema": "cederistas",
+      "fecha": "Sat, 05 Dec 2026 23:33:43 +0000",
+      "id": 38
     },
     {
       "categoria": "salud",
@@ -105,59 +508,20 @@
       "destacada": false,
       "tema": "busca",
       "fecha": "Sat, 05 Dec 2026 23:02:46 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El Señor Pelotero",
-      "resumen": "Más de una vez le pedí a mi padre me llevara al estadio Capitán San Luis sólo para darme el gusto de verlo con ese estilo tremendo en el cajón de bateo, sus fildeos y tirazos desde los jardines y su presencia imponente en el terreno de juego. The post El Señor Pelotero first appeared on Cubadebate.",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/05/el-senor-pelotero/",
-      "destacada": false,
-      "tema": "señor",
-      "fecha": "Sat, 05 Dec 2026 22:32:35 +0000",
-      "id": 9
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Tesla centra su futuro en la inteligencia artificial y la robótica mientras sigue sin despejarse una posible fusión con SpaceX",
-      "resumen": "Elon Musk dedicó más de una hora a presentar su visión de futuro para Tesla Inc. durante la junta general anual de accionistas de la compañía, en la que defendió su transformación en una potencia de la robótica y la inteligencia artificial aplicada al mundo físico. Sin embargo, el empresario evitó p",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/05/tesla-centra-su-futuro-en-la-inteligencia-artificial-y-la-robotica-mientras-sigue-sin-despejarse-una-posible-fusion-con-spacex/",
-      "destacada": false,
-      "tema": "tesla",
-      "fecha": "Sat, 05 Dec 2026 22:06:31 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Liberan en Estados Unidos al piloto de la avioneta que sobrevoló La Habana: ¿quién es?",
-      "resumen": "Las autoridades de Aduanas y Protección Fronteriza de Estados Unidos (CBP) dejaron en libertad este viernes 4 de diciembre al ciudadano canadiense Steven Edwin Mylrea, señalado como el piloto de la avioneta que sobrevoló La Habana, Cuba, para lanzar mensajes contrarrevolucionarios y otros objetos. S",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/05/liberan-en-estados-unidos-al-piloto-de-la-avioneta-que-sobrevolo-la-habana-quien-es/",
-      "destacada": false,
-      "tema": "liberan",
-      "fecha": "Sat, 05 Dec 2026 21:41:47 +0000",
-      "id": 11
+      "id": 39
     },
     {
       "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Rusia rinde homenaje al Comandante Fidel a diez años de su desaparición física",
-      "resumen": "La actividad, celebrada a teatro lleno, estuvo presidida por el embajador de Cuba en Rusia, Enrique Orta; el vicepresidente de la Duma Estatal (Cámara Baja del Parlamento ruso), Iván Mélnikov, y el director del Departamento Latinoamericano de la Cancillería, Alexander Schetinin, según informó Prensa",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Juristas cubanos repudian acciones provocadoras contra la Isla",
+      "resumen": "La Unión Nacional de Juristas de Cuba (UNJC) repudió las acciones provocadoras de la avioneta procedente de Estados Unidos, que violó el espacio aéreo de la Isla, y reafirmó el pronunciamiento del Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/05/rusia-rinde-homenaje-al-comandante-fidel-a-diez-anos-de-su-desaparicion-fisica/",
+      "enlace_original": "https://www.tribuna.cu/juristas-cubanos-repudian-acciones-provocadoras-contra-la-isla/",
       "destacada": false,
-      "tema": "rusia",
-      "fecha": "Sat, 05 Dec 2026 21:41:08 +0000",
-      "id": 12
+      "tema": "juristas",
+      "fecha": "Sat, 05 Dec 2026 22:35:47 +0000",
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -170,7 +534,7 @@
       "destacada": false,
       "tema": "reacciones",
       "fecha": "Sat, 05 Dec 2026 20:35:11 +0100",
-      "id": 13
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -183,7 +547,7 @@
       "destacada": false,
       "tema": "postmoderno",
       "fecha": "Sat, 05 Dec 2026 20:00:00 -0500",
-      "id": 14
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -196,7 +560,7 @@
       "destacada": false,
       "tema": "fiart",
       "fecha": "Sat, 05 Dec 2026 19:22:32 +0000",
-      "id": 15
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -209,7 +573,7 @@
       "destacada": false,
       "tema": "extender",
       "fecha": "Sat, 05 Dec 2026 18:41:10 +0100",
-      "id": 16
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -222,7 +586,7 @@
       "destacada": false,
       "tema": "bueyes",
       "fecha": "Sat, 05 Dec 2026 18:00:00 +0100",
-      "id": 17
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -235,20 +599,7 @@
       "destacada": false,
       "tema": "negociaciones",
       "fecha": "Sat, 05 Dec 2026 17:57:12 +0000",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Voz de la oposición",
-      "resumen": "La Voz de la oposición, es un programa con entrevistas e informaciones con las voces de los protagonistas desde Cuba. Servirá de enlace para el cubano conozca lo que sucede en el país sin censura.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/484739.html",
-      "destacada": false,
-      "tema": "oposición",
-      "fecha": "Sat, 05 Dec 2026 17:00:00 -0500",
-      "id": 19
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -261,7 +612,7 @@
       "destacada": false,
       "tema": "lanza",
       "fecha": "Sat, 05 Dec 2026 16:17:29 +0100",
-      "id": 20
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -274,7 +625,7 @@
       "destacada": false,
       "tema": "bizantinos",
       "fecha": "Sat, 05 Dec 2026 15:12:43 -0500",
-      "id": 21
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -287,7 +638,7 @@
       "destacada": false,
       "tema": "hoteles",
       "fecha": "Sat, 05 Dec 2026 14:32:31 +0100",
-      "id": 22
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -300,241 +651,7 @@
       "destacada": false,
       "tema": "periodistas",
       "fecha": "Sat, 05 Dec 2026 14:27:01 +0000",
-      "id": 23
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Trump sobre el régimen cubano: 'Están llamando todo el tiempo. Quieren un acuerdo'",
-      "resumen": "\"Están llamando todo el tiempo\": Trump asegura que el régimen cubano busca un acuerdo con Washington, pronostica que la Isla \"pronto será libre\" y vuelve a señalar a Marco Rubio como pieza clave.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1796475472_70140.html",
-      "destacada": false,
-      "tema": "trump",
-      "fecha": "Sat, 05 Dec 2026 13:57:52 +0100",
-      "id": 24
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Vegueros y Alazanes se acercan a finales zonales del béisbol cubano",
-      "resumen": "Los Vegueros de Pinar del Río y los Alazanes de Granma se acercaron hoy a las finales de la Zona Occidental y Oriental de la 65 Serie Nacional de Béisbol al salir airosos en sus compromisos de la jornada.",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/05/vegueros-y-alazanes-finales-zonales-beisbol/",
-      "destacada": false,
-      "tema": "vegueros",
-      "fecha": "Sat, 05 Dec 2026 13:48:00 +0000",
-      "id": 25
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba defiende el multilateralismo y denuncia el bloqueo estadounidense en el Foro de Doha 2026",
-      "resumen": "La representante de Cuba denunció el reforzamiento sin precedentes del bloqueo económico, comercial y financiero impuesto por el gobierno de Estados Unidos contra Cuba",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-05/cuba-defiende-el-multilateralismo-y-denuncia-el-bloqueo-estadounidense-en-el-foro-de-doha-2026-05-12-2026-13-12-34",
-      "destacada": false,
-      "tema": "defiende",
-      "fecha": "Sat, 05 Dec 2026 13:12:34 -0500",
-      "id": 26
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "España: votar contra el dolor",
-      "resumen": "#España: La derrota del sanchismo, providencial para los cubanos, dista de ser la regular transferencia de poder en una desarrollada #democracia occidental.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/internacional/1796472333_70133.html",
-      "destacada": false,
-      "tema": "españa",
-      "fecha": "Sat, 05 Dec 2026 13:05:33 +0100",
-      "id": 27
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Errores puntuales o inoperancia real?: la defensa antiaérea del régimen cubano",
-      "resumen": "¿Cómo funciona la defensa antiaérea de Cuba? El vuelo de una avioneta sobre La Habana expone sus carencias: con cazas inoperativos y sistemas militares anclados en la Guerra Fría.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1796469262_70139.html",
-      "destacada": false,
-      "tema": "errores",
-      "fecha": "Sat, 05 Dec 2026 12:14:22 +0100",
-      "id": 28
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Plane Drops Regime Change Leaflets Over Havana — Cubans React",
-      "resumen": "Belly of The Beast Cuba",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126510-plane-drops-regime-change-leaflets-over-havana-cubans-react.jpg?t=1796467150",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261205/126510/126510-plane-drops-regime-change-leaflets-over-havana-cubans-react",
-      "destacada": false,
-      "tema": "plane",
-      "fecha": "Sat, 05 Dec 26 11:39:00 +0100",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "En Cuba no hay miedo: la cobardía madura y crece en Miami!!!",
-      "resumen": "El Titan de #Cuba",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126509-en-cuba-no-hay-miedo-la-cobardia-madura-y-crece-en-miami.jpg?t=1796467113",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261205/126509/126509-en-cuba-no-hay-miedo-la-cobardia-madura-y-crece-en-miami",
-      "destacada": false,
-      "tema": "miedo",
-      "fecha": "Sat, 05 Dec 26 11:38:00 +0100",
-      "id": 30
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Avioneta que sobrevoló La Habana: La verdadera historia",
-      "resumen": "Guerrero Cubano con su verdad al desnudo",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126508-avioneta-que-sobrevolo-la-habana-la-verdadera-historia.jpg?t=1796467063",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261205/126508/126508-avioneta-que-sobrevolo-la-habana-la-verdadera-historia",
-      "destacada": false,
-      "tema": "avioneta",
-      "fecha": "Sat, 05 Dec 26 11:37:00 +0100",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Trump amenaza de nuevo con que Cuba «pronto será libre», mientras intensifica la asfixia económica, las acciones de injerencia y la guerra de propaganda",
-      "resumen": "Foto: pantalla de La Sexta.",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126507-trump-amenaza-de-nuevo-con-que-cuba-pronto-sera-libre-mientras-intensifica-la-asfixia-economica-las-acciones-de-injerencia-y-la-guerra-de-propaganda.jpg?t=1796466214",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261205/126507/126507-trump-amenaza-de-nuevo-con-que-cuba-pronto-sera-libre-mientras-intensifica-la-asfixia-economica-las-acciones-de-injerencia-y-la-guerra-de-propaganda",
-      "destacada": false,
-      "tema": "trump",
-      "fecha": "Sat, 05 Dec 26 11:16:00 +0100",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba alista a sus campeones de Beisbol5",
-      "resumen": "El equipo antillano sigue a la espera del visado para competir en tierras boricuas",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/deportes/2026-12-05/cuba-alista-a-sus-campeones-de-beisbol5-05-12-2026-11-12-36",
-      "destacada": false,
-      "tema": "alista",
-      "fecha": "Sat, 05 Dec 2026 11:12:36 -0500",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Inauguran en La Habana la XXVIII Feria Internacional de Artesanía",
-      "resumen": "Inaugurada en La Habana la XXVIII Feria Internacional de Artesanía. Foto: ACN...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126504-inauguran-en-la-habana-la-xxviii-feria-internacional-de-artesania.jpg?t=1796465183",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261205/126504/126504-inauguran-en-la-habana-la-xxviii-feria-internacional-de-artesania",
-      "destacada": false,
-      "tema": "inauguran",
-      "fecha": "Sat, 05 Dec 26 11:05:00 +0100",
-      "id": 34
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Piloto que sobrevoló La Habana permanece bajo custodia de autoridades estadounidenses",
-      "resumen": "El ciudadano canadiense, Steve Edwin Mylrea. Foto: Sexi Kurt Rivers/ Facebook....",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126503-piloto-que-sobrevolo-la-habana-permanece-bajo-custodia-de-autoridades-estadounidenses.jpg?t=1796465106",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261205/126503/126503-piloto-que-sobrevolo-la-habana-permanece-bajo-custodia-de-autoridades-estadounidenses",
-      "destacada": false,
-      "tema": "piloto",
-      "fecha": "Sat, 05 Dec 26 11:03:00 +0100",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "PNUD impulsa iniciativa piloto a favor de la gestión de residuos sólidos urbanos en La Habana",
-      "resumen": "Las actividades podrán incluir la limpieza y recogida de residuos, su traslado y disposición adecuad...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126502-pnud-impulsa-iniciativa-piloto-a-favor-de-la-gestion-de-residuos-solidos-urbanos-en-la-habana.jpg?t=1796464981",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261205/126502/126502-pnud-impulsa-iniciativa-piloto-a-favor-de-la-gestion-de-residuos-solidos-urbanos-en-la-habana",
-      "destacada": false,
-      "tema": "impulsa",
-      "fecha": "Sat, 05 Dec 26 11:02:00 +0100",
-      "id": 36
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba denuncia extrema gravedad de entrada ilegal de avioneta, por coincidir con el vuelo de un avión carguero",
-      "resumen": "Cuba calificó de peligroso e irresponsable violación de espacio aéreo La Habana, 4 dic (Prensa Lati...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126501-cuba-denuncia-extrema-gravedad-de-entrada-ilegal-de-avioneta-por-coincidir-con-el-vuelo-de-un-avion-carguero.jpg?t=1796464862",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261205/126501/126501-cuba-denuncia-extrema-gravedad-de-entrada-ilegal-de-avioneta-por-coincidir-con-el-vuelo-de-un-avion-carguero",
-      "destacada": false,
-      "tema": "denuncia",
-      "fecha": "Sat, 05 Dec 26 10:56:00 +0100",
-      "id": 37
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;¡No a las provocaciones, no a la agresión militar!&quot;: denuncias del Movimiento Mexicano de Solidaridad con Cuba y de la Asociación de Cubanos Residentes en México José Martí",
-      "resumen": "Mexicanos y mexicanas denuncian provocación contra Cuba Ciudad de México, 4 dic (Prensa Latina)...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126500-no-a-las-provocaciones-no-a-la-agresion-militar-denuncias-del-movimiento-mexicano-de-solidaridad-con-cuba-y-de-la-asociacion-de-cubanos-residentes-en-mexico-jose-marti.jpg?t=1796464519",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261205/126500/126500-no-a-las-provocaciones-no-a-la-agresion-militar-denuncias-del-movimiento-mexicano-de-solidaridad-con-cuba-y-de-la-asociacion-de-cubanos-residentes-en-mexico-jose-marti",
-      "destacada": false,
-      "tema": "provocaciones",
-      "fecha": "Sat, 05 Dec 26 10:51:00 +0100",
-      "id": 38
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Siguen las condenas a la provocación aérea contra Cuba: desde Bolivia, El Salvador, Guatemala, Colombia, Venezuela, Panamá, Brasil, México e Italia",
-      "resumen": "Sovintern Afrique condena violación de espacio aéreo de Cuba Dakar, 5 dic (Prensa Latina) La organiz...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126499-siguen-las-condenas-a-la-provocacion-aerea-contra-cuba-desde-bolivia-el-salvador-guatemala-colombia-venezuela-panama-brasil-mexico-e-italia.jpg?t=1796463885",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261205/126499/126499-siguen-las-condenas-a-la-provocacion-aerea-contra-cuba-desde-bolivia-el-salvador-guatemala-colombia-venezuela-panama-brasil-mexico-e-italia",
-      "destacada": false,
-      "tema": "siguen",
-      "fecha": "Sat, 05 Dec 26 10:37:00 +0100",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Esperanza terapéutica para la epilepsia farmacorresistente",
-      "resumen": "La ingeniera Tania Guerra Pérez, directora adjunta del Centro de Neurociencias de Cuba (CNEURO), calificó de sumamente prometedores los resultados observados en pacientes mayores de 16 años tratados con el dispositivo",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/ciencia/2026-12-05/esperanza-terapeutica-para-la-epilepsia-farmacorresistente-05-12-2026-08-12-27",
-      "destacada": false,
-      "tema": "esperanza",
-      "fecha": "Sat, 05 Dec 2026 08:12:27 -0500",
-      "id": 40
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "PNUD favorece gestión de residuos sólidos urbanos en Cuba",
-      "resumen": "El Programa de las Naciones Unidas para el Desarrollo (PNUD) impulsa una iniciativa piloto remunerada para mejorar la gestión de los residuos sólidos urbanos en La Habana",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-05/pnud-favorece-gestion-de-residuos-solidos-urbanos-en-cuba-05-12-2026-08-12-09",
-      "destacada": false,
-      "tema": "favorece",
-      "fecha": "Sat, 05 Dec 2026 08:12:09 -0500",
-      "id": 41
+      "id": 50
     }
   ]
 }
