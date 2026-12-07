@@ -1,8 +1,138 @@
 {
-  "fecha": "2026-12-06",
-  "hora": "22:10",
-  "total": 53,
+  "fecha": "2026-12-07",
+  "hora": "03:54",
+  "total": 49,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Estamos vivos y bien»: mensaje desde el perfil de Facebook del piloto canadiense que sobrevoló La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347571-estamos-vivos-bien-mensaje-perfil-facebook-piloto",
+      "destacada": true,
+      "tema": "estamos",
+      "fecha": "Mon, 07 Dec 2026 04:19:14 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Tras ocho meses cerrado, reabrirá Jardín Botánico Nacional de Cuba, uno de los más extensos del mundo",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347558-tras-ocho-meses-cerrado-reabrira-jardin-botanico",
+      "destacada": true,
+      "tema": "meses",
+      "fecha": "Mon, 07 Dec 2026 03:15:24 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Piloto de sobrevuelo provocador a La Habana desaparecido en Everglades",
+      "resumen": "El piloto que voló desde los Cayos de Florida hasta Cuba para lanzar panfletos sobre La Habana el viernes, estrelló su avioneta en algún lugar de los Everglades el domingo y se encuentra desaparecido, informó el jefe de la Policía del Condado Monroe. The post Piloto de sobrevuelo provocador a La Hab",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/06/piloto-de-sobrevuelo-provocador-a-la-habana-desaparecido-en-everglades/",
+      "destacada": true,
+      "tema": "piloto",
+      "fecha": "Mon, 07 Dec 2026 02:57:46 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El método infalible para el carbón: cubana comparte estrategia de supervivencia",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347569-metodo-infalible-carbon-cubana-comparte-estrategia",
+      "destacada": true,
+      "tema": "método",
+      "fecha": "Mon, 07 Dec 2026 02:45:37 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Jornada de contrastes en el mercado informal cubano: el dólar resiste y el euro cae",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e209395-s27061-nid347567-jornada-contrastes-mercado-informal-cubano-dolar",
+      "destacada": true,
+      "tema": "tipo_cambio",
+      "fecha": "Mon, 07 Dec 2026 02:02:10 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Piloto que sobrevoló Cuba en avioneta se encuentra desaparecido tras estrellarse en los Everglades",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e208512-s27061-nid347568-piloto-sobrevolo-cuba-avioneta-encuentra",
+      "destacada": false,
+      "tema": "piloto",
+      "fecha": "Mon, 07 Dec 2026 01:37:41 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Brasileños expresan solidaridad con Cuba en Curitiba",
+      "resumen": "Brasilia, 6 dic (Prensa Latina) Integrantes de organizaciones sociales y movimientos políticos brasileños expresaron su solidaridad con Cuba y condenaron la violación de su espacio aéreo, durante un encuentro en Curitiba, Paraná, difundió hoy el consulado de la isla en São Paulo. The post Brasileños",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/brasilenos-expresan-solidaridad-con-cuba-en-curitiba/",
+      "destacada": false,
+      "tema": "brasileños",
+      "fecha": "Mon, 07 Dec 2026 01:27:49 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Qué empresas extranjeras que hacen negocios en Cuba se exponen a sanciones de EE.UU.? Esto establece el Registro Federal",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e208933-s27061-nid347562-empresas-extranjeras-hacen-negocios-cuba-exponen",
+      "destacada": false,
+      "tema": "empresas",
+      "fecha": "Mon, 07 Dec 2026 01:03:17 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cubanos en Artemisa esperan que empeore el tiempo para recuperar más mercancías del barco naufragado",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-07-u1-e135253-s27061-nid347564-cubanos-artemisa-esperan-empeore-tiempo-recuperar",
+      "destacada": false,
+      "tema": "cubanos",
+      "fecha": "Mon, 07 Dec 2026 00:58:29 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Titán",
+      "resumen": "El legado de Maceo, Frank País y los héroes de la Operación Tributo reafirma que Cuba, aunque pequeña, se engrandece en la valentía, el sacrificio y la defensa de su soberanía",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261206/titan/",
+      "destacada": false,
+      "tema": "titán",
+      "fecha": "Mon, 07 Dec 2026 00:57:51 +0000",
+      "id": 10
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
@@ -11,75 +141,10 @@
       "resumen": "El régimen de Cuba, a través de su vicecanciller Anayansi Rodríguez Camejo, termina su participación en el Foro de Doha sin anunciar acuerdos ni ayudas concretas, entre discursos de baja intensidad.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1796594903_70155.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "palabras",
       "fecha": "Sun, 06 Dec 2026 23:08:23 +0100",
-      "id": 1
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Así sobrevive una de las tradiciones pesqueras más singulares de Cuba: La captura del tetí",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e135253-s27061-nid347543-asi-sobrevive-tradiciones-pesqueras-singulares-cuba",
-      "destacada": true,
-      "tema": "sobrevive",
-      "fecha": "Sun, 06 Dec 2026 22:03:34 +0100",
-      "id": 2
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba regula el trabajo de sus aduaneros: Ni regalos, ni celulares personales, ni dinero durante los controles",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208933-s27061-nid347540-cuba-regula-trabajo-sus-aduaneros-ni-regalos-ni",
-      "destacada": true,
-      "tema": "regula",
-      "fecha": "Sun, 06 Dec 2026 21:47:41 +0100",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Mujeres del mundo condenan en México bloqueo de EEUU a Cuba",
-      "resumen": "Ciudad de México, 6 dic (Prensa Latina) EL XVIII Congreso de la Federación Democrática Internacional de Mujeres (FDIM) condenó hoy en México el bloqueo económico, comercial y financiero impuesto por Estados Unidos a Cuba y denunció el cerco energético. The post Mujeres del mundo condenan en México b",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/mujeres-del-mundo-condenan-en-mexico-bloqueo-de-eeuu-a-cuba/",
-      "destacada": true,
-      "tema": "mujeres",
-      "fecha": "Sun, 06 Dec 2026 21:45:26 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Entregan en Cuba alta condecoración a gastroenterólogo",
-      "resumen": "La Habana, 6 dic (Prensa Latina) El profesor titular y doctor en Ciencias Médicas Felipe Piñol resultó condecorado con la orden Carlos J. Finlay, el más alto reconocimiento en el sector en Cuba, indicaron hoy oficialmente. The post Entregan en Cuba alta condecoración a gastroenterólogo first appeare",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/entregan-en-cuba-alta-condecoracion-a-gastroenterologo/",
-      "destacada": true,
-      "tema": "entregan",
-      "fecha": "Sun, 06 Dec 2026 21:40:23 +0000",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Piloto que sobrevoló La Habana sufre una emergencia aérea durante un nuevo vuelo y se ve obligado a amerizar",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e135253-s27061-nid347544-piloto-sobrevolo-habana-sufre-emergencia-aerea",
-      "destacada": false,
-      "tema": "piloto",
-      "fecha": "Sun, 06 Dec 2026 21:32:02 +0100",
-      "id": 6
+      "id": 11
     },
     {
       "categoria": "sociedad",
@@ -92,20 +157,7 @@
       "destacada": false,
       "tema": "cubano",
       "fecha": "Sun, 06 Dec 2026 21:13:39 +0000",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Mucho homenaje a Fidel Castro, pero el robo a los clientes campea en los comercios de Santiago de Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e209363-s27061-nid347539-mucho-homenaje-fidel-castro-robo-clientes-campea",
-      "destacada": false,
-      "tema": "mucho",
-      "fecha": "Sun, 06 Dec 2026 21:06:39 +0100",
-      "id": 8
+      "id": 12
     },
     {
       "categoria": "sociedad",
@@ -118,20 +170,7 @@
       "destacada": false,
       "tema": "diago",
       "fecha": "Sun, 06 Dec 2026 21:04:46 +0000",
-      "id": 9
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Béisbol cubano: Vegueros remontan y avanzan a la final occidental",
-      "resumen": "La Habana, 6 dic (Prensa Latina) Vegueros de Pinar del Río remontaron hoy un marcador adverso para vencer 7-6 a Elefantes de Cienfuegos, completar la barrida y avanzar a la disputa de la corona occidental de la 65 Serie Nacional de Béisbol. The post Béisbol cubano: Vegueros remontan y avanzan a la f",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/beisbol-cubano-vegueros-remontan-y-avanzan-a-la-final-occidental/",
-      "destacada": false,
-      "tema": "béisbol",
-      "fecha": "Sun, 06 Dec 2026 20:55:48 +0000",
-      "id": 10
+      "id": 13
     },
     {
       "categoria": "politica",
@@ -144,33 +183,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Sun, 06 Dec 2026 20:52:12 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Otro país abriría una nueva vía a la ciudadanía por descendencia: ¿qué cubanos podrían beneficiarse?",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208933-s27061-nid347538-otro-pais-abriria-nueva-ciudadania-descendencia",
-      "destacada": false,
-      "tema": "abriría",
-      "fecha": "Sun, 06 Dec 2026 20:46:10 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Prensa Latina estrena plataforma de comercio electrónico",
-      "resumen": "La Habana, 6 dic (Prensa Latina) La Agencia Informativa Prensa Latina presentó Foco en Vivo, una plataforma electrónica especializada en la comercialización de fotografías, videos y otros contenidos históricos y de actualidad sobre Cuba, América Latina y otras regiones. The post Prensa Latina estren",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/06/prensa-latina-estrena-plataforma-de-comercio-electronico/",
-      "destacada": false,
-      "tema": "transporte",
-      "fecha": "Sun, 06 Dec 2026 20:41:19 +0000",
-      "id": 13
+      "id": 14
     },
     {
       "categoria": "sociedad",
@@ -183,19 +196,6 @@
       "destacada": false,
       "tema": "martí",
       "fecha": "Sun, 06 Dec 2026 20:26:01 +0000",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Llegó a EE.UU. en 1975 y ahora está detenido por ICE: Magistrada recomienda negar la libertad a este cubano",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-06-u1-e208933-s27061-nid347536-llego-eeuu-1975-ahora-esta-detenido-ice-magistrada",
-      "destacada": false,
-      "tema": "llegó",
-      "fecha": "Sun, 06 Dec 2026 20:19:50 +0100",
       "id": 15
     },
     {
@@ -212,19 +212,6 @@
       "id": 16
     },
     {
-      "categoria": "transporte",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Viaje al centro del cariño",
-      "resumen": "La agencia de viajes Cubatur Varadero regaló una jornada de diversión a niños y adolescentes del hogar sin amparo parental en Cárdenas",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261206/viaje-al-centro-del-carino/",
-      "destacada": false,
-      "tema": "viaje",
-      "fecha": "Sun, 06 Dec 2026 19:28:06 +0000",
-      "id": 17
-    },
-    {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
       "fuente_tipo": "alternativa",
@@ -235,7 +222,7 @@
       "destacada": false,
       "tema": "feminicidios",
       "fecha": "Sun, 06 Dec 2026 19:23:49 +0100",
-      "id": 18
+      "id": 17
     },
     {
       "categoria": "transporte",
@@ -248,7 +235,7 @@
       "destacada": false,
       "tema": "transporte",
       "fecha": "Sun, 06 Dec 2026 19:04:27 +0000",
-      "id": 19
+      "id": 18
     },
     {
       "categoria": "politica",
@@ -261,7 +248,7 @@
       "destacada": false,
       "tema": "trabajadores",
       "fecha": "Sun, 06 Dec 2026 18:40:27 +0000",
-      "id": 20
+      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -274,7 +261,7 @@
       "destacada": false,
       "tema": "verso",
       "fecha": "Sun, 06 Dec 2026 18:33:22 +0000",
-      "id": 21
+      "id": 20
     },
     {
       "categoria": "sociedad",
@@ -287,20 +274,7 @@
       "destacada": false,
       "tema": "albañil",
       "fecha": "Sun, 06 Dec 2026 18:00:09 +0100",
-      "id": 22
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Recuerdan en Matanzas 27 años del inicio de la Batalla de Ideas",
-      "resumen": "En la marcha de este 6 de diciembre se pidió respetar la soberanía cubana y la eliminación del bloqueo del gobierno de los Estados Unidos",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261206/recuerdan-en-matanzas-27-anos-del-inicio-de-la-batalla-de-ideas/",
-      "destacada": false,
-      "tema": "recuerdan",
-      "fecha": "Sun, 06 Dec 2026 17:39:40 +0000",
-      "id": 23
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -313,7 +287,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Sun, 06 Dec 2026 17:25:54 +0000",
-      "id": 24
+      "id": 22
     },
     {
       "categoria": "sociedad",
@@ -326,20 +300,7 @@
       "destacada": false,
       "tema": "todos",
       "fecha": "Sun, 06 Dec 2026 17:05:28 +0100",
-      "id": 25
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Festival de Cine de La Habana, entre la memoria y el algoritmo",
-      "resumen": "El X Taller Internacional Oportunidades y Desafíos del Audiovisual analiza los retos y beneficios de la inteligencia artificial, en diálogo con la pregunta central del 47 Festival Internacional del Nuevo Cine Latinoamericano: ¿El cine es real?",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261206/festival-de-cine-de-la-habana-entre-la-memoria-y-el-algoritmo/",
-      "destacada": false,
-      "tema": "festival",
-      "fecha": "Sun, 06 Dec 2026 16:58:36 +0000",
-      "id": 26
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -352,20 +313,7 @@
       "destacada": false,
       "tema": "nadie",
       "fecha": "Sun, 06 Dec 2026 16:56:50 +0100",
-      "id": 27
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Una estocada al bloqueo",
-      "resumen": "En el Municipio Especial Isla de la Juventud el esfuerzo de trabajadores de la empresa eléctrica, de entidades estatales pineras y del resto del país, así como del sector privado, dieron sus frutos con la inauguración del parque solar fotovoltaico Universidad 2",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261206/una-estocada-al-bloqueo/",
-      "destacada": false,
-      "tema": "estocada",
-      "fecha": "Sun, 06 Dec 2026 16:52:13 +0000",
-      "id": 28
+      "id": 24
     },
     {
       "categoria": "transporte",
@@ -378,7 +326,7 @@
       "destacada": false,
       "tema": "bienestar",
       "fecha": "Sun, 06 Dec 2026 16:31:24 +0000",
-      "id": 29
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -391,7 +339,7 @@
       "destacada": false,
       "tema": "peligro",
       "fecha": "Sun, 06 Dec 2026 16:24:27 +0000",
-      "id": 30
+      "id": 26
     },
     {
       "categoria": "politica",
@@ -404,7 +352,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sun, 06 Dec 2026 14:43:50 +0000",
-      "id": 31
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -417,7 +365,7 @@
       "destacada": false,
       "tema": "campaña",
       "fecha": "Sun, 06 Dec 2026 14:37:20 -0500",
-      "id": 32
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -430,7 +378,7 @@
       "destacada": false,
       "tema": "espacio",
       "fecha": "Sun, 06 Dec 2026 14:30:43 +0000",
-      "id": 33
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -443,7 +391,7 @@
       "destacada": false,
       "tema": "entregar",
       "fecha": "Sun, 06 Dec 2026 14:17:03 +0100",
-      "id": 34
+      "id": 30
     },
     {
       "categoria": "salud",
@@ -456,7 +404,7 @@
       "destacada": false,
       "tema": "cubanos",
       "fecha": "Sun, 06 Dec 2026 13:32:18 -0500",
-      "id": 35
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -469,7 +417,7 @@
       "destacada": false,
       "tema": "rituales",
       "fecha": "Sun, 06 Dec 2026 13:18:28 +0100",
-      "id": 36
+      "id": 32
     },
     {
       "categoria": "politica",
@@ -482,7 +430,7 @@
       "destacada": false,
       "tema": "eduardo",
       "fecha": "Sun, 06 Dec 2026 13:12:52 -0500",
-      "id": 37
+      "id": 33
     },
     {
       "categoria": "energia",
@@ -495,7 +443,7 @@
       "destacada": false,
       "tema": "pesos",
       "fecha": "Sun, 06 Dec 2026 13:07:59 +0000",
-      "id": 38
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -508,7 +456,7 @@
       "destacada": false,
       "tema": "madre",
       "fecha": "Sun, 06 Dec 2026 12:56:52 -0500",
-      "id": 39
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -521,7 +469,7 @@
       "destacada": false,
       "tema": "políticas",
       "fecha": "Sun, 06 Dec 26 12:30:00 +0100",
-      "id": 40
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -534,7 +482,7 @@
       "destacada": false,
       "tema": "angola",
       "fecha": "Sun, 06 Dec 26 12:28:00 +0100",
-      "id": 41
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -547,7 +495,7 @@
       "destacada": false,
       "tema": "sovintern",
       "fecha": "Sun, 06 Dec 26 12:24:00 +0100",
-      "id": 42
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -560,7 +508,7 @@
       "destacada": false,
       "tema": "legisladoras",
       "fecha": "Sun, 06 Dec 26 12:20:00 +0100",
-      "id": 43
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -573,7 +521,7 @@
       "destacada": false,
       "tema": "advirtió",
       "fecha": "Sun, 06 Dec 2026 12:02:03 +0000",
-      "id": 44
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -586,7 +534,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Sun, 06 Dec 2026 12:00:00 -0500",
-      "id": 45
+      "id": 41
     },
     {
       "categoria": "politica",
@@ -599,7 +547,7 @@
       "destacada": false,
       "tema": "recibió",
       "fecha": "Sun, 06 Dec 26 11:58:00 +0100",
-      "id": 46
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -612,7 +560,7 @@
       "destacada": false,
       "tema": "liberan",
       "fecha": "Sun, 06 Dec 26 11:52:00 +0100",
-      "id": 47
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -625,7 +573,7 @@
       "destacada": false,
       "tema": "cargan",
       "fecha": "Sun, 06 Dec 26 11:09:00 +0100",
-      "id": 48
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -638,7 +586,7 @@
       "destacada": false,
       "tema": "desea",
       "fecha": "Sun, 06 Dec 2026 10:43:17 -0500",
-      "id": 49
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -651,7 +599,7 @@
       "destacada": false,
       "tema": "director",
       "fecha": "Sun, 06 Dec 2026 09:20:34 -0500",
-      "id": 50
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -664,7 +612,7 @@
       "destacada": false,
       "tema": "cubano",
       "fecha": "Sun, 06 Dec 2026 08:00:00 -0500",
-      "id": 51
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -677,7 +625,7 @@
       "destacada": false,
       "tema": "santa",
       "fecha": "Sun, 06 Dec 2026 07:00:30 -0500",
-      "id": 52
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -690,7 +638,7 @@
       "destacada": false,
       "tema": "habla",
       "fecha": "Sun, 06 Dec 2026 07:00:00 -0500",
-      "id": 53
+      "id": 49
     }
   ]
 }
