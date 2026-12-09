@@ -1,20 +1,449 @@
 {
   "fecha": "2026-12-09",
-  "hora": "01:31",
-  "total": 57,
+  "hora": "13:57",
+  "total": 56,
   "noticias": [
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Acusado un canadiense de viajar a Cuba para tener sexo con menores",
+      "resumen": "Michel Grondin puede sumarse a los extranjeros condenados en EEUU por delitos sexuales cometidos en Cuba. Al menos dos elementos convierten a menores de la Isla en blancos vulnerables para depredadores sexuales.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1796823799_70186.html",
+      "destacada": true,
+      "tema": "acusado",
+      "fecha": "Wed, 09 Dec 2026 14:43:19 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«¿Le quité el futuro a mi niño?»: Cubana con I-220A revela por qué abandonó Estados Unidos y regresó a Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-09-u65722-e65722-s27065-nid347725-le-quite-futuro-mi-nino-cubana-220a-revela",
+      "destacada": true,
+      "tema": "quité",
+      "fecha": "Wed, 09 Dec 2026 14:22:15 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¡No se quedó callado! Cubano responde a quienes acusan a los emigrantes de tomarse la Coca-Cola del olvido",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-09-u65722-e65722-s27065-nid347724-quedo-callado-cubano-responde-quienes-acusan",
+      "destacada": true,
+      "tema": "quedó",
+      "fecha": "Wed, 09 Dec 2026 14:16:42 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¡Orgulloso de ser oriental! Cubano estalla contra quienes desprecian a la gente de Oriente y les canta las cuarenta",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-09-u65722-e65722-s27065-nid347723-orgulloso-ser-oriental-cubano-estalla-contra",
+      "destacada": true,
+      "tema": "orgulloso",
+      "fecha": "Wed, 09 Dec 2026 14:11:03 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«¿Qué cubano no se fajó por la raspa?»: Cubana enseña a preparar cremitas de leche y desata la nostalgia en redes",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-09-u65722-e65722-s27065-nid347722-cubano-fajo-raspa-cubana-ensena-preparar-cremitas",
+      "destacada": true,
+      "tema": "cubano",
+      "fecha": "Wed, 09 Dec 2026 13:58:30 +0100",
+      "id": 5
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "15 cadenas perpetuas por asesinatos en diez meses, la respuesta penal en Cuba frente a la inseguridad",
+      "titulo": "La Seguridad del Estado amenaza con procesar a periodistas de 'La Hora de Cuba'",
+      "resumen": "Iris Mariño y Alejandra García fueron interrogadas y 'advertidas' tras una citación exprés de la Seguridad del Estado. Las acusa de establecer contacto con \"elementos contrarrevolucionarios\".",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/derechos-humanos/1796820184_70185.html",
+      "destacada": false,
+      "tema": "seguridad",
+      "fecha": "Wed, 09 Dec 2026 13:43:04 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Joven soldado cubano aparece muerto de un disparo durante el Servicio Militar Obligatorio en San Antonio de los Baños",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-09-u1-e207888-s27061-nid347720-joven-soldado-cubano-aparece-muerto-disparo-durante",
+      "destacada": false,
+      "tema": "joven",
+      "fecha": "Wed, 09 Dec 2026 13:33:08 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Dron de vigilancia de la US Navy sobrevuela aguas de Cuba en aparente patrón de órbita frente a la costa noroccidental",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-09-u1-e207888-s27061-nid347715-dron-vigilancia-us-navy-sobrevuela-aguas-cuba",
+      "destacada": false,
+      "tema": "vigilancia",
+      "fecha": "Wed, 09 Dec 2026 12:37:42 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "'Cubadebate' cuestiona el negocio de las pipas de agua en Cuba pero omite preguntas",
+      "resumen": "Cubadebate se entera de que el agua en Cuba dejó de ser un derecho para convertirse en un lujo y critica los precios, que se han multiplicado por 30 en cinco años. Pero no lo dice todo.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1796815609_70184.html",
+      "destacada": false,
+      "tema": "cubadebate",
+      "fecha": "Wed, 09 Dec 2026 12:26:49 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "La amenaza como método: Cuba y la ley del más fuerte",
+      "resumen": "La Habana en tiempos de bloqueo. Foto: Jorge Gil Gimeno....",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126588-la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte.jpg?t=1796814748",
+      "enlace_original": "https://www.cubainformacion.tv/opinion/20261209/126588/126588-la-amenaza-como-metodo-cuba-y-la-ley-del-mas-fuerte",
+      "destacada": false,
+      "tema": "amenaza",
+      "fecha": "Wed, 09 Dec 26 12:09:00 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Festival de solidaridad con Cuba y en homenaje a Silvio Rodríguez recaudará fondos para paneles solares: Rosario, 14 de diciembre",
+      "resumen": "Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126587-festival-de-solidaridad-con-cuba-y-en-homenaje-a-silvio-rodriguez-recaudara-fondos-para-paneles-solares-rosario-14-de-diciembre.jpg?t=1796814442",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261209/126587/126587-festival-de-solidaridad-con-cuba-y-en-homenaje-a-silvio-rodriguez-recaudara-fondos-para-paneles-solares-rosario-14-de-diciembre",
+      "destacada": false,
+      "tema": "festival",
+      "fecha": "Wed, 09 Dec 26 12:04:00 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://eltoque.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El dólar baja a 970 CUP, pero persiste la dispersión en el mercado",
+      "resumen": "El peso cubano hila su tercera jornada consecutiva de apreciación frente al dólar en el mercado informal.",
+      "imagen_url": "https://imagedelivery.net/ue4aG0YFlZz5n2eXb6lOxg/2023_11_13_Mederos_CUP_4_27cf0d5515.jpg/width=1920,quality=75,fit=scale-down,dpr=1,slow-connection-quality=40",
+      "enlace_original": "https://eltoque.com/el-dolar-informal-acumula-tres-dias-a-la-baja-y-cede-terreno-en-diciembre-mientras-el-dolar",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Wed, 09 Dec 2026 12:00:00 GMT",
+      "id": 12
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El dólar cierra 2026 con una subida del 117%: de 450 a 975 pesos en doce meses",
+      "resumen": "El economista Pavel Vidal calcula que, en un escenario moderado, la divisa estadounidense llegará a 2027 cambiándose por 1.012 pesos cubanos",
+      "imagen_url": "https://static.14ymedio.com/clip/e65d610f-f538-4577-84a7-ee8ed32d1579_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/dolar-cierra-2026-subida-117_1_1134289.html",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Wed, 09 Dec 2026 11:59:26 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Detenido en Miami un canadiense por intento de abuso sexual a menores en Cuba",
+      "resumen": "Los agentes de aduanas hallaron en su teléfono mensajes alarmantes. En uno de ellos, proponía a una menor 100 dólares por tres horas de relaciones sexuales",
+      "imagen_url": "https://static.14ymedio.com/clip/ff5144aa-31c6-4b7d-83b1-2d74a25af22b_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/internacional/detenido-miami-canadiense-abuso-sexual_1_1134288.html",
+      "destacada": false,
+      "tema": "detenido",
+      "fecha": "Wed, 09 Dec 2026 11:50:24 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba, dispuesta a negociar sobre reformas políticas con EE UU",
+      "resumen": "Ernesto Soberón dice a 'Newsweek' que La Habana hablará de derechos humanos con Washington pero “con reciprocidad”",
+      "imagen_url": "https://static.14ymedio.com/clip/4b788144-0309-4ff1-be52-1eec498a79d0_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/cuba-dispuesta-negociar-reformas-politicas_1_1134286.html",
+      "destacada": false,
+      "tema": "dispuesta",
+      "fecha": "Wed, 09 Dec 2026 11:48:37 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Brasil sella 22 proyectos de salud con La Habana y declara su 'indignación' con el embargo",
+      "resumen": "El ministro que impulsó Más Médicos se va de Cuba con \"esperanza\" y con un plan de cooperación para cuatro años. La Habana lo presenta como respaldo político en plena crisis sanitaria. #Brasil",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1796812054_70183.html",
+      "destacada": false,
+      "tema": "brasil",
+      "fecha": "Wed, 09 Dec 2026 11:27:34 +0100",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Reabrirá el Jardín Botánico Nacional el 22 de diciembre",
+      "resumen": "Tras ocho meses de cierre al público, el Jardín Botánico Nacional reabrirá el 22 de diciembre de este año como homenaje a los educadores cubanos. The post Reabrirá el Jardín Botánico Nacional el 22 de diciembre first appeared on Cubadebate.",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/09/reabrira-el-jardin-botanico-nacional-el-22-de-diciembre2/",
+      "destacada": false,
+      "tema": "reabrirá",
+      "fecha": "Wed, 09 Dec 2026 10:40:52 +0000",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Condenas a cadena perpetua no bastan para erradicar feminicidios en Cuba, advierten activistas",
+      "resumen": "El Observatorio de Género Alas Tensas (OGAT) cuestionó la divulgación de las condenas a cadena perpetua en Cuba al advertir que la severidad de los castigos no sustituye políticas efectivas de prevención, protección y reparación frente a la violencia machista.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/las-condenas-a-cadena-perpetua-no-bastan-para-erradicar-los-feminicidios-en-cuba-advierten-feministas/485899.html",
+      "destacada": false,
+      "tema": "condenas",
+      "fecha": "Wed, 09 Dec 2026 08:28:15 -0500",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Participará Vice Primera Ministra de Cuba en reunión del Consejo Intergubernamental Euroasiático en Moscú",
+      "resumen": "La vice primera ministra de la República de Cuba, Inés María Chapman Waugh, arribó este miércoles a Moscú, al frente de la delegación cubana que participará en la reunión del Consejo Intergubernamental de la Unión Económica Euroasiática (UEEA), prevista para los días 10 y 11 de diciembre",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-09/participara-vice-primera-ministra-de-cuba-en-reunion-del-consejo-intergubernamental-euroasiatico-en-moscu-09-12-2026-08-12-28",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Wed, 09 Dec 2026 08:12:28 -0500",
+      "id": 19
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Martinoticias AM",
+      "resumen": "Revista informativa con los últimos acontecimientos ocurridos en Cuba y el mundo. Con entrevistas y temas de actualidad relacionados a la política, la economía y de interés general.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/484984.html",
+      "destacada": false,
+      "tema": "martinoticias",
+      "fecha": "Wed, 09 Dec 2026 08:00:00 -0500",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Habana dice estar lista para hablar de 'todo' con Trump, pero exige revisar derechos humanos en EEUU",
+      "resumen": "¿Qué propone el régimen cubano para negociar con Donald Trump? #RelacionesCubaEEUU #EEUU",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1796798426_70182.html",
+      "destacada": false,
+      "tema": "habana",
+      "fecha": "Wed, 09 Dec 2026 07:40:26 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba Habla: \"A ver si se acaba la necesidad y el hambre que hay aquí”",
+      "resumen": "“Yo estoy de acuerdo con eso” dice cubano desde la capital acerca de la presión de la administración Trump al regimen de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/cuba-habla-a-ver-si-se-acaba-la-necesidad-y-el-hambre-que-hay-aqu%c3%ad/485830.html",
+      "destacada": false,
+      "tema": "habla",
+      "fecha": "Wed, 09 Dec 2026 07:00:00 -0500",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "&quot;El país invisible&quot;, novela del gran actor cubano Vladimir Cruz, será presentada en Madrid el viernes 11 de diciembre",
+      "resumen": "El encuentro tendrá lugar en Casa de Fieras, Biblioteca Eugenio Trías, Parque del Retiro, Madrid, el...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126586-el-pais-invisible-novela-del-gran-actor-cubano-vladimir-cruz-sera-presentada-en-madrid-el-viernes-11-de-diciembre.jpg?t=1796796326",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261209/126586/126586-el-pais-invisible-novela-del-gran-actor-cubano-vladimir-cruz-sera-presentada-en-madrid-el-viernes-11-de-diciembre",
+      "destacada": false,
+      "tema": "invisible",
+      "fecha": "Wed, 09 Dec 26 06:57:00 +0100",
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "La avioneta, el silencio de Washington y la respuesta de Cuba",
+      "resumen": "Pensar la Historia con Eliades Acosta",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126585-la-avioneta-el-silencio-de-washington-y-la-respuesta-de-cuba.jpg?t=1796795715",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261209/126585/126585-la-avioneta-el-silencio-de-washington-y-la-respuesta-de-cuba",
+      "destacada": false,
+      "tema": "avioneta",
+      "fecha": "Wed, 09 Dec 26 06:55:00 +0100",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuando el futuro agradece la solidaridad: donación de 20 toneladas de alimentos de la Plataforma Cuba Solidarity Now, desde varios países de África",
+      "resumen": "Iliana García Giraldino - Siempre con Cuba",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126584-cuando-el-futuro-agradece-la-solidaridad-donacion-de-20-toneladas-de-alimentos-de-la-plataforma-cuba-solidarity-now-desde-varios-paises-de-africa.jpg?t=1796795489",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261209/126584/126584-cuando-el-futuro-agradece-la-solidaridad-donacion-de-20-toneladas-de-alimentos-de-la-plataforma-cuba-solidarity-now-desde-varios-paises-de-africa",
+      "destacada": false,
+      "tema": "futuro",
+      "fecha": "Wed, 09 Dec 26 06:48:00 +0100",
+      "id": 25
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Ejecuciones extrajudiciales, &quot;cacerías&quot; de migrantes, rampante brutalidad policial, retroceso en derechos de las mujeres: Cuba denuncia la violación de DDHH en EE. UU.",
+      "resumen": "Foto: BrunoRguezP/X.",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126583-ejecuciones-extrajudiciales-cacerias-de-migrantes-rampante-brutalidad-policial-retroceso-en-derechos-de-las-mujeres-cuba-denuncia-la-violacion-de-ddhh-en-ee-uu.jpg?t=1796794759",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261209/126583/126583-ejecuciones-extrajudiciales-cacerias-de-migrantes-rampante-brutalidad-policial-retroceso-en-derechos-de-las-mujeres-cuba-denuncia-la-violacion-de-ddhh-en-ee-uu",
+      "destacada": false,
+      "tema": "ejecuciones",
+      "fecha": "Wed, 09 Dec 26 06:36:00 +0100",
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Que el último apague la luz",
+      "resumen": "La agresión reforzada hacia Cuba aparece como un “asunto personal” de Rubio García, bajo el entendid...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126582-que-el-ultimo-apague-la-luz.jpg?t=1796794404",
+      "enlace_original": "https://www.cubainformacion.tv/opinion/20261209/126582/126582-que-el-ultimo-apague-la-luz",
+      "destacada": false,
+      "tema": "último",
+      "fecha": "Wed, 09 Dec 26 06:32:00 +0100",
+      "id": 27
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Elenco del filme cubano La Fiesta destaca su carácter universal",
+      "resumen": "La Habana, 8 dic (Prensa Latina) Parte del elenco y realizadores de La Fiesta, del director Gerardo...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126581-elenco-del-filme-cubano-la-fiesta-destaca-su-caracter-universal.jpg?t=1796794227",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261209/126581/126581-elenco-del-filme-cubano-la-fiesta-destaca-su-caracter-universal",
+      "destacada": false,
+      "tema": "elenco",
+      "fecha": "Wed, 09 Dec 26 06:29:00 +0100",
+      "id": 28
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Estelar exvoleibolista Mireya Luis recibió el Collar de Oro de África",
+      "resumen": "La leyenda del voleibol cubano fue homenajeada en Rabat, Marruecos, en una ceremonia que reunió a de...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126580-estelar-exvoleibolista-mireya-luis-recibio-el-collar-de-oro-de-africa.jpg?t=1796794160",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261209/126580/126580-estelar-exvoleibolista-mireya-luis-recibio-el-collar-de-oro-de-africa",
+      "destacada": false,
+      "tema": "estelar",
+      "fecha": "Wed, 09 Dec 26 06:27:00 +0100",
+      "id": 29
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba, en el Coliseo, aplaude la vida de Alcides Sagarra Carón",
+      "resumen": "Desde las nueve de la mañana, y hasta las 12 del mediodía de hoy, el pueblo, sus alumnos, sus compa...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126579-cuba-en-el-coliseo-aplaude-la-vida-de-alcides-sagarra-caron.jpg?t=1796794039",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261209/126579/126579-cuba-en-el-coliseo-aplaude-la-vida-de-alcides-sagarra-caron",
+      "destacada": false,
+      "tema": "coliseo",
+      "fecha": "Wed, 09 Dec 26 06:24:00 +0100",
+      "id": 30
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Debates sobre paisajes culturales cafetaleros en Santiago de Cuba",
+      "resumen": "Desde este martes y hasta el viernes expertos e investigadores vinculados a la agroindustria cafetalera y sus entornos se encontrarán para reflexionar y aportar ideas bajo el slogan: Un patrimonio para el futuro",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261209/debates-sobre-paisajes-culturales-cafetaleros-en-santiago-de-cuba/",
+      "destacada": false,
+      "tema": "debates",
+      "fecha": "Wed, 09 Dec 2026 05:02:46 +0000",
+      "id": 31
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuando el agua no llega al grifo: Un negocio redondo sobre la sed (+Fotos)",
+      "resumen": "El abasto de agua en la capital sigue siendo uno de los problemas más acuciantes, con varias variables que complejizan la situación. Aunque desde el gobierno central se impulsan programas para la recuperación del servicio, todavía hay miles de habitantes sin un servicio estable. Cubadebate se acerca",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/09/cuando-el-agua-no-llega-al-grifo-un-negocio-redondo-sobre-la-sed-fotos/",
+      "destacada": false,
+      "tema": "llega",
+      "fecha": "Wed, 09 Dec 2026 04:04:40 +0000",
+      "id": 32
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "15 cadenas perpetuas por asesinatos en diez meses, la respuesta penal que confirma la inseguridad en Cuba",
       "resumen": "La ola de inseguridad y delitos que vive #Cuba llega a la prensa oficial pasada por agua, pero el trasfondo es evidente.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1796777286_70180.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "cadenas",
       "fecha": "Wed, 09 Dec 2026 01:48:06 +0100",
-      "id": 1
+      "id": 33
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba al Día",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/484982.html",
+      "destacada": false,
+      "tema": "",
+      "fecha": "Wed, 09 Dec 2026 00:00:30 -0500",
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -24,10 +453,10 @@
       "resumen": "El piloto canadiense #StevenMylrea pone en ascuas al régimen de #Cuba, que dice estar preparado para impedir nuevas incursiones.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1796769929_70179.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "tolerará",
       "fecha": "Tue, 08 Dec 2026 23:45:29 +0100",
-      "id": 2
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -37,10 +466,10 @@
       "resumen": "El régimen de Cuba utiliza los traslados penitenciarios como castigo contra los presos políticos, alejándolos de sus familias y dificultando las visitas. Los casos de Danisbel Labrada Morales y Ediolvis Marín Mora así lo demuestran. #DerechosHumanos",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/derechos-humanos/1796767529_70177.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "castigo",
       "fecha": "Tue, 08 Dec 2026 23:05:29 +0100",
-      "id": 3
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -50,23 +479,10 @@
       "resumen": "Los agentes dijeron a las reporteras Iris Mariño y Alejandra García que podían incurrir en delitos al contactar con \"elementos contrarrevolucionarios\"",
       "imagen_url": "https://static.14ymedio.com/clip/b6430bb0-9c92-4e9c-bef5-b6a91f790fda_source-aspect-ratio_default_0.jpg",
       "enlace_original": "https://www.14ymedio.com/cuba/seguridad-advierte-periodistas-hora-cuba_1_1134273.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "seguridad",
       "fecha": "Tue, 08 Dec 2026 22:57:46 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba no tolerará impunidad ante la violación de espacio aéreo: Minrex",
-      "resumen": "La Habana, 8 dic (Prensa Latina) El Ministerio de Relaciones Exteriores de Cuba aseguró hoy que la ...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126574-cuba-no-tolerara-impunidad-ante-la-violacion-de-espacio-aereo-minrex.jpg?t=1796761526",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261208/126574/126574-cuba-no-tolerara-impunidad-ante-la-violacion-de-espacio-aereo-minrex",
-      "destacada": true,
-      "tema": "tolerará",
-      "fecha": "Tue, 08 Dec 26 21:24:00 +0100",
-      "id": 5
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -79,20 +495,20 @@
       "destacada": false,
       "tema": "recuerdan",
       "fecha": "Tue, 08 Dec 2026 21:23:37 +0000",
-      "id": 6
+      "id": 38
     },
     {
-      "categoria": "salud",
-      "fuente": "https://www.cubainformacion.tv",
+      "categoria": "politica",
+      "fuente": "https://www.granma.cu",
       "fuente_tipo": "oficial",
-      "titulo": "“Vamos a sobrepasar este momento”: Díaz-Canel al ministro de Salud brasileño",
-      "resumen": "Recibe Díaz-Canel al ministro de Salud de Brasil y ratifica la decisión de &amp;quot;sobrepasar este mo...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126573-vamos-a-sobrepasar-este-momento-diaz-canel-al-ministro-de-salud-brasileno.jpg?t=1796761414",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261208/126573/126573-vamos-a-sobrepasar-este-momento-diaz-canel-al-ministro-de-salud-brasileno",
+      "titulo": "Desarrollan evento científico sobre las transformaciones económicas y sociales en el contexto de la construcción socialista en Cuba",
+      "resumen": "La Universidad del Partido Ñico López desarrolló este martes una sesión científica para debatir sobre los desafíos del proceso de transformaciones que lleva adelante el país",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-08/desarrollan-evento-cientifico-sobre-las-transformaciones-economicas-y-sociales-en-el-contexto-de-la-construccion-socialista-en-cuba-08-12-2026-21-12-00",
       "destacada": false,
-      "tema": "vamos",
-      "fecha": "Tue, 08 Dec 26 21:20:00 +0100",
-      "id": 7
+      "tema": "desarrollan",
+      "fecha": "Tue, 08 Dec 2026 21:12:00 -0500",
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -105,7 +521,7 @@
       "destacada": false,
       "tema": "todos",
       "fecha": "Tue, 08 Dec 2026 21:07:34 +0100",
-      "id": 8
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -118,33 +534,20 @@
       "destacada": false,
       "tema": "establece",
       "fecha": "Tue, 08 Dec 2026 21:04:27 +0000",
-      "id": 9
+      "id": 41
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Puro cinismo: el régimen de Cuba pretende dar lecciones de derechos humanos",
-      "resumen": "El canciller del régimen de Cuba, Bruno Rodríguez, intenta dar lecciones de derechos humanos a EEUU, mientras el aparato represor del castrismo incrementa la represión y los abusos carcelarios.",
+      "titulo": "Seguridad del Estado amenaza a periodistas de La Hora de Cuba",
+      "resumen": "La Seguridad del Estado cubana citó y amenazó a las periodistas independientes Iris Mariño y Alejandra García, de La Hora de Cuba, y les prohibió salir de Camagüey hasta el 15 de diciembre.",
       "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1796758063_70172.html",
+      "enlace_original": "https://www.martinoticias.com/a/seguridad-del-estado-amenaza-a-periodistas-de-la-hora-de-cuba/485959.html",
       "destacada": false,
-      "tema": "cinismo",
-      "fecha": "Tue, 08 Dec 2026 20:27:43 +0100",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Esta semana en Madrid, tres nuevos libros sobre Cuba",
-      "resumen": "José Antonio García Simón, Juan Francisco Montalbán y Néstor Díaz de Villegas presentan sus libros sobre #Cuba en la Librería Arenales de #Madrid.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cultura/1796756478_70175.html",
-      "destacada": false,
-      "tema": "semana",
-      "fecha": "Tue, 08 Dec 2026 20:01:18 +0100",
-      "id": 11
+      "tema": "seguridad",
+      "fecha": "Tue, 08 Dec 2026 20:41:09 -0500",
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -157,7 +560,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Tue, 08 Dec 2026 20:00:00 -0500",
-      "id": 12
+      "id": 43
     },
     {
       "categoria": "transporte",
@@ -170,20 +573,7 @@
       "destacada": false,
       "tema": "dignidad",
       "fecha": "Tue, 08 Dec 2026 20:00:00 GMT",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Corte Suprema de EEUU rechaza examinar una demanda bajo la Helms-Burton contra Imperial Brands",
-      "resumen": "Luego de revisar y pronunciarse positivamente sobre dos demandas en base a la #LeyHelmsBurton, el máximo tribunal de #EEUU rechaza examinar un pleito contra una multinacional que hizo negocios en #Cuba.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1796754179_70174.html",
-      "destacada": false,
-      "tema": "corte",
-      "fecha": "Tue, 08 Dec 2026 19:22:59 +0100",
-      "id": 14
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -196,7 +586,7 @@
       "destacada": false,
       "tema": "tolerará",
       "fecha": "Tue, 08 Dec 2026 19:10:08 +0000",
-      "id": 15
+      "id": 45
     },
     {
       "categoria": "transporte",
@@ -209,7 +599,7 @@
       "destacada": false,
       "tema": "despedida",
       "fecha": "Tue, 08 Dec 2026 19:05:46 +0000",
-      "id": 16
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -222,7 +612,7 @@
       "destacada": false,
       "tema": "destierran",
       "fecha": "Tue, 08 Dec 2026 18:54:59 +0000",
-      "id": 17
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -235,7 +625,7 @@
       "destacada": false,
       "tema": "bruno",
       "fecha": "Tue, 08 Dec 2026 18:31:56 +0000",
-      "id": 18
+      "id": 48
     },
     {
       "categoria": "politica",
@@ -248,33 +638,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Tue, 08 Dec 2026 18:29:02 +0000",
-      "id": 19
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Habrá un 3 de enero para el régimen? Trump ve 'buenas posibilidades' de un cambio en Cuba",
-      "resumen": "Trump afirma que hay \"buenas posibilidades\" de un cambio político en Cuba en los próximos dos años, aunque considera que podría ocurrir \"mucho antes\".",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1796747652_70171.html",
-      "destacada": false,
-      "tema": "habrá",
-      "fecha": "Tue, 08 Dec 2026 17:34:12 +0100",
-      "id": 20
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Hoy en la Mesa Redonda: Sexto episodio de Criterio Compartido",
-      "resumen": "Este martes 8 de diciembre, la Mesa Redonda transmitirá el sexto episodio de Criterio Compartido, con el Primer Secretario del Comité Central del Partido y Presidente de la República de Cuba, Miguel Díaz-Canel Bermúdez. The post Hoy en la Mesa Redonda: Sexto episodio de Criterio Compartido first app",
-      "imagen_url": "",
-      "enlace_original": "http://mesaredonda.cubadebate.cu/noticias/2026/12/08/hoy-en-la-mesa-redonda-sexto-episodio-de-criterio-compartido/",
-      "destacada": false,
-      "tema": "redonda",
-      "fecha": "Tue, 08 Dec 2026 17:32:45 +0000",
-      "id": 21
+      "id": 49
     },
     {
       "categoria": "transporte",
@@ -287,7 +651,7 @@
       "destacada": false,
       "tema": "instituto",
       "fecha": "Tue, 08 Dec 2026 17:23:36 +0000",
-      "id": 22
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -300,7 +664,7 @@
       "destacada": false,
       "tema": "jornada",
       "fecha": "Tue, 08 Dec 2026 17:21:34 +0000",
-      "id": 23
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -313,7 +677,7 @@
       "destacada": false,
       "tema": "ofrendas",
       "fecha": "Tue, 08 Dec 2026 17:21:21 +0000",
-      "id": 24
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -326,46 +690,7 @@
       "destacada": false,
       "tema": "grandes",
       "fecha": "Tue, 08 Dec 2026 17:20:31 +0000",
-      "id": 25
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Piden a la ACNUR atención urgente para familia de opositores cubanos  en Guyana (VIDEO)",
-      "resumen": "El Centro de Denuncias Defensa CD pidió protección para los Miranda Leyva, víctimas de \"desplazamiento forzado\" y en necesidad de asistencia humanitaria y jurídica inmediata.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/piden-a-la-acnur-atenci%c3%b3n-urgente-para-familia-de-opositores-cubanos-desterrados-a-guyana/485908.html",
-      "destacada": false,
-      "tema": "piden",
-      "fecha": "Tue, 08 Dec 2026 17:00:33 -0500",
-      "id": 26
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La mortalidad infantil en Cuba aumenta",
-      "resumen": "Según cifras oficiales la mortalidad infantil llega a 2 dígitos, 10.1 por cada mil nacidos vivos, en momentos que la contracción poblacional debe continuar ya que la fecundidad, la natalidad y por ende el remplazo generacional siguen a la baja ante el empeoramiento de la crisis socioeconómica.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/la-mortalidad-infantil-en-cuba-aumenta/485916.html",
-      "destacada": false,
-      "tema": "mortalidad",
-      "fecha": "Tue, 08 Dec 2026 17:00:32 -0500",
-      "id": 27
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 5:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/484908.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Tue, 08 Dec 2026 17:00:30 -0500",
-      "id": 28
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -378,7 +703,7 @@
       "destacada": false,
       "tema": "declaración",
       "fecha": "Tue, 08 Dec 2026 16:48:23 +0000",
-      "id": 29
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -391,7 +716,7 @@
       "destacada": false,
       "tema": "deber",
       "fecha": "Tue, 08 Dec 2026 16:28:06 +0000",
-      "id": 30
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -404,345 +729,7 @@
       "destacada": false,
       "tema": "pleno",
       "fecha": "Tue, 08 Dec 2026 16:22:32 +0000",
-      "id": 31
-    },
-    {
-      "categoria": "energia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel al ministro de Salud brasileño: “Vamos a sobrepasar este momento” (+Video)",
-      "resumen": "El Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez, recibió este lunes, en el Palacio de la Revolución, al ministro de Salud de Brasil, Alexandre Rocha Santos Padilha. The post Díaz-Canel al ministro de Salud brasileño: “Vam",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/08/diaz-canel-al-ministro-de-salud-brasileno-vamos-a-sobrepasar-este-momento-video/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Tue, 08 Dec 2026 16:07:13 +0000",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Demencia, una terrible forma de escapar de Cuba",
-      "resumen": "Las autoridades sanitarias no publican un registro anual de nuevos diagnósticos y las muertes han dado un salto que no se explica solo por el envejecimiento de la población",
-      "imagen_url": "https://static.14ymedio.com/clip/15770671-e7ae-4314-a3ed-b9a2b096c94f_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/demencia-terrible-forma-escapar-cuba_1_1134250.html",
-      "destacada": false,
-      "tema": "demencia",
-      "fecha": "Tue, 08 Dec 2026 15:53:22 +0000",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Estelar exvoleibolista Mireya Luis recibió el Collar de Oro de África",
-      "resumen": "La destacada exvoleibolista cubana Mireya Luis recibió el Collar de Oro de África, una distinción otorgada en representación de los 54 países del continente africano, en un encuentro oficial celebrado en la sede de la Confederación Africana de Voleibol (CAVB), en Rabat, capital de Marruecos. The pos",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/08/estelar-exvoleibolista-mireya-luis-recibe-el-collar-de-oro-de-africa-en-marruecos/",
-      "destacada": false,
-      "tema": "estelar",
-      "fecha": "Tue, 08 Dec 2026 15:37:36 +0000",
-      "id": 34
-    },
-    {
-      "categoria": "economia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "“No pesan los años…”",
-      "resumen": "A los 80 años, el bastón no es lo que más pesa. Lo que de verdad dobla la espalda es el cartel del precio. Pareciera que casi todos los vendedores se ponen de acuerdo mediante una video llamada, desde San Antonio a Maisí. Claro que el bloqueo nos asfixia, en lo económico y en lo energético. Pero no ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/08/no-pesan-los-anos/",
-      "destacada": false,
-      "tema": "pesan",
-      "fecha": "Tue, 08 Dec 2026 15:36:59 +0000",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Por qué el silencio en las redes también es un dato en los casos de Cuba y Venezuela?",
-      "resumen": "La periodista venezolana de ProBox Ariana Briceño detalla el método de escucha social aplicado a Cuba y Venezuela, el miedo en las redes y las campañas de propaganda estatal.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/foro-ddc/1796738512_70127.html",
-      "destacada": false,
-      "tema": "silencio",
-      "fecha": "Tue, 08 Dec 2026 15:01:52 +0100",
-      "id": 36
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Frank, de Guayza: Premio por la Obra de la Vida",
-      "resumen": "El avileño mereció el homenaje en la XXVIII Feria Internacional de Artesanía FIART 2026 que se celebra en La Habana",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261208/frank-de-guayza-premio-por-la-obra-de-la-vida/",
-      "destacada": false,
-      "tema": "frank",
-      "fecha": "Tue, 08 Dec 2026 14:00:51 +0000",
-      "id": 37
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.bc.gob.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Título: ¿Coello o Cuello? Una lección de historia en nuevo billete cubano",
-      "resumen": "La nueva emisión de 2000 CUP del Banco Central de Cuba incorpora a Mariana Grajales como parte de su estrategia de llevar mujeres patriotas al papel moneda nacional. Su apellido materno ha suscitado interrogantes y comentarios en las redes sociales. Sin embargo, la documentación histórica ofrece una",
-      "imagen_url": "",
-      "enlace_original": "https://www.bc.gob.cu/media/noticias/titulo-coello-o-cuello-una-leccion-de-historia-en",
-      "destacada": false,
-      "tema": "título",
-      "fecha": "Tue, 08 Dec 2026 13:51:16 GMT",
-      "id": 38
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuatro finalistas para un único campeón del béisbol cubano",
-      "resumen": "Este miércoles arrancan las finales de la Zona Occidental y Oriental en el béisbol cubano con los emparejamientos entre Pinar del Río e Industriales por el occidente y los Alazanes de Granma frente a los Leñadores de Las Tunas por el oriente cubano",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/08/cuatro-finalistas-campeon-del-beisbol-cubano/",
-      "destacada": false,
-      "tema": "cuatro",
-      "fecha": "Tue, 08 Dec 2026 13:41:45 +0000",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "“Nos van a meter en la cárcel”, denuncian los hijos de una presa política cubana",
-      "resumen": "La Fiscalía pidió nueve años de cárcel para la opositora Yaquelín García Jaén, mientras sus hijos denuncian amenazas de agentes para que dejen de exigir su libertad.",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/7_12_2026_cuba_represion_yaquelin_garcia_familia_presa_politica_5d837232b8.jpg",
-      "enlace_original": "https://eltoque.com/nos-van-a-meter-presos-denuncian-los-hijos-de-una-presa-politica-cubana",
-      "destacada": false,
-      "tema": "meter",
-      "fecha": "Tue, 08 Dec 2026 13:20:00 GMT",
-      "id": 40
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cine latinoamericano y europeo inunda las pantallas del 47 Festival de La Habana",
-      "resumen": "La jornada vespertina del martes 8 despliega una amplia selección de filmes que abordan la memoria, los conflictos sociales y las realidades contemporáneas",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cultura/2026-12-08/cine-latinoamericano-y-europeo-inunda-las-pantallas-del-47-festival-de-la-habana-08-12-2026-13-12-57",
-      "destacada": false,
-      "tema": "tipo_cambio",
-      "fecha": "Tue, 08 Dec 2026 13:12:57 -0500",
-      "id": 41
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Conmemoran en Cuba establecimiento de relaciones con Caricom",
-      "resumen": "Autoridades cubanas y representantes de naciones caribeñas acreditados en la nación conmemoraron hoy el aniversario 54 del establecimiento de las relaciones diplomáticas entre Cuba y la Comunidad del Caribe (Caricom)",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-08/conmemoran-en-cuba-establecimiento-de-relaciones-con-caricom-08-12-2026-13-12-20",
-      "destacada": false,
-      "tema": "conmemoran",
-      "fecha": "Tue, 08 Dec 2026 13:12:20 -0500",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Grupo de Cuba en la Copa Mundial de Voleibol",
-      "resumen": "Competirán 32 naciones del 9 al 26 de septiembre del 2027",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/deportes/2026-12-08/grupo-de-cuba-en-la-copa-mundial-de-voleibol-08-12-2026-13-12-13",
-      "destacada": false,
-      "tema": "grupo",
-      "fecha": "Tue, 08 Dec 2026 13:12:13 -0500",
-      "id": 43
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "'Es tiempo de rectificar': Rosa María Payá sobre las expectativas tras las elecciones en España",
-      "resumen": "Rosa María Payá conversa en exclusiva con #DiarioDeCuba sobre el resultado de las elecciones en España. La activista reclama un cambio en la política hacia la Isla y el fin de la cooperación: \"2027 tiene que ser el año de la liberación\".",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1796731208_70142.html",
-      "destacada": false,
-      "tema": "tiempo",
-      "fecha": "Tue, 08 Dec 2026 13:00:08 +0100",
-      "id": 44
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El dólar informal baja por segundo día consecutivo y se coloca en 975 CUP",
-      "resumen": "El dólar estadounidense encadena dos jornadas de retroceso en el mercado informal cubano y este martes 8 de diciembre se sitúa en 975 CUP, 5 pesos menos que el día anterior.",
-      "imagen_url": "https://imagedelivery.net/ue4aG0YFlZz5n2eXb6lOxg/dinero_dolares_04996a8cc8.jpg/width=1920,quality=75,fit=scale-down,dpr=1,slow-connection-quality=40",
-      "enlace_original": "https://eltoque.com/el-dolar-informal-baja-por-segundo-dia-consecutivo-y-se-coloca-en-975-cup",
-      "destacada": false,
-      "tema": "tipo_cambio",
-      "fecha": "Tue, 08 Dec 2026 13:00:00 GMT",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Investigador cubano Raúl Capote presenta en Santiago de Chile &quot;El asalto a la conciencia. Inteligencia artificial y dominio cognitivo&quot;",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126565-investigador-cubano-raul-capote-presenta-en-santiago-de-chile-el-asalto-a-la-conciencia-inteligencia-artificial-y-dominio-cognitivo.jpg?t=1796731107",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261208/126565/126565-investigador-cubano-raul-capote-presenta-en-santiago-de-chile-el-asalto-a-la-conciencia-inteligencia-artificial-y-dominio-cognitivo",
-      "destacada": false,
-      "tema": "investigador",
-      "fecha": "Tue, 08 Dec 26 12:52:00 +0100",
-      "id": 46
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La mortalidad infantil en Cuba subió un 152% en seis años y ya alcanza 10,1 por mil nacidos vivos",
-      "resumen": "El ministro de Salud de Brasil llegó a la Isla con una delegación de 40 personas para evaluar nuevas acciones de cooperación",
-      "imagen_url": "https://static.14ymedio.com/clip/07c776ee-7f58-4d1f-bcca-1018c29fe771_source-aspect-ratio_default_0.png",
-      "enlace_original": "https://www.14ymedio.com/cuba/mortalidad-infantil-cuba-subio-152_1_1134241.html",
-      "destacada": false,
-      "tema": "mortalidad",
-      "fecha": "Tue, 08 Dec 2026 12:40:02 +0000",
-      "id": 47
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba acoge el estreno del documental venezolano «Aquí estamos de pie con la frente en alto»: jueves 10 de diciembre en Hotel Habana Libre",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126564-cuba-acoge-el-estreno-del-documental-venezolano-aqui-estamos-de-pie-con-la-frente-en-alto-jueves-10-de-diciembre-en-hotel-habana-libre.jpg?t=1796729606",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261208/126564/126564-cuba-acoge-el-estreno-del-documental-venezolano-aqui-estamos-de-pie-con-la-frente-en-alto-jueves-10-de-diciembre-en-hotel-habana-libre",
-      "destacada": false,
-      "tema": "transporte",
-      "fecha": "Tue, 08 Dec 26 12:30:00 +0100",
-      "id": 48
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "¡Vengan pa Cuba ya!",
-      "resumen": "La Florecita Cubana",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126563-vengan-pa-cuba-ya.jpg?t=1796729099",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261208/126563/126563-vengan-pa-cuba-ya",
-      "destacada": false,
-      "tema": "vengan",
-      "fecha": "Tue, 08 Dec 26 12:24:00 +0100",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Se conocen contactos del piloto canadiense en Miami y conspiración para violar leyes de EEUU y Cuba",
-      "resumen": "Guerrero Cubano con su verdad al desnudo",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126561-se-conocen-contactos-del-piloto-canadiense-en-miami-y-conspiracion-para-violar-leyes-de-eeuu-y-cuba.jpg?t=1796729030",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261208/126561/126561-se-conocen-contactos-del-piloto-canadiense-en-miami-y-conspiracion-para-violar-leyes-de-eeuu-y-cuba",
-      "destacada": false,
-      "tema": "conocen",
-      "fecha": "Tue, 08 Dec 26 12:23:00 +0100",
-      "id": 50
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Observatorio de Guerra No Convencional: Operación «Mosquito de metal»",
-      "resumen": "Paula Cruz Razones de Cuba En el tablero de la confrontación contemporánea, di...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126560-observatorio-de-guerra-no-convencional-operacion-mosquito-de-metal.jpg?t=1796728192",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261208/126560/126560-observatorio-de-guerra-no-convencional-operacion-mosquito-de-metal",
-      "destacada": false,
-      "tema": "observatorio",
-      "fecha": "Tue, 08 Dec 26 12:07:00 +0100",
-      "id": 51
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "¿Hubo contra Cuba un nuevo intento de casus belli?",
-      "resumen": "La Base América Latina.- Una avioneta sobre La Habana: ¿nuevo pretexto para atacar Cuba?...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126559-hubo-contra-cuba-un-nuevo-intento-de-casus-belli.jpg?t=1796727688",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261208/126559/126559-hubo-contra-cuba-un-nuevo-intento-de-casus-belli",
-      "destacada": false,
-      "tema": "contra",
-      "fecha": "Tue, 08 Dec 26 11:58:00 +0100",
-      "id": 52
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;Destacamos la resistencia creativa del pueblo cubano frente a las dificultades&quot;: Declaratoria de la Primera Brigada Internacional de Solidaridad con Cuba Fidel Castro Ruz",
-      "resumen": "Tomada de Siempre con Cuba / ICAP.",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126558-destacamos-la-resistencia-creativa-del-pueblo-cubano-frente-a-las-dificultades-declaratoria-de-la-primera-brigada-internacional-de-solidaridad-con-cuba-fidel-castro-ruz.jpg?t=1796727464",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261208/126558/126558-destacamos-la-resistencia-creativa-del-pueblo-cubano-frente-a-las-dificultades-declaratoria-de-la-primera-brigada-internacional-de-solidaridad-con-cuba-fidel-castro-ruz",
-      "destacada": false,
-      "tema": "destacamos",
-      "fecha": "Tue, 08 Dec 26 11:56:00 +0100",
-      "id": 53
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Manos solidarias: llega nueva donación del Comité Hands off Cuba de Los Ángeles",
-      "resumen": "De nuevo en la Isla el comité Hands off Cuba. Tres activistas en BOHEMIA de manera exclusiva convers...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126557-manos-solidarias-llega-nueva-donacion-del-comite-hands-off-cuba-de-los-angeles.jpg?t=1796726947",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261208/126557/126557-manos-solidarias-llega-nueva-donacion-del-comite-hands-off-cuba-de-los-angeles",
-      "destacada": false,
-      "tema": "manos",
-      "fecha": "Tue, 08 Dec 26 11:46:00 +0100",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "De los 92 sanitarios cubanos en Belice, 22 ya han suscrito contratos individuales para quedarse en el país",
-      "resumen": "Las presiones de EE UU para cancelar convenios de \"trabajo forzoso\" con La Habana han surtido efecto en la antigua colonia británica",
-      "imagen_url": "https://static.14ymedio.com/clip/70f06aee-8b5f-427c-9ab0-5a5b785312dc_source-aspect-ratio_default_0.png",
-      "enlace_original": "https://www.14ymedio.com/cuba/92-sanitarios-cubanos-belice-22_1_1134230.html",
-      "destacada": false,
-      "tema": "sanitarios",
-      "fecha": "Tue, 08 Dec 2026 10:20:50 +0000",
-      "id": 55
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Bandec ratifica la vigencia de todas las denominaciones de billetes en Cuba",
-      "resumen": "La negativa de algunos actores económicos a aceptar billetes de bajas denominaciones carece de justificación, según explicó la dirección provincial del Banco de Crédito y Comercio (Bandec), en Matanzas.",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/08/bandec-ratifica-vigencia-de-billetes/",
-      "destacada": false,
-      "tema": "bandec",
-      "fecha": "Tue, 08 Dec 2026 06:28:00 +0000",
       "id": 56
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba abre la puerta a las fintech y los agentes de pago: qué regulan las dos nuevas resoluciones del Banco Central",
-      "resumen": "Las fintech deberán obtener licencia del Banco Central y cumplir requisitos de capital que van de 20 000 a 200 000 USD, según su actividad y nivel de riesgo.",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_960127458482_2d294fa594.jpg",
-      "enlace_original": "https://eltoque.com/cuba-abre-la-puerta-a-las-fintech-y-los-agentes-de-pago",
-      "destacada": false,
-      "tema": "puerta",
-      "fecha": "Tue, 08 Dec 2026 04:03:14 GMT",
-      "id": 57
     }
   ]
 }
