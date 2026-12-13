@@ -1,33 +1,306 @@
 {
-  "fecha": "2026-12-12",
-  "hora": "19:07",
-  "total": 57,
+  "fecha": "2026-12-13",
+  "hora": "08:18",
+  "total": 51,
   "noticias": [
     {
       "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Don Quijote termina, Ballet Nacional de Cuba planea regreso a Vietnam",
-      "resumen": "Hanoi, 13 dic (Prensa Latina) La tercera y última función del clásico Don Quijote, en tres actos, concluyó anoche en el capitalino Teatro de la Ópera Ho Guom con la promesa de que el Ballet Nacional de Cuba volverá a Vietnam en 2027. The post Don Quijote termina, Ballet Nacional de Cuba planea regre",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Iniciativa solidaria busca preparar 100 cestas de fin de año para adultos mayores en Cuba",
+      "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/12/don-quijote-termina-ballet-nacional-de-cuba-planea-regreso-a-vietnam-2/",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348024-iniciativa-solidaria-busca-preparar-100-cestas-fin",
       "destacada": true,
-      "tema": "quijote",
-      "fecha": "Sat, 12 Dec 2026 19:03:35 +0000",
+      "tema": "iniciativa",
+      "fecha": "Sun, 13 Dec 2026 06:14:25 +0100",
       "id": 1
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Díaz-Canel culpa a los “egoístas” y “especuladores” de las carencias que golpean a los cubanos",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348026-diaz-canel-culpa-egoistas-especuladores-carencias",
+      "destacada": true,
+      "tema": "canel",
+      "fecha": "Sun, 13 Dec 2026 05:48:09 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Díaz-Canel pide a empresas y municipios buscar divisas para comprar combustible porque el Estado ya no puede garantizarlo",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348025-diaz-canel-pide-empresas-municipios-buscar-divisas",
+      "destacada": true,
+      "tema": "tipo_cambio",
+      "fecha": "Sun, 13 Dec 2026 05:12:13 +0100",
+      "id": 3
     },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "México dona tractores a productores de Artemisa, pero Cuba no tiene diésel para moverlos",
+      "titulo": "Fallece a los 87 años Tony González, histórico torpedero de Industriales y figura del béisbol cubano",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-12-u1-e74-s27061-nid347979-mexico-dona-tractores-productores-artemisa-cuba-tiene",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-13-u1-e209363-s27061-nid348023-fallece-87-anos-tony-gonzalez-historico-torpedero",
       "destacada": true,
-      "tema": "méxico",
-      "fecha": "Sat, 12 Dec 2026 18:43:45 +0100",
-      "id": 2
+      "tema": "fallece",
+      "fecha": "Sun, 13 Dec 2026 04:46:04 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Díaz Canel: “A este país no lo gobernará, dominará, ni tutelará jamás ninguna potencia extranjera”",
+      "resumen": "“Las transformaciones económicas y sociales son la vía para vencer el bloqueo, que nunca podrá ser excusa para postergarlas”, afirmó el Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez, al resumir el XII Pleno del Comité Cent",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/13/diaz-canel-a-este-pais-no-lo-gobernara-dominara-ni-tutelara-jamas-ninguna-potencia-extranjera/",
+      "destacada": true,
+      "tema": "canel",
+      "fecha": "Sun, 13 Dec 2026 04:15:23 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Solidaridad británica con Cuba en la lucha por la Salud Pública, gratuita y universal",
+      "resumen": "En el Día Internacional de la Cobertura Sanitaria Universal, el secretario general del Congreso de Sindicatos (TUC por sus siglas en inglés) de Gran Bretaña, Paul Nowak, se solidarizó con el pueblo de Cuba",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261212/solidaridad-britanica-con-cuba-en-la-lucha-por-la-salud-publica-gratuita-y-universal/",
+      "destacada": false,
+      "tema": "solidaridad",
+      "fecha": "Sun, 13 Dec 2026 04:00:10 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Realizaron movimiento de cuadros en la Unión de Jóvenes Comunistas",
+      "resumen": "El Pleno del Comité Nacional de la Unión de Jóvenes Comunistas (UJC) a propuesta de su Buró Nacional acordó liberar como Segundo Secretario de esta organización a Yaliel Cobo Calvo, quien por un proceso natural de renovación fue promovido al trabajo profesional del Partido Comunista de Cuba (PCC) en",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/realizaron-movimiento-de-cuadros-en-la-union-de-jovenes-comunistas/",
+      "destacada": false,
+      "tema": "realizaron",
+      "fecha": "Sun, 13 Dec 2026 02:45:25 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba avanza invicta a la final del Mundial de Baseball5 tras vencer 2-0 a Japón",
+      "resumen": "La selección cubana de Baseball5 continúa su paso firme en la Copa Mundial de la disciplina. Este sábado, en el estadio Roberto Clemente, el conjunto antillano superó 2-0 a Japón en las semifinales del torneo, con parciales de 5-3 y 5-2, y mantuvo su invicto en la competencia. Con este resultado, Cu",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/cuba-avanza-invicta-a-la-final-del-mundial-de-baseball5-tras-vencer-2-0-a-japon/",
+      "destacada": false,
+      "tema": "avanza",
+      "fecha": "Sun, 13 Dec 2026 02:20:40 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Así cierra el mercado informal en Cuba: se congela el dólar y el euro cede terreno",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-13-u1-e208512-s27061-nid348022-asi-cierra-mercado-informal-cuba-congela-dolar-euro",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Sun, 13 Dec 2026 01:45:48 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Díaz-Canel: «Ninguna fuerza del mundo podrá ser capaz de vencernos»",
+      "resumen": "Al clausurar el XII Pleno del Comité Central del Partido Comunista de Cuba, su Primer Secretario y Presidente de la República, Miguel Díaz-Canel Bermúdez, se refirió a temas que definen el futuro de Cuba: la firmeza de los cubanos frente a agresiones y bloqueos; las transformaciones económicas y soc",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261212/diaz-canel-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos/",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Sun, 13 Dec 2026 01:39:35 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "economia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Aprueba Plan de la Economía y Proyecto de Ley del Presupuesto del Estado para 2027",
+      "resumen": "En la sesión final de la importante reunión partidista —la cual estuvo encabezada por el Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez—, tuvieron lugar dos intervenciones que dieron paso a la aprobación de los documentos. ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/aprueba-plan-de-la-economia-y-proyecto-de-ley-del-presupuesto-del-estado-para-2027/",
+      "destacada": false,
+      "tema": "aprueba",
+      "fecha": "Sun, 13 Dec 2026 01:38:46 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Más cierres: el régimen clausura los consulados de Cuba en Milán, Copenhague y Ciudad Ho Chi Minh",
+      "resumen": "#Cuba: El #MINREX no aclara si los cierres son temporales o definitivos y omite las razones de estos recortes de #consulados.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797119699_70231.html",
+      "destacada": false,
+      "tema": "cierres",
+      "fecha": "Sun, 13 Dec 2026 00:54:59 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba y los límites de la coerción estadounidense",
+      "resumen": "El New York Times informó esta semana que la administración de Donald Trump ha intensificado su campaña para cambiar el gobierno cubano, al ofrecer a sus principales líderes el exilio en Turquía, respaldado por la amenaza implícita de una operación militar inspirada en aquella en la que el president",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/12/cuba-y-los-limites-de-la-coercion-estadounidense/",
+      "destacada": false,
+      "tema": "límites",
+      "fecha": "Sun, 13 Dec 2026 00:35:15 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Nuevas reglas de World Athletics, posible obstáculo para cubanos que buscan cambiar de federación",
+      "resumen": "Una decisión de World Athletics sobre solicitudes de cambio de federación de 11 atletas, entre ellos varios medallistas olímpicos, sienta un precedente preocupante para atletas cubanos que buscan representar a otros países tras desligarse del sistema deportivo de la Isla.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/deportes/1797117222_70229.html",
+      "destacada": false,
+      "tema": "nuevas",
+      "fecha": "Sun, 13 Dec 2026 00:13:42 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba, la batalla que no se ve",
+      "resumen": "Cuando hablamos de una guerra, casi siempre pensamos en soldados, aviones, barcos, bombas y fusiles,...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126649-cuba-la-batalla-que-no-se-ve.jpg?t=1797112493",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261212/126649/126649-cuba-la-batalla-que-no-se-ve",
+      "destacada": false,
+      "tema": "batalla",
+      "fecha": "Sat, 12 Dec 26 22:54:00 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Encuentro entre Vice Primera Ministra de Cuba y Presidente del Colegio de la Comisión Económica Euroasiática",
+      "resumen": "La vice primera ministra de Cuba, Inés María Chapman Waugh, dialogó con el presidente del Colegio de la Comisión Económica Euroasiática (CEE), Bakytzhan Sagintayev. The post Encuentro entre Vice Primera Ministra de Cuba y Presidente del Colegio de la Comisión Económica Euroasiática first appeared on",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/encuentro-entre-vice-primera-ministra-de-cuba-y-presidente-del-colegio-de-la-comision-economica-euroasiatica/",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Sat, 12 Dec 2026 22:23:39 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump dice que por ahora no contempla una acción militar en Cuba",
+      "resumen": "Donald Trump afirmó este sábado que, por ahora, Estados Unidos no contempla una acción militar contra Cuba, aunque advirtió que la isla atraviesa una situación crítica y que “probablemente pase algo” en un futuro cercano.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/trump-dice-que-por-ahora-no-contempla-una-accion-militar-en-cuba/486715.html",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Sat, 12 Dec 2026 22:15:30 -0500",
+      "id": 17
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.guerrillero.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Aprueban informe del Buró Político en XII Pleno del PCC",
+      "resumen": "El XII Pleno del Comité Central del Partido Comunista de Cuba (PCC) aprobó hoy en esta capital el Informe de Rendición de Cuenta del Buró Político, en una jornada encabezada por Miguel Díaz-Canel Bermúdez, Primer Secretario de la organización y Presidente de la República. &#160; &#160;Según precisó ",
+      "imagen_url": "",
+      "enlace_original": "https://www.guerrillero.cu/aprueban-informe-del-buro-politico-en-xii-pleno-del-pcc/",
+      "destacada": false,
+      "tema": "aprueban",
+      "fecha": "Sat, 12 Dec 2026 22:10:31 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba cuenta con directorio de mujeres que emprenden por las infancias",
+      "resumen": "Se trata de una iniciativa entre la Red Cuba de Mujeres Emprendedoras y Unicef Cuba La entrada Cuba cuenta con directorio de mujeres que emprenden por las infancias se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/cuba-cuenta-con-directorio-de-mujeres-que-emprenden-por-las-infancias/",
+      "destacada": false,
+      "tema": "cuenta",
+      "fecha": "Sat, 12 Dec 2026 21:46:58 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Hoy en Cuba la primera prioridad es la defensa de la patria: XII Pleno del Comité Central",
+      "resumen": "Foto: Ismael Batista Ramírez.",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126647-hoy-en-cuba-la-primera-prioridad-es-la-defensa-de-la-patria-xii-pleno-del-comite-central.jpg?t=1797106188",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261212/126647/126647-hoy-en-cuba-la-primera-prioridad-es-la-defensa-de-la-patria-xii-pleno-del-comite-central",
+      "destacada": false,
+      "tema": "primera",
+      "fecha": "Sat, 12 Dec 26 21:06:00 +0100",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EEUU quiere que los cubanos sean \"libres, felices y prósperos\"",
+      "resumen": "El portavoz del Departamento de Estado, Tommy Pigott, afirmó que EEUU busca un futuro de libertad, prosperidad y felicidad para los cubanos, mientras responsabiliza al régimen de frenar esos avances.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/eeuu-quiere-que-los-cubanos-sean-libres-felices-y-prosperos/486714.html",
+      "destacada": false,
+      "tema": "quiere",
+      "fecha": "Sat, 12 Dec 2026 20:58:32 -0500",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Postmoderno",
+      "resumen": "El cineasta cubanoamericano Joe Cardona y sus invitados rompen los muros culturales que han aislado a Cuba por mucho tiempo y tienden un puente musical para conocer la música que una vez fue censurada, prohibida y descartada.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/486128.html",
+      "destacada": false,
+      "tema": "postmoderno",
+      "fecha": "Sat, 12 Dec 2026 20:00:00 -0500",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Los obispos cubanos reivindican el derecho a elegir a los gobernantes y a disentir",
+      "resumen": "En su mensaje de Navidad, el episcopado denuncia el encarcelamiento de quienes expresan su descontento y reclama una transformación del país sin exclusiones",
+      "imagen_url": "https://static.14ymedio.com/clip/9f32b51a-50d7-4700-bc95-7a9bab2bb0ae_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/obispos-cubanos-reivindican-derecho-elegir_1_1134439.html",
+      "destacada": false,
+      "tema": "obispos",
+      "fecha": "Sat, 12 Dec 2026 19:59:20 +0000",
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -37,10 +310,10 @@
       "resumen": "Obispos católicos cubanos definen a Cuba como un país enfermo y llaman a buscar una cura, en un mensaje por Navidad.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797097250_70226.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "necesita",
       "fecha": "Sat, 12 Dec 2026 18:40:50 +0100",
-      "id": 3
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -50,62 +323,10 @@
       "resumen": "Con esta nueva alianza la menciona entidad del Ministerio de Turismo en Santiago de Cuba suma 20 de sus instalaciones arrendadas a nuevos actores económicos, según precisiones de Zoe Hernández Silega, directora adjunta de Palmares",
       "imagen_url": "",
       "enlace_original": "https://www.trabajadores.cu/20261212/nueva-alianza-de-palmares-santiago-favorece-a-los-locos-bajitos/",
-      "destacada": true,
+      "destacada": false,
       "tema": "nueva",
       "fecha": "Sat, 12 Dec 2026 18:39:59 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Pablo de la Torriente Brau, internacionalista cubano antifascista",
-      "resumen": "Pablo de la Torriente Brau murió en combate a los 35 años por liberar a España del fascismo, y su rica trayectoria revolucionaria, literaria e internacionalista está íntimamente vinculada a Cuba, aunque nació en Puerto Rico un 12 de diciembre hace 125 años. The post Pablo de la Torriente Brau, inter",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/12/pablo-de-la-torriente-brau-internacionalista-cubano-antifascista/",
-      "destacada": true,
-      "tema": "pablo",
-      "fecha": "Sat, 12 Dec 2026 18:30:38 +0000",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Fue uno de los primeros cubanos deportados tras el fin de \"pies secos, pies mojados\": hoy vive su sueño en México",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-12-u1-e74-s27061-nid347977-fue-primeros-cubanos-deportados-tras-fin-pies-secos-pies",
-      "destacada": false,
-      "tema": "primeros",
-      "fecha": "Sat, 12 Dec 2026 18:28:56 +0100",
-      "id": 6
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Prensa brasileña acusa ministro de Lula de rendir pleitesía a la dictadura: «Fue a Cuba a celebrar la esclavitud»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-12-u1-e208512-s27061-nid347976-prensa-brasilena-acusa-ministro-lula-rendir",
-      "destacada": false,
-      "tema": "prensa",
-      "fecha": "Sat, 12 Dec 2026 18:25:20 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubano de 18 años acusado de asesinato podría enfrentar la pena de muerte automática de Florida para indocumentados",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-12-u1-e43231-s27061-nid347958-cubano-18-anos-acusado-podria-enfrentar-pena",
-      "destacada": false,
-      "tema": "cubano",
-      "fecha": "Sat, 12 Dec 2026 18:23:17 +0100",
-      "id": 8
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -118,20 +339,7 @@
       "destacada": false,
       "tema": "produciendo",
       "fecha": "Sat, 12 Dec 2026 18:01:33 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Apuntes del Cartulario: Crimen en El Pensamiento",
-      "resumen": "Antonio Padilla y Domingo Betancourt fueron los últimos cubanos sentenciados al garrote. Habían dado muerte, con premeditación, alevosía y ensañamiento, al propietario de El Pensamiento. Corría el mes de noviembre de 1930. The post Apuntes del Cartulario: Crimen en El Pensamiento first appeared on C",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/12/apuntes-del-cartulario-crimen-en-el-pensamiento/",
-      "destacada": false,
-      "tema": "apuntes",
-      "fecha": "Sat, 12 Dec 2026 17:47:23 +0000",
-      "id": 10
+      "id": 26
     },
     {
       "categoria": "sociedad",
@@ -144,33 +352,7 @@
       "destacada": false,
       "tema": "parque",
       "fecha": "Sat, 12 Dec 2026 17:34:49 +0000",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Agencia Mexicana de Cooperación Internacional para el Desarrollo dona tractores a productores cubanos",
-      "resumen": "Productores de los municipios cubanos de Alquizar, Güira de Melena, San Antonio de los Baños y Artemisa recibieron una donación de tractores de la Agencia Mexicana de Cooperación Internacional para el Desarrollo (Amexcid). The post Agencia Mexicana de Cooperación Internacional para el Desarrollo don",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/agencia-mexicana-de-cooperacion-internacional-para-el-desarrollo-dona-tractores-a-productores-cubanos/",
-      "destacada": false,
-      "tema": "agencia",
-      "fecha": "Sat, 12 Dec 2026 17:01:17 +0000",
-      "id": 12
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Popular espacio policíaco cubano vuelve a la pantalla de la televisión",
-      "resumen": "Con nuevos rostros y renovadas historias regresa este domingo a la televisión cubana el popular espacio policíaco Tras la Huella, sin perder el vínculo con un público que durante años ha seguido las investigaciones y casos recreados en este espacio. The post Popular espacio policíaco cubano vuelve a",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/popular-espacio-policiaco-cubano-vuelve-a-la-pantalla-de-la-television/",
-      "destacada": false,
-      "tema": "popular",
-      "fecha": "Sat, 12 Dec 2026 16:26:27 +0000",
-      "id": 13
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -183,7 +365,7 @@
       "destacada": false,
       "tema": "zeanuri",
       "fecha": "Sat, 12 Dec 26 16:00:00 +0100",
-      "id": 14
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -196,7 +378,7 @@
       "destacada": false,
       "tema": "florece",
       "fecha": "Sat, 12 Dec 2026 15:59:20 +0000",
-      "id": 15
+      "id": 29
     },
     {
       "categoria": "economia",
@@ -209,20 +391,7 @@
       "destacada": false,
       "tema": "gobierno",
       "fecha": "Sat, 12 Dec 2026 15:48:05 +0100",
-      "id": 16
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La defensa de la patria centró análisis en el XII Pleno del Comité Central del Partido en Cuba",
-      "resumen": "El XII Pleno del Comité Central del Partido, que concluye este sábado, analizó los informes de las Fuerzas Armadas Revolucionarias y el Ministerio del Interior sobre el cumplimiento de las actividades para la defensa, la seguridad y el orden interior durante 2026. The post La defensa de la patria ce",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/la-defensa-de-la-patria-centro-analisis-en-el-xii-pleno-del-comite-central-del-partido-en-cuba/",
-      "destacada": false,
-      "tema": "defensa",
-      "fecha": "Sat, 12 Dec 2026 15:31:58 +0000",
-      "id": 17
+      "id": 30
     },
     {
       "categoria": "economia",
@@ -235,7 +404,7 @@
       "destacada": false,
       "tema": "mipymes",
       "fecha": "Sat, 12 Dec 2026 15:30:00 GMT",
-      "id": 18
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -248,7 +417,7 @@
       "destacada": false,
       "tema": "capturan",
       "fecha": "Sat, 12 Dec 2026 15:04:57 +0000",
-      "id": 19
+      "id": 32
     },
     {
       "categoria": "transporte",
@@ -261,7 +430,7 @@
       "destacada": false,
       "tema": "transporte",
       "fecha": "Sat, 12 Dec 2026 14:35:25 +0100",
-      "id": 20
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -274,33 +443,20 @@
       "destacada": false,
       "tema": "medios",
       "fecha": "Sat, 12 Dec 2026 14:32:21 +0000",
-      "id": 21
+      "id": 34
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ministra de Justicia Rosabel Gamón intercambió con directivos del sector en La Habana",
-      "resumen": "En la reunión trascendió la necesidad del fortalecimiento de la capacitación continua de los funcionarios públicos y la organización interna entre los registros, y mantener la solidaridad, la sensibilidad humana y el sentido de pertenencia en el quehacer diario La entrada Ministra de Justicia Rosabe",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Grecia en el imaginario de las letras cubanas",
+      "resumen": "La presentación de este título tuvo lugar, este jueves, en la Universidad de La Habana",
       "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/ministra-de-justicia-rosabel-gamon-intercambio-con-directivos-del-sector-en-la-habana/",
+      "enlace_original": "http://www.granma.cu/cultura/2026-12-12/grecia-en-el-imaginario-de-las-letras-cubanas-12-12-2026-14-12-22",
       "destacada": false,
-      "tema": "ministra",
-      "fecha": "Sat, 12 Dec 2026 14:25:51 +0000",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Sin fianza ni fecha de salida, los cubanos detenidos de Krome escriben \"SOS\"",
-      "resumen": "La protesta pone el foco en los migrantes que siguen recluidos en EE UU mientras el ICE busca destinos alternativos para deportarlos",
-      "imagen_url": "https://static.14ymedio.com/clip/24f39399-6728-4bfa-a6af-036cbbcdba5e_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/migracion/sin-salida-cubanos-detenidos-krome-escriben-sos_1_1134422.html",
-      "destacada": false,
-      "tema": "fianza",
-      "fecha": "Sat, 12 Dec 2026 14:03:49 +0000",
-      "id": 23
+      "tema": "grecia",
+      "fecha": "Sat, 12 Dec 2026 14:12:22 -0500",
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -313,20 +469,7 @@
       "destacada": false,
       "tema": "palomas",
       "fecha": "Sat, 12 Dec 2026 13:42:16 +0000",
-      "id": 24
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Habana ordena elevar niveles de preparación militar",
-      "resumen": "La cúpula del régimen cubano ordenó elevar la preparación militar en medio de señales de tensión interna y contactos de funcionarios con Washington, mientras Estados Unidos mantiene abierta la presión sobre La Habana y no descarta ningún escenario.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/la-habana-ordena-elevar-niveles-de-preparaci%c3%b3n-militar/486705.html",
-      "destacada": false,
-      "tema": "habana",
-      "fecha": "Sat, 12 Dec 2026 13:41:19 -0500",
-      "id": 25
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -339,7 +482,7 @@
       "destacada": false,
       "tema": "rehabilitan",
       "fecha": "Sat, 12 Dec 2026 13:12:13 -0500",
-      "id": 26
+      "id": 37
     },
     {
       "categoria": "economia",
@@ -352,7 +495,7 @@
       "destacada": false,
       "tema": "mentiras",
       "fecha": "Sat, 12 Dec 2026 13:00:34 +0100",
-      "id": 27
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -365,7 +508,7 @@
       "destacada": false,
       "tema": "marrero",
       "fecha": "Sat, 12 Dec 2026 12:55:00 +0000",
-      "id": 28
+      "id": 39
     },
     {
       "categoria": "politica",
@@ -378,46 +521,7 @@
       "destacada": false,
       "tema": "colapsada",
       "fecha": "Sat, 12 Dec 2026 12:38:53 +0100",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Llega a Camagüey un cuarto cargamento de ayuda humanitaria de EEUU",
-      "resumen": "Cáritas Camagüey recibió un cuarto cargamento de ayuda humanitaria procedente de Estados Unidos, con alimentos y productos de aseo para beneficiar a 700 familias de Minas y comunidades aledañas, en medio de la profunda crisis económica que atraviesa Cuba.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/llega-a-camag%c3%bcey-un-cuarto-cargamento-de-ayuda-humanitaria-de-eeuu/486699.html",
-      "destacada": false,
-      "tema": "llega",
-      "fecha": "Sat, 12 Dec 2026 12:34:39 -0500",
-      "id": 30
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "De cara al sol",
-      "resumen": "“De cara al sol” es una tribuna martiana que da voz a quienes bajo el régimen dictatorial cubano. Para Cuba que sufre, nuestra primera palabra; para quienes dentro de Cuba son llevados a oscuras prisiones, el primer pensamiento.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486105.html",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Sat, 12 Dec 2026 12:30:00 -0500",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Qué trae la prensa cubana, sábado 12 de diciembre de 2026",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/12/que-trae-la-prensa-cubana-sabado-12-de-diciembre-de-2026/",
-      "destacada": false,
-      "tema": "prensa",
-      "fecha": "Sat, 12 Dec 2026 12:30:00 +0000",
-      "id": 32
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -430,7 +534,7 @@
       "destacada": false,
       "tema": "supera",
       "fecha": "Sat, 12 Dec 2026 12:12:51 -0500",
-      "id": 33
+      "id": 41
     },
     {
       "categoria": "politica",
@@ -443,7 +547,7 @@
       "destacada": false,
       "tema": "fernández",
       "fecha": "Sat, 12 Dec 2026 12:12:33 -0500",
-      "id": 34
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -456,7 +560,7 @@
       "destacada": false,
       "tema": "registro",
       "fecha": "Sat, 12 Dec 2026 12:06:57 +0000",
-      "id": 35
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -469,7 +573,7 @@
       "destacada": false,
       "tema": "langreo",
       "fecha": "Sat, 12 Dec 26 11:52:00 +0100",
-      "id": 36
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -482,7 +586,7 @@
       "destacada": false,
       "tema": "maría",
       "fecha": "Sat, 12 Dec 26 11:37:00 +0100",
-      "id": 37
+      "id": 45
     },
     {
       "categoria": "politica",
@@ -495,7 +599,7 @@
       "destacada": false,
       "tema": "pleno",
       "fecha": "Sat, 12 Dec 26 11:32:00 +0100",
-      "id": 38
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -508,7 +612,7 @@
       "destacada": false,
       "tema": "clave",
       "fecha": "Sat, 12 Dec 26 11:29:00 +0100",
-      "id": 39
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -521,7 +625,7 @@
       "destacada": false,
       "tema": "organiza",
       "fecha": "Sat, 12 Dec 26 11:22:00 +0100",
-      "id": 40
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -534,7 +638,7 @@
       "destacada": false,
       "tema": "siete",
       "fecha": "Sat, 12 Dec 26 11:21:00 +0100",
-      "id": 41
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -547,20 +651,7 @@
       "destacada": false,
       "tema": "peligro",
       "fecha": "Sat, 12 Dec 26 11:11:00 +0100",
-      "id": 42
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Lo que hay que saber sobre el bloqueo de EE. UU. a Cuba: The New York Times",
-      "resumen": "El gobierno de Trump ha cortado las importaciones de petróleo durante casi un año, lo que ha empeora...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126638-lo-que-hay-que-saber-sobre-el-bloqueo-de-ee-uu-a-cuba-the-new-york-times.jpg?t=1797070017",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261212/126638/126638-lo-que-hay-que-saber-sobre-el-bloqueo-de-ee-uu-a-cuba-the-new-york-times",
-      "destacada": false,
-      "tema": "saber",
-      "fecha": "Sat, 12 Dec 26 11:04:00 +0100",
-      "id": 43
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -573,176 +664,7 @@
       "destacada": false,
       "tema": "primera",
       "fecha": "Sat, 12 Dec 2026 10:12:02 -0500",
-      "id": 44
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Distribuyen en Cuba insumos de salud sexual y reproductiva",
-      "resumen": "Para acompañar a Cuba en la protección de la salud y los derechos reproductivos de toda la población, se inició la distribución en esta capital de cerca de 1.3 millones de condones, como parte de las 36 toneladas de suministros médicos, anticonceptivos y kits de higiene que llegaron recientemente al",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/salud/2026-12-12/distribuyen-en-cuba-insumos-de-salud-sexual-y-reproductiva-12-12-2026-09-12-29",
-      "destacada": false,
-      "tema": "distribuyen",
-      "fecha": "Sat, 12 Dec 2026 09:12:29 -0500",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba promueve el trabajo comunitario en favor de los derechos humanos",
-      "resumen": "Vídeos: Prensa Latina, Señal en vivo Sur.- Una jornada de trabajo voluntario realizada en el Centro ...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126637-cuba-promueve-el-trabajo-comunitario-en-favor-de-los-derechos-humanos.jpg?t=1797058884",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261212/126637/126637-cuba-promueve-el-trabajo-comunitario-en-favor-de-los-derechos-humanos",
-      "destacada": false,
-      "tema": "promueve",
-      "fecha": "Sat, 12 Dec 26 07:52:00 +0100",
-      "id": 46
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "'The Atlantic': una acción militar contra el régimen de Cuba puede producirse antes de Año Nuevo",
-      "resumen": "Fuentes del Departamento de Estado de #EEUU aseguran a \"The Atlantic\" que el plan de ataque contra el régimen de #Cuba solo espera por la aprobación de Donald Trump y Marco Rubio.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797034382_70221.html",
-      "destacada": false,
-      "tema": "atlantic",
-      "fecha": "Sat, 12 Dec 2026 01:13:02 +0100",
-      "id": 47
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Concluye en Santiago de Cuba Jornada Paisaje Cultural Cafetalero",
-      "resumen": "La Dra. C. Yaumara López Segrera, subdirectora de Interpretación de la Ciudad Patrimonial y sus Paisajes Culturales, perteneciente a la Oficina del Conservador de la Ciudad (OCC) de Santiago de Cuba, valora para Trabajadores la trascendencia del evento",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261211/concluye-en-santiago-de-cuba-jornada-paisaje-cultural-cafetalero/",
-      "destacada": false,
-      "tema": "concluye",
-      "fecha": "Fri, 11 Dec 2026 22:00:27 +0000",
-      "id": 48
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Páginas de la Radio en Cuba",
-      "resumen": "Para evocar los aniversarios 104 de la Radio Cubana y 65 de la Unión de Escritores y Artistas de Cuba (UNEAC), fue estrenado el documental «Páginas de la Radio en Cuba», de los realizadores Bruno Suárez Romero y Guillermo Piñeyro Álvarez. Ese audiovisual hace un extenso recorrido por la historia de ",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/articulos-especializados-sobre-la-radio/paginas-de-la-radio-en-cuba/",
-      "destacada": false,
-      "tema": "páginas",
-      "fecha": "Fri, 11 Dec 2026 21:57:13 +0000",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Aragón: orquesta de radio y televisión",
-      "resumen": "Aragón: orquesta de radio y televisión, de los realizadores Guillermo Piñeyro Álvarez y Bruno Suárez Romero, es el título del documental exhibido por la Televisión Cubana, con motivo del aniversario 85 de la fundación, en la Perla del Sur, de la Charanga Eterna. Dicho audiovisual comenzó con el tema",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/la-opinion/aragon-orquesta-de-radio-y-television/",
-      "destacada": false,
-      "tema": "aragón",
-      "fecha": "Fri, 11 Dec 2026 21:53:39 +0000",
-      "id": 50
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El INDER lanza una agencia de turismo deportivo en una Cuba sin turistas y con sus atletas en fuga",
-      "resumen": "Otro proyecto excéntrico busca atraer #turistas a #Cuba, ahora apelando a uno de sus sectores más comprometidos debido a la crisis de años en los deportes en la Isla.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/deportes/1797022332_70220.html",
-      "destacada": false,
-      "tema": "inder",
-      "fecha": "Fri, 11 Dec 2026 21:52:12 +0100",
       "id": 51
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Caridad Martínez: «A la radio cubana le he dedicado más de seis décadas de mi vida profesional»",
-      "resumen": "Para evocar —«con afecto y respeto ternísimo», al poético decir de José Martí— la sagrada memoria de la M.Sc. Caridad Martínez González (1944-2025), Premio Nacional de Radio 2017, en el segundo aniversario de su lamentable deceso, he decidido dar a la estampa la entrevista que la también profesora t",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/radialistas-cubanos/caridad-martinez-a-la-radio-cubana-le-he-dedicado-mas-de-seis-decadas-de-mi-vida-profesional/",
-      "destacada": false,
-      "tema": "caridad",
-      "fecha": "Fri, 11 Dec 2026 21:50:02 +0000",
-      "id": 52
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Evento Teórico Caracol 2026",
-      "resumen": "Como parte de las actividades conmemorativas por el aniversario 65 de la constitución de la Unión de Escritores y Artistas de Cuba (UNEAC), tuvo lugar —del 22 al 24 de septiembre— el Evento Teórico Caracol 2026, que tuvo como sede la sala «Villena» de nuestra institución. La cineasta Lourdes de los ",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/articulos-especializados-sobre-la-radio/evento-teorico-caracol-2026/",
-      "destacada": false,
-      "tema": "evento",
-      "fecha": "Fri, 11 Dec 2026 21:36:37 +0000",
-      "id": 53
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El cerdo y el arroz, esenciales para las fiestas en Cuba, entre lo que más se encareció",
-      "resumen": "El IPC de noviembre experimenta la mayor subida registrada en lo que va de año",
-      "imagen_url": "https://static.14ymedio.com/clip/74d7a81a-e88e-4553-ac9d-2b219e279fbc_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/economia/cerdo-arroz-esenciales-fiestas-cuba_1_1134412.html",
-      "destacada": false,
-      "tema": "cerdo",
-      "fecha": "Fri, 11 Dec 2026 20:57:57 +0000",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El bloqueo y los derechos humanos en Cuba",
-      "resumen": "Los centros laborales de Las Tunas se convirtieron en tribunas para resaltar cómo Cuba, víctima de un bloqueo genocida, busca alternativas para sostener y consolidar las principales conquistas sociales, muestra de los desvelos del Estado por el respeto a los más elementales Derechos Humanos del pueb",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261211/el-bloqueo-y-los-derechos-humanos-en-cuba/",
-      "destacada": false,
-      "tema": "bloqueo",
-      "fecha": "Fri, 11 Dec 2026 20:30:25 +0000",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La española Baleària reactiva su proyecto de ser la primera naviera en tener un ferry entre Cuba y EE UU",
-      "resumen": "“Estamos más preparados que nadie” para iniciar los tráficos que puedan darse entre España y la Isla, afirmó el director de la naviera, Adolfo Utor",
-      "imagen_url": "https://static.14ymedio.com/clip/262e6d03-aa3b-4f3f-986f-2e5fecf5cf65_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/internacional/espanola-balearia-reactiva-proyecto-primera_1_1134410.html",
-      "destacada": false,
-      "tema": "española",
-      "fecha": "Fri, 11 Dec 2026 20:19:52 +0000",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Vietnam da otro paso para convertirse en un importante socio militar del régimen de Cuba",
-      "resumen": "La alianza #militar entre #Vietnam y el régimen de #Cuba sigue a buen ritmo y suma un nuevo capítulo.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797015218_70219.html",
-      "destacada": false,
-      "tema": "vietnam",
-      "fecha": "Fri, 11 Dec 2026 19:53:38 +0100",
-      "id": 57
     }
   ]
 }
