@@ -1,8 +1,424 @@
 {
   "fecha": "2026-12-16",
-  "hora": "17:41",
-  "total": 64,
+  "hora": "23:39",
+  "total": 68,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las nueve prioridades económicas del régimen de Cuba en 2027",
+      "resumen": "La prioridad número uno del régimen de #Cuba en materia económica para 2027 será, pese a la debacle nacional, garantizar la defensa y el orden interior. O sea, la represión por sobre todo lo demás.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797463501_70296.html",
+      "destacada": true,
+      "tema": "nueve",
+      "fecha": "Thu, 17 Dec 2026 00:25:01 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "salud",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Samper agradeció a Cuba por su solidaridad: Con tristeza y mucha vergüenza despedimos al expulsado embajador de Cuba",
+      "resumen": "'Gracias a su heroico país por el apoyo en los procesos de paz de Colombia, así hayamos regresado ahora al sangriento escenario de la guerra', escribió en un mensaje en su cuenta de la red social X. También manifestó su gratitud por los médicos cubanos que atendieron a los barrios y regiones pobres,",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/16/samper-agradecio-a-cuba-por-su-solidaridad-con-tristeza-y-mucha-verguenza-despedimos-al-expulsado-embajador-de-cuba/",
+      "destacada": true,
+      "tema": "samper",
+      "fecha": "Wed, 16 Dec 2026 23:30:04 +0000",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "‎Cuba ve posible mejores relaciones con EEUU, pese a su agresividad",
+      "resumen": "La Habana, 16 dic (Prensa Latina) El vicecanciller de Cuba Carlos Fernández de Cossío consideró hoy posible mejores relaciones con Estados Unidos, pese a su creciente hostilidad hacia la isla, para lo cual reclamó voluntad política y no injerencia en los asuntos internos. The post ‎Cuba ve posible m",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/16/cuba-ve-posible-mejores-relaciones-con-eeuu-pese-a-su-agresividad/",
+      "destacada": true,
+      "tema": "posible",
+      "fecha": "Wed, 16 Dec 2026 23:19:57 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Abya Yala TV estrena participación de Bolivia en sondeo de PL",
+      "resumen": "La Habana, 16 dic (Prensa Latina) El medio Abya Yala TV estrenó hoy con su voto la participación de Bolivia en el histórico sondeo de Prensa Latina, para elegir a lo más destacado del deporte de Latinoamérica en 2026. The post Abya Yala TV estrena participación de Bolivia en sondeo de PL first appea",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/16/abya-yala-tv-estrena-participacion-de-bolivia-en-sondeo-de-pl/",
+      "destacada": true,
+      "tema": "transporte",
+      "fecha": "Wed, 16 Dec 2026 23:17:01 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Convocan encuentro europeo de asociaciones solidarias con Cuba",
+      "resumen": "París, 16 dic (Prensa Latina) La Asociación de Amistad con Cuba José Martí de Türkiye y las autoridades de la isla lanzaron hoy la convocatoria del XX Encuentro Continental Europeo de Solidaridad con Cuba, indicaron aquí fuentes diplomáticas. The post Convocan encuentro europeo de asociaciones solid",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/16/convocan-encuentro-europeo-de-asociaciones-solidarias-con-cuba/",
+      "destacada": true,
+      "tema": "tipo_cambio",
+      "fecha": "Wed, 16 Dec 2026 23:15:31 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Petro llama a la humanidad a defender a Cuba",
+      "resumen": "El expresidente de Colombia Gustavo Petro (2022-2026) pidió este miércoles defender a Cuba en medio del aumento de las manifestaciones belicistas de Estados Unidos contra la mayor de las Antillas. “Toda la humanidad a ayudar con barcos con comida al pueblo cubano. A detener la agresión armada y el g",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/16/petro-llama-a-la-humanidad-a-defender-a-cuba/",
+      "destacada": false,
+      "tema": "petro",
+      "fecha": "Wed, 16 Dec 2026 23:14:49 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Un barco con víveres al mes: ¿a dónde va lo que envía México y La Habana no reporta?",
+      "resumen": "Sheinbaum confirma que México envía un barco mensual con ayuda humanitaria a Cuba, mientras La Habana guarda silencio sobre las nuevas llegadas y el destino de los cargamentos.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797458917_70294.html",
+      "destacada": false,
+      "tema": "barco",
+      "fecha": "Wed, 16 Dec 2026 23:08:37 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Consulado de Cuba en México da marcha atrás y elimina el pago obligatorio en efectivo",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e135253-s27061-nid348379-consulado-cuba-mexico-da-marcha-atras-elimina-pago",
+      "destacada": false,
+      "tema": "consulado",
+      "fecha": "Wed, 16 Dec 2026 23:06:24 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«¿Por qué el régimen manda a sus deportados a África y no a Cuba?» Contesta abogado Willy Allen",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e192519-s27061-nid348373-regimen-manda-sus-deportados-africa-cuba-contesta",
+      "destacada": false,
+      "tema": "régimen",
+      "fecha": "Wed, 16 Dec 2026 22:34:02 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Secretario de Energía de Trump sobre una acción de EE.UU. en Cuba: «Hay una posibilidad muy, muy real»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e135253-s27061-nid348376-secretario-energia-trump-accion-eeuu-cuba-hay",
+      "destacada": false,
+      "tema": "secretario",
+      "fecha": "Wed, 16 Dec 2026 22:15:22 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Julio Shiling: «Veo cerca una acción militar de EE.UU. en Cuba»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e192519-s27061-nid348372-julio-shiling-veo-cerca-accion-militar-eeuu-cuba",
+      "destacada": false,
+      "tema": "julio",
+      "fecha": "Wed, 16 Dec 2026 22:05:23 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Florida y Cuba en alerta: científicos anticipan una temporada de huracanes muy activa en 2027",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e135253-s27061-nid348370-florida-cuba-alerta-cientificos-anticipan-temporada",
+      "destacada": false,
+      "tema": "florida",
+      "fecha": "Wed, 16 Dec 2026 21:55:34 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.radiocubana.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Acomete Cuba su transición energética frente al cerco norteamericano (+ Audio)",
+      "resumen": "El país vive una nueva Revolución Energética, afirmó hoy Miguel Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, al referirse a las acciones que se realizan en esa dirección, marcada por la transición hacia fuentes renovables de en",
+      "imagen_url": "",
+      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/acomete-cuba-su-transicion-energetica-frente-al-cerco-norteamericano/",
+      "destacada": false,
+      "tema": "acomete",
+      "fecha": "Wed, 16 Dec 2026 21:51:37 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las minas de oro y cobre de Cuba, cada vez más cerca de quedar bajo el control de EEUU",
+      "resumen": "Avanza el proceso por el cual la minera australiana #AntillesGold podría reanudar sus operaciones en #Cuba cediendo el control empresarial a inversores de #EEUU.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797453797_70295.html",
+      "destacada": false,
+      "tema": "minas",
+      "fecha": "Wed, 16 Dec 2026 21:43:17 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "De Moscú a La Habana: ¿Por qué Putin pone nuevas condiciones para entablar un acuerdo sobre Ucrania? (+ Podcast)",
+      "resumen": "Moscú dejó claros los objetivos de su operación militar especial desde el día uno: la desmilitarización, desnazificación y el estatus neutral de Ucrania. No obstante, al día de hoy, el panorama regional y global ha cambiado al punto de que a Moscú le preocupa la legitimidad de cualquier futuro acuer",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/16/de-moscu-a-la-habana-por-que-putin-pone-nuevas-condiciones-para-entablar-un-acuerdo-sobre-ucrania-podcast/",
+      "destacada": false,
+      "tema": "moscú",
+      "fecha": "Wed, 16 Dec 2026 21:35:21 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Analizan comisiones parlamentarias Plan de la Economía para 2027",
+      "resumen": "Presente en el intercambio el Primer Secretario del Comité Central del Partido y Presidente de la República, Miguel Díaz-Canel Bermúdez",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261216/analizan-comisiones-parlamentarias-plan-de-la-economia-para-2027/",
+      "destacada": false,
+      "tema": "analizan",
+      "fecha": "Wed, 16 Dec 2026 21:25:26 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Cepal, optimista con Cuba: prevé una caída del PIB del 11,5% en 2026; otros hablan de un 15% mínimo",
+      "resumen": "La Isla será el único país de América Latina y el Caribe que seguirá en recesión en 2027",
+      "imagen_url": "https://static.14ymedio.com/clip/6364d2dd-1126-43b8-9a28-894db232e40b_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/cepal-optimista-cuba-preve-caida_1_1134595.html",
+      "destacada": false,
+      "tema": "cepal",
+      "fecha": "Wed, 16 Dec 2026 21:04:28 +0000",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Libertad, justicia y democracia: una propuesta de Ley de Transición para Cuba",
+      "resumen": "\"Cuando llegue el cambio estaremos preparados desde el primer día\", con esta premisa fue presentada en Miami el anteproyecto de Ley de Transición Democrática para Cuba, con una hoja de ruta jurídica e institucional para un eventual cambio político.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797451015_70290.html",
+      "destacada": false,
+      "tema": "libertad",
+      "fecha": "Wed, 16 Dec 2026 20:56:55 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Serie Nacional: La lluvia aplaza la batalla por la corona",
+      "resumen": "Las lluvias persistentes que acompañan desde ayer la entrada de un frente frío en la capital cubana obligaron a suspender este mièrcoles el tercer partido de la final de la 65 Serie Nacional de Béisbol La entrada Serie Nacional: La lluvia aplaza la batalla por la corona se publicó primero en Tribuna",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/serie-nacional-la-lluvia-aplaza-la-batalla-por-la-corona/",
+      "destacada": false,
+      "tema": "serie",
+      "fecha": "Wed, 16 Dec 2026 20:37:38 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "México ratifica su solidaridad con Cuba y demanda el retiro del bloqueo energético (+ Video)",
+      "resumen": "La presidenta de México, Claudia Sheinbaum Pardo, exigió poner fin al bloqueo de combustibles hacia Cuba por razones estrictamente humanitarias y reafirmó que su país mantendrá de forma constante el envío de ayuda a la isla, al tiempo que subrayó que las diferencias políticas deben resolverse median",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/16/mexico-ratifica-su-solidaridad-con-cuba-y-demanda-el-retiro-del-bloqueo-energetico-video/",
+      "destacada": false,
+      "tema": "méxico",
+      "fecha": "Wed, 16 Dec 2026 20:34:06 +0000",
+      "id": 20
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Mientras libera a algunos presos políticos, el régimen cubano roba y multa a un activista ecologista",
+      "resumen": "Mientras la ONU culpa a EEUU de la falta de comida en Cuba, el régimen arresta al activista Juan de la Nuez, presidente de la organización ecologista Naturpaz, que intenta contribuir a la autosuficiencia alimentaria en las comunidades.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/derechos-humanos/1797448628_70293.html",
+      "destacada": false,
+      "tema": "libera",
+      "fecha": "Wed, 16 Dec 2026 20:17:08 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.bc.gob.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Universidad de La Habana en la numismática nacional",
+      "resumen": "Destacamos la presencia de la institución de Educación Superior cubana en parte de la producción de monedas y billetes a lo largo de la historia de la Isla.",
+      "imagen_url": "",
+      "enlace_original": "https://www.bc.gob.cu/media/noticias/la-universidad-de-la-habana-en-la-numismatica-naci",
+      "destacada": false,
+      "tema": "universidad",
+      "fecha": "Wed, 16 Dec 2026 20:02:17 GMT",
+      "id": 22
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
+      "resumen": "Un reporte de la agencia AP y otro de The New York Times dejan en evidencia la distancia entre la narrativa de resistencia del régimen de #Cuba a las presiones de #EEUU y la realidad de la Isla.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797447221_70292.html",
+      "destacada": false,
+      "tema": "habana",
+      "fecha": "Wed, 16 Dec 2026 19:53:41 +0100",
+      "id": 23
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Rechazo a decisión de Gobierno colombiano",
+      "resumen": "Se llama a las fuerzas progresistas a la solidaridad con los pueblos de Cuba y Nicaragua y se ratifica a América Latina y el Caribe como una región de paz",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261216/rechazo-a-decision-de-gobierno-colombiano/",
+      "destacada": false,
+      "tema": "rechazo",
+      "fecha": "Wed, 16 Dec 2026 19:46:44 +0000",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Claudia Sheinbaum asegura que México mantiene el envío mensual de un barco con ayuda a Cuba",
+      "resumen": "La presidenta pide a Naciones Unidas \"cumplir con su papel\" de intermediación",
+      "imagen_url": "https://static.14ymedio.com/clip/8c8d5879-b724-43fa-9807-be89a4e7c418_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/internacional/claudia-sheinbaum-asegura-mexico-mantiene_1_1134592.html",
+      "destacada": false,
+      "tema": "claudia",
+      "fecha": "Wed, 16 Dec 2026 19:46:34 +0000",
+      "id": 25
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Brasil, dispuesto a recibir a la cúpula del régimen cubano para evitar una intervención militar de EE UU",
+      "resumen": "Las reticencias de los dirigentes castristas a exiliarse en Turquía sitúan a Brasil como destino alternativo, según fuentes diplomáticas citadas por ‘ABC’",
+      "imagen_url": "https://static.14ymedio.com/clip/48a0f814-faf7-4ebb-bb38-287a7d329304_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/brasil-dispuesto-recibir-cupula-regimen_1_1134591.html",
+      "destacada": false,
+      "tema": "brasil",
+      "fecha": "Wed, 16 Dec 2026 19:35:00 +0000",
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://eltoque.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Quiénes son los presos políticos excarcelados tras el indulto de 709 personas",
+      "resumen": "Al menos 25 de las 709 personas cuyos indultos anunció el régimen cubano estaban presas por motivos políticos, según un cruce de reportes de ONG realizado por elTOQUE hasta el mediodía del 16 de diciembre.",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/16_12_2026_prision_cuba_represion_presos_aa43a5f235.jpg",
+      "enlace_original": "https://eltoque.com/cuba-quienes-son-los-presos-politicos-excarcelados-indulto-709-personas",
+      "destacada": false,
+      "tema": "quiénes",
+      "fecha": "Wed, 16 Dec 2026 19:24:55 GMT",
+      "id": 27
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Tony González, el último aplauso en el templo de los Leones",
+      "resumen": "El béisbol cubano despide este miércoles en el Estadio Latinoamericano a Miguel Antonio González, Tony, y una de sus figuras emblemáticas, cuya huella permanecerá ligada para siempre a la historia del equipo Industriales La entrada Tony González, el último aplauso en el templo de los Leones se publi",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/tony-gonzalez-el-ultimo-aplauso-en-el-templo-de-los-leones/",
+      "destacada": false,
+      "tema": "gonzález",
+      "fecha": "Wed, 16 Dec 2026 19:24:15 +0000",
+      "id": 28
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Díaz-Canel en “Criterio Compartido”: Detrás de cada indicador de la crisis energética hay personas, niños y familias que sufren",
+      "resumen": "La crisis energética que atraviesa Cuba está costando vidas y ha deteriorado importantes indicadores sanitarios, denunció el primer secretario del Partido y presidente de la República, Miguel Díaz-Canel Bermúdez, durante la séptima emisión de Criterio Compartido La entrada Díaz-Canel en “Criterio Co",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/diaz-canel-en-criterio-compartido-detras-de-cada-indicador-de-la-crisis-energetica-hay-personas-ninos-y-familias-que-sufren/",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Wed, 16 Dec 2026 19:12:09 +0000",
+      "id": 29
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba, un país que se desacostumbra al ruido de la infancia",
+      "resumen": "Un cochecito de bebé en la calle Ayestarán me recuerda hasta qué punto la emigración y la baja natalidad han transformado nuestra cotidianidad",
+      "imagen_url": "https://static.14ymedio.com/clip/d14b7a3c-2c71-4252-b185-dd61651d8f61_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/cuba-pais-desacostumbra-ruido-infancia_1_1134587.html",
+      "destacada": false,
+      "tema": "desacostumbra",
+      "fecha": "Wed, 16 Dec 2026 19:05:17 +0000",
+      "id": 30
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Lecciones de 1898: ¿cómo leer hoy aquella intervención militar de EEUU en Cuba?",
+      "resumen": "Investigadores cubanos repasan en una conferencia las intervenciones estadounidenses de 1898 y 1906. Qué lecciones históricas pueden servir para pensar una eventual transición política en Cuba: \"Hay muchas similitudes\".",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797443863_70289.html",
+      "destacada": false,
+      "tema": "lecciones",
+      "fecha": "Wed, 16 Dec 2026 18:57:43 +0100",
+      "id": 31
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Un condenado por pedir \"leche para los niños\" entre los excarcelados por el indulto del régimen cubano",
+      "resumen": "Cubalex confirma 24 presos políticos hasta el momento y denuncia la falta de transparencia",
+      "imagen_url": "https://static.14ymedio.com/clip/9b0d88f6-4072-4c28-b465-293d6cb8d266_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/condenado-pedir-leche-ninos-excarcelados_1_1134585.html",
+      "destacada": false,
+      "tema": "condenado",
+      "fecha": "Wed, 16 Dec 2026 18:45:16 +0000",
+      "id": 32
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
@@ -11,10 +427,36 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797442860_70287.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "basura",
       "fecha": "Wed, 16 Dec 2026 18:41:00 +0100",
-      "id": 1
+      "id": 33
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El régimen cubano posterga las elecciones municipales en pleno deterioro económico y social",
+      "resumen": "Una ley aprobada en julio y publicada casi cinco meses después prolonga hasta 2027 el mandato de los actuales delegados del Poder Popular",
+      "imagen_url": "https://static.14ymedio.com/clip/a2ba8e3d-d0a7-491e-b914-37efc0b51a05_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/regimen-cubano-posterga-elecciones-municipales-pleno-deterioro-economico-social_1_1134582.html",
+      "destacada": false,
+      "tema": "régimen",
+      "fecha": "Wed, 16 Dec 2026 18:18:19 +0000",
+      "id": 34
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cubanos invictos en semifinal de voleibol de playa",
+      "resumen": "Cubanos invictos en semifinal de voleibol de playa&nbsp;",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/deportes/2026-12-16/cubanos-invictos-en-semifinal-de-voleibol-de-playa-16-12-2026-18-12-29",
+      "destacada": false,
+      "tema": "cubanos",
+      "fecha": "Wed, 16 Dec 2026 18:12:29 -0500",
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -24,10 +466,10 @@
       "resumen": "El reciente XII Pleno #PCC otorgó suma importancia a todo lo relacionado con la historia de #Cuba.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797440461_70258.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "historia",
       "fecha": "Wed, 16 Dec 2026 18:01:01 +0100",
-      "id": 2
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -37,36 +479,88 @@
       "resumen": "Lee aquí los nombres de los 21 presos políticos que han salido en libertad con el indulto anunciado por el régimen cubano como un gesto humanitario. La medida debe beneficiar a 709 personas.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/derechos-humanos/1797439789_70288.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "influencer",
       "fecha": "Wed, 16 Dec 2026 17:49:49 +0100",
-      "id": 3
+      "id": 37
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Sesionan comisiones permanentes del Parlamento cubano",
-      "resumen": "La Habana, 16 dic (Prensa Latina) Las reuniones de las comisiones permanentes de trabajo de la Asamblea Nacional del Poder Popular de Cuba sesionan hoy previo al Octavo Período Ordinario de Sesiones, en su X Legislatura. The post Sesionan comisiones permanentes del Parlamento cubano first appeared o",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/16/sesionan-comisiones-permanentes-del-parlamento-cubano/",
-      "destacada": true,
-      "tema": "sesionan",
-      "fecha": "Wed, 16 Dec 2026 17:28:48 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Régimen cubano advierte que se prepara ante amenaza militar de EE.UU. pero mantiene disposición al diálogo",
-      "resumen": "",
+      "titulo": "CPJ: Cuba es el país de América Latina con más periodistas y comunicadores encarcelados",
+      "resumen": "Mientras China encabeza el listado mundial con 45 casos, en América seis de los ocho periodistas encarcelados están en Cuba, país que concentra la mayoría de las detenciones de la región.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e207888-s27061-nid348336-regimen-cubano-advierte-prepara-amenaza-militar-eeuu",
-      "destacada": true,
-      "tema": "régimen",
-      "fecha": "Wed, 16 Dec 2026 16:56:33 +0100",
-      "id": 5
+      "enlace_original": "https://www.martinoticias.com/a/cuba-encabeza-am%c3%a9rica-latina-como-el-pa%c3%ads-con-m%c3%a1s-periodistas-encarcelados/487944.html",
+      "destacada": false,
+      "tema": "américa",
+      "fecha": "Wed, 16 Dec 2026 17:40:56 -0500",
+      "id": 38
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Excarcelan a más de veinte presos políticos en Cuba tras indulto navideño",
+      "resumen": "Decenas de manifestantes del 11J entre los reclusos excarcelados en Cuba luego de contactos con el Vaticano",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/excarcelan-a-mas-de-veinte-presos-pol%c3%adticos-en-cuba-tras-indulto-navide%c3%b1o/487923.html",
+      "destacada": false,
+      "tema": "excarcelan",
+      "fecha": "Wed, 16 Dec 2026 17:38:05 -0500",
+      "id": 39
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Quiénes son los presos políticos excarcelados en Cuba?",
+      "resumen": "Manifestantes del 11J, opositores y jóvenes condenados por sus publicaciones en redes sociales figuran entre los más de veinte presos políticos excarcelados en Cuba desde este martes 15 de diciembre, en el marco de un indulto del régimen a 709 reclusos.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/qui%c3%a9nes-son-los-presos-pol%c3%adticos-excarcelados-en-cuba/487924.html",
+      "destacada": false,
+      "tema": "quiénes",
+      "fecha": "Wed, 16 Dec 2026 17:29:10 -0500",
+      "id": 40
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La batalla por el sentido: medios, algoritmos y narrativa sobre Cuba",
+      "resumen": "La guerra cognitiva contra Cuba utiliza inteligencia artificial predictiva y generativa para microsegmentar audiencias, crear deepfakes y simular conversaciones de ciudadanos comunes",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-16/la-batalla-por-el-sentido-medios-algoritmos-y-narrativa-sobre-cuba-16-12-2026-17-12-25",
+      "destacada": false,
+      "tema": "batalla",
+      "fecha": "Wed, 16 Dec 2026 17:12:25 -0500",
+      "id": 41
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las similitudes entre la Cuba de 1898 y este 2026",
+      "resumen": "Conferencia en Miami detalla las semejanzas de las condiciones de la Cuba de 1898 y la de este 2026",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/las-similitudes-entre-la-cuba-de-1898-y-este-2026/487946.html",
+      "destacada": false,
+      "tema": "similitudes",
+      "fecha": "Wed, 16 Dec 2026 17:10:20 -0500",
+      "id": 42
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Noticiero de Radio Martí 5:00 PM",
+      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/486240.html",
+      "destacada": false,
+      "tema": "noticiero",
+      "fecha": "Wed, 16 Dec 2026 17:00:30 -0500",
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -79,137 +573,46 @@
       "destacada": false,
       "tema": "casamacondo",
       "fecha": "Wed, 16 Dec 2026 16:51:55 +0000",
-      "id": 6
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba transforma unidades empresariales industriales en filiales y mipymes",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e199370-s27061-nid348331-cuba-transforma-unidades-empresariales-industriales",
-      "destacada": false,
-      "tema": "mipymes",
-      "fecha": "Wed, 16 Dec 2026 16:49:35 +0100",
-      "id": 7
+      "id": 44
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "«Lejos de Cuba, también podemos ser familia»: Emprendedor ofrece en Brasil comida gratis a compatriotas en dificultades",
+      "titulo": "Cuba al día",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e135253-s27061-nid348335-lejos-cuba-tambien-podemos-ser-familia-emprendedor",
+      "enlace_original": "https://www.martinoticias.com/a/cuba-al-d%c3%ada/487937.html",
       "destacada": false,
-      "tema": "lejos",
-      "fecha": "Wed, 16 Dec 2026 16:42:20 +0100",
-      "id": 8
+      "tema": "",
+      "fecha": "Wed, 16 Dec 2026 16:42:24 -0500",
+      "id": 45
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://eltoque.com",
       "fuente_tipo": "alternativa",
-      "titulo": "«El comunismo es un cáncer»: De La Espriella celebra la salida del embajador cubano",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e74-s27061-nid348334-comunismo-cancer-espriella-celebra-salida-embajador",
+      "titulo": "Gasolina almacenada en tanques plásticos a metros de una escuela: lo que el Estado no vio antes del incendio en La Habana Vieja",
+      "resumen": "Las autoridades atribuyeron la explosión a vapores de combustible y tanques IBC no autorizados; vecinos aseguran que en el inmueble era conocida la venta de carburante.",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/incendio_la_habana_combustible_98ed52addb.jpg",
+      "enlace_original": "https://eltoque.com/explosion-e-incendio-en-la-habana-vieja-deja-varios-heridos",
       "destacada": false,
-      "tema": "comunismo",
-      "fecha": "Wed, 16 Dec 2026 16:39:10 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel niega la responsabilidad del régimen en la crisis de Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e199370-s27061-nid348330-diaz-canel-niega-responsabilidad-regimen-crisis-cuba",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Wed, 16 Dec 2026 16:27:33 +0100",
-      "id": 10
+      "tema": "gasolina",
+      "fecha": "Wed, 16 Dec 2026 15:30:00 GMT",
+      "id": 46
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "NBC News corrobora que funcionarios cubanos han pedido a EE.UU. garantías para abandonar el país",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e207888-s27061-nid348323-nbc-news-corrobora-funcionarios-cubanos-han-pedido",
-      "destacada": false,
-      "tema": "corrobora",
-      "fecha": "Wed, 16 Dec 2026 16:16:52 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Gobernante cubano agradece a Sheinbaum y Lula por defender al régimen en el G20",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e135253-s27061-nid348329-gobernante-cubano-agradece-sheinbaum-lula-defender",
-      "destacada": false,
-      "tema": "gobernante",
-      "fecha": "Wed, 16 Dec 2026 16:07:56 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Tasa de cambio hoy en Cuba: el dólar resiste, el euro baja y la MLC repunta",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-16-u1-e129488-s27061-nid348326-tasa-cambio-hoy-cuba-dolar-resiste-euro-baja-mlc",
-      "destacada": false,
-      "tema": "tipo_cambio",
-      "fecha": "Wed, 16 Dec 2026 16:02:15 +0100",
-      "id": 13
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
+      "fuente": "https://www.granma.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel en “Criterio Compartido”: Detrás de cada indicador de la crisis energética hay personas, niños y familias que sufren",
-      "resumen": "La crisis energética que atraviesa Cuba está costando vidas y ha deteriorado importantes indicadores sanitarios, denunció el primer secretario del Partido y presidente de la República, Miguel Díaz-Canel Bermúdez, durante la séptima emisión de “Criterio Compartido”, donde expuso que más de 100 000 pa",
+      "titulo": "Aprueban dictamen del proyecto de Ley de Educación",
+      "resumen": "El proyecto de Ley de Educación establece los principios, los fines y los objetivos de la educación en la República de Cuba; regula los derechos y deberes de los sujetos que intervienen en el proceso educativo, y organiza los componentes estructurales y funcionales del Sistema Nacional de Educación",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/16/diaz-canel-en-criterio-compartido-detras-de-cada-indicador-de-la-crisis-energetica-hay-personas-ninos-y-familias-que-sufren/",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-16/aprueban-dictamen-del-proyecto-de-ley-de-educacion-16-12-2026-15-12-28",
       "destacada": false,
-      "tema": "canel",
-      "fecha": "Wed, 16 Dec 2026 15:00:54 +0000",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El coordinador de la ONU en Cuba culpa a EEUU de la crisis, pero hay datos que lo contradicen",
-      "resumen": "El coordinador residente de la ONU en Cuba, Pablo Ruiz Hiebra, señala el impacto de las sanciones de EEUU en las vidas de las cubanos pero omite elementos importantes para entender la crisis.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797429488_70286.html",
-      "destacada": false,
-      "tema": "coordinador",
-      "fecha": "Wed, 16 Dec 2026 14:58:08 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel: Sheinbaum y Lula demuestran que “la dignidad de Nuestra América sigue viva”",
-      "resumen": "El primer secretario del Partido y presidente de la República, Miguel Díaz-Canel, afirmó que los pronunciamientos de Claudia Sheinbaum y Luiz Inácio Lula da Silva en la cumbre del G20, a favor de acciones humanitarias para Cuba y en contra del bloqueo energético de Estados Unidos, demuestran que “la",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/16/diaz-canel-sheinbaum-y-lula-demuestran-que-la-dignidad-de-nuestra-america-sigue-viva/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Wed, 16 Dec 2026 14:29:57 +0000",
-      "id": 16
+      "tema": "aprueban",
+      "fecha": "Wed, 16 Dec 2026 15:12:28 -0500",
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -222,7 +625,7 @@
       "destacada": false,
       "tema": "ciudad",
       "fecha": "Wed, 16 Dec 2026 14:19:43 +0000",
-      "id": 17
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -235,20 +638,7 @@
       "destacada": false,
       "tema": "esperanza",
       "fecha": "Wed, 16 Dec 26 14:04:00 +0100",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Lorenzo Prieto y sus metáforas pictóricas de la Cuba actual",
-      "resumen": "Lorenzo Prieto García sacó una de sus obras a la vista pública, en uno de los espacios urbanos más transitados del centro histórico matancero",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/16/lorenzo-prieto-y-sus-metaforas-pictoricas/",
-      "destacada": false,
-      "tema": "lorenzo",
-      "fecha": "Wed, 16 Dec 2026 13:31:39 +0000",
-      "id": 19
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -261,20 +651,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Wed, 16 Dec 2026 13:07:33 +0000",
-      "id": 20
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "'Siento que la vida se me va mirando al techo': cómo sobreviven hoy las familias en Cuba",
-      "resumen": "\"Si no fuera por la ayuda de mis hermanos de religión ya me hubiera muerto\". Datos y testimonios revelan quién sostiene hoy la vida diaria en una Cuba en crisis. #Cubadata #Apagones #Ayuda",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797422442_70270.html",
-      "destacada": false,
-      "tema": "siento",
-      "fecha": "Wed, 16 Dec 2026 13:00:42 +0100",
-      "id": 21
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -287,20 +664,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Wed, 16 Dec 2026 13:00:00 GMT",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ascienden a 24 los heridos por la explosión de combustible en La Habana Vieja",
-      "resumen": "El incendio y la explosión de vapores de combustible dejaron 24 heridos en La Habana Vieja. Una fuente asegura que había unos 4.500 litros en una vivienda. #Cuba #Incendio",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797420921_70285.html",
-      "destacada": false,
-      "tema": "ascienden",
-      "fecha": "Wed, 16 Dec 2026 12:35:21 +0100",
-      "id": 23
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -313,20 +677,20 @@
       "destacada": false,
       "tema": "niega",
       "fecha": "Wed, 16 Dec 2026 12:26:48 +0000",
-      "id": 24
+      "id": 52
     },
     {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
+      "categoria": "sociedad",
+      "fuente": "https://eltoque.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Funcionarios cubanos buscan una salida a un tercer país mientras EEUU intensifica la planificación militar",
-      "resumen": "El Pentágono planea enviar cientos de soldados a la Base Naval de Guantánamo, a donde llega un avión procedente de un aeródromo vinculado a una unidad de élite de EEUU, mientras surgen nuevas revelaciones sobre funcionarios del régimen cubano interesados en negociar su salida de la Isla.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797419554_70284.html",
+      "titulo": "Noticias de la negociación de Donald Trump con Cuba",
+      "resumen": "La relación entre Estados Unidos y Cuba atraviesa uno de sus momentos más tensos en años, marcada por una combinación de presión económica, sanciones, crisis energética y contactos discretos, de los cuales, en muchos casos, solo se conoce lo que se filtra a la prensa. Desde elTOQUE monitoreamos la e",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_26166797069886_6957a116f2.jpg",
+      "enlace_original": "https://eltoque.com/noticias-de-la-negociacion-de-donald-trump-con-cuba",
       "destacada": false,
-      "tema": "funcionarios",
-      "fecha": "Wed, 16 Dec 2026 12:12:34 +0100",
-      "id": 25
+      "tema": "noticias",
+      "fecha": "Wed, 16 Dec 2026 12:20:00 GMT",
+      "id": 53
     },
     {
       "categoria": "economia",
@@ -339,46 +703,7 @@
       "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Wed, 16 Dec 2026 12:03:00 GMT",
-      "id": 26
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 12:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486222.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Wed, 16 Dec 2026 12:00:00 -0500",
-      "id": 27
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Anuncia Gobierno cubano decisión de indultar a más de 700 sancionados",
-      "resumen": "Esta acción se lleva a cabo sobre la base de los procedimientos de indulgencia previstos en nuestra legislación, como parte de la naturaleza justa y humanitaria de los sistemas penal y penitenciario de la República de Cuba, conforme a una práctica habitual del país La entrada Anuncia Gobierno cubano",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/anuncia-gobierno-cubano-decision-de-indultar-a-mas-de-700-sancionados/",
-      "destacada": false,
-      "tema": "anuncia",
-      "fecha": "Wed, 16 Dec 2026 11:50:05 +0000",
-      "id": 28
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "33 cubanos pactaron durante el período de firmas internacionales",
-      "resumen": "El martes 15 de diciembre terminó el período de firmas internacionales del 2026, en el que 33 peloteros cubanos pactaron con diferentes organizaciones de Grandes Ligas.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/cubanos-pactaron-durante-el-periodo-de-firmas-internacionales/487914.html",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Wed, 16 Dec 2026 11:39:19 -0500",
-      "id": 29
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -391,46 +716,7 @@
       "destacada": false,
       "tema": "personas",
       "fecha": "Wed, 16 Dec 26 11:36:00 +0100",
-      "id": 30
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Invocación a oración pública debe ser permitida lo mismo que la devoción a San Lázaro, exige Defensa CD",
-      "resumen": "En vísperas de la festividad de San Lázaro, el Observatorio de Libertad Religiosa del Centro de Denuncias Defensa CD pidió al régimen cubano garantías para el ejercicio público de la fe y exigió retirar la acusación contra el pastor Maikel Pupo Velázquez, detenido en Camagüey.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/invocaci%c3%b3n-a-oraci%c3%b3n-p%c3%bablica-debe-ser-permitida-lo-mismo-que-la-devoci%c3%b3n-a-san-l%c3%a1zaro-exige-defensa-cd/487911.html",
-      "destacada": false,
-      "tema": "invocación",
-      "fecha": "Wed, 16 Dec 2026 11:35:19 -0500",
-      "id": 31
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Reconoce Díaz-Canel avances en la distribución de agua en La Habana",
-      "resumen": "Miguel Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba (PCC) y Presidente de la República, destacó los avances para disminuir las afectaciones en la distribución de agua potable en la capital La entrada Reconoce Díaz-Canel avances en la distribución de agua en",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/reconoce-diaz-canel-avances-en-la-distribucion-de-agua-en-la-habana/",
-      "destacada": false,
-      "tema": "reconoce",
-      "fecha": "Wed, 16 Dec 2026 11:34:27 +0000",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Barrio adentro",
-      "resumen": "La realidad de Cuba a través del testimonio de residentes dentro de la isla, quienes actualizarán el panorama interno de la mano de su conductora, la activista y escritora cubana Janisset Rivero.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486220.html",
-      "destacada": false,
-      "tema": "barrio",
-      "fecha": "Wed, 16 Dec 2026 11:30:00 -0500",
-      "id": 33
+      "id": 55
     },
     {
       "categoria": "politica",
@@ -443,7 +729,7 @@
       "destacada": false,
       "tema": "gobierno",
       "fecha": "Wed, 16 Dec 2026 11:28:53 +0000",
-      "id": 34
+      "id": 56
     },
     {
       "categoria": "politica",
@@ -456,124 +742,7 @@
       "destacada": false,
       "tema": "decisión",
       "fecha": "Wed, 16 Dec 26 11:16:00 +0100",
-      "id": 35
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Más de 500 escritores y artistas ingresarán a la Uneac",
-      "resumen": "«¡Bienvenidos los creadores que se suman al hermoso empeño de seguir construyendo desde el Arte Fiel la Cuba que soñamos!», reza la nota compartida por la organización",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cultura/2026-12-16/mas-de-500-escritores-y-artistas-ingresaran-a-la-uneac-16-12-2026-11-12-52",
-      "destacada": false,
-      "tema": "apagones",
-      "fecha": "Wed, 16 Dec 2026 11:12:52 -0500",
-      "id": 36
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Agradece Presidente cubano posición de Sheinbaum y Lula en favor de la Isla",
-      "resumen": "Díaz-Canel destacó que los mandatarios de México y Brasil, Claudia Sheinbaum y Lula da Silva, demandan el fin del cerco petrolero y un trato justo para Cuba",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-16/agradece-presidente-cubano-posicion-de-sheinbaum-y-lula-en-favor-de-la-isla-16-12-2026-11-12-47",
-      "destacada": false,
-      "tema": "agradece",
-      "fecha": "Wed, 16 Dec 2026 11:12:47 -0500",
-      "id": 37
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Por toda Cuba",
-      "resumen": "A 30 años del estreno de la Misa Cubana a la Virgen de la Caridad del Cobre, el concierto inaugural del Bis Music Fest en la Catedral de La Habana volvió a convocar a figuras cimeras de la cultura cubana",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cultura/2026-12-16/por-toda-cuba-16-12-2026-11-12-27",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Wed, 16 Dec 2026 11:12:27 -0500",
-      "id": 38
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Vicecanciller afirma que Cuba toma en serio amenazas de agresión desde EE. UU.",
-      "resumen": "El viceministro de Relaciones Exteriores de Cuba Carlos Fernández de Cossío aseveró hoy que la Isla toma en serio las amenazas de agresión desde Estados Unidos, un escenario con creciente presencia en los medios de ese país",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-16/vicecanciller-afirma-que-cuba-toma-en-serio-amenazas-de-agresion-desde-ee-uu",
-      "destacada": false,
-      "tema": "vicecanciller",
-      "fecha": "Wed, 16 Dec 2026 11:12:16 -0500",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba en el G20: pronósticos de Trump, críticas de Rubio y reclamo de Sheinbaum",
-      "resumen": "Trump dice al cierre del G20 en Doral que \"algo va a pasar\" en la Isla en dos años. Rubio negó que La Habana ofreciera vender tierras y Sheinbaum pidió petróleo para la Isla. #Cuba #RelacionesCubaEEUU",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797415302_70283.html",
-      "destacada": false,
-      "tema": "pronósticos",
-      "fecha": "Wed, 16 Dec 2026 11:01:42 +0100",
-      "id": 40
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Presentan en Miami proyecto de ley para la transición democrática en Cuba",
-      "resumen": "El Centro para la Transición y Reconstrucción de Cuba presentó en la Universidad Internacional de Florida el proyecto de Ley de Transición Democrática de Cuba, que busca establecer el marco jurídico para el fin de la dictadura, la reconstrucción institucional y la celebración de elecciones libres.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/presentan-en-miami-proyecto-de-ley-para-la-transici%c3%b3n-democr%c3%a1tica-en-cuba/487908.html",
-      "destacada": false,
-      "tema": "presentan",
-      "fecha": "Wed, 16 Dec 2026 11:00:20 -0500",
-      "id": 41
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El futuro es ya",
-      "resumen": "Un espacio donde analistas, expertos y activistas examinan y debaten las últimas noticias y acontecimientos que marcan la realidad cubana.”",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486218.html",
-      "destacada": false,
-      "tema": "futuro",
-      "fecha": "Wed, 16 Dec 2026 10:00:00 -0500",
-      "id": 42
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Un sol compartido entre China y Matanzas",
-      "resumen": "El sol ya trabaja para la universidad cubana, la Universidad de Matanzas recibió sistemas fotovoltaicos de 3.6 kilovatios con baterías de almacenamiento, un gesto solidario de China.",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/16/un-sol-compartido-entre-china-y-matanzas/",
-      "destacada": false,
-      "tema": "compartido",
-      "fecha": "Wed, 16 Dec 2026 09:42:00 +0000",
-      "id": 43
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Martinoticias AM",
-      "resumen": "Revista informativa con los últimos acontecimientos ocurridos en Cuba y el mundo. Con entrevistas y temas de actualidad relacionados a la política, la economía y de interés general.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486217.html",
-      "destacada": false,
-      "tema": "martinoticias",
-      "fecha": "Wed, 16 Dec 2026 08:00:00 -0500",
-      "id": 44
+      "id": 57
     },
     {
       "categoria": "sociedad",
@@ -586,7 +755,7 @@
       "destacada": false,
       "tema": "realidad",
       "fecha": "Wed, 16 Dec 26 07:49:00 +0100",
-      "id": 45
+      "id": 58
     },
     {
       "categoria": "sociedad",
@@ -599,7 +768,7 @@
       "destacada": false,
       "tema": "hipocresía",
       "fecha": "Wed, 16 Dec 26 07:48:00 +0100",
-      "id": 46
+      "id": 59
     },
     {
       "categoria": "salud",
@@ -612,7 +781,7 @@
       "destacada": false,
       "tema": "gracias",
       "fecha": "Wed, 16 Dec 26 07:45:00 +0100",
-      "id": 47
+      "id": 60
     },
     {
       "categoria": "economia",
@@ -625,20 +794,7 @@
       "destacada": false,
       "tema": "operación",
       "fecha": "Wed, 16 Dec 26 07:43:00 +0100",
-      "id": 48
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El régimen indulta a 709 presos cubanos: salen manifestantes del 11J",
-      "resumen": "Indulto de 709 presos por Navidad. Cubalex confirma la excarcelación de al menos siete manifestantes del 11J y denuncia falta de transparencia. #Cuba #PresosPolíticos #Indulto",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1797400575_70282.html",
-      "destacada": false,
-      "tema": "régimen",
-      "fecha": "Wed, 16 Dec 2026 06:56:15 +0100",
-      "id": 49
+      "id": 61
     },
     {
       "categoria": "energia",
@@ -651,7 +807,7 @@
       "destacada": false,
       "tema": "incentivos",
       "fecha": "Wed, 16 Dec 26 06:49:00 +0100",
-      "id": 50
+      "id": 62
     },
     {
       "categoria": "politica",
@@ -664,7 +820,7 @@
       "destacada": false,
       "tema": "destacan",
       "fecha": "Wed, 16 Dec 26 06:38:00 +0100",
-      "id": 51
+      "id": 63
     },
     {
       "categoria": "sociedad",
@@ -677,7 +833,7 @@
       "destacada": false,
       "tema": "rompiamo",
       "fecha": "Wed, 16 Dec 26 06:35:00 +0100",
-      "id": 52
+      "id": 64
     },
     {
       "categoria": "sociedad",
@@ -690,7 +846,7 @@
       "destacada": false,
       "tema": "cultura",
       "fecha": "Wed, 16 Dec 2026 05:11:42 +0000",
-      "id": 53
+      "id": 65
     },
     {
       "categoria": "politica",
@@ -703,7 +859,7 @@
       "destacada": false,
       "tema": "abrazados",
       "fecha": "Wed, 16 Dec 2026 01:59:49 +0000",
-      "id": 54
+      "id": 66
     },
     {
       "categoria": "sociedad",
@@ -716,20 +872,7 @@
       "destacada": false,
       "tema": "presos",
       "fecha": "Wed, 16 Dec 2026 00:27:47 +0000",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticias de la negociación de Donald Trump con Cuba",
-      "resumen": "La relación entre Estados Unidos y Cuba atraviesa uno de sus momentos más tensos en años, marcada por una combinación de presión económica, sanciones, crisis energética y contactos discretos, de los cuales, en muchos casos, solo se conoce lo que se filtra a la prensa. Desde elTOQUE monitoreamos la e",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_26166797069886_6957a116f2.jpg",
-      "enlace_original": "https://eltoque.com/noticias-de-la-negociacion-de-donald-trump-con-cuba",
-      "destacada": false,
-      "tema": "noticias",
-      "fecha": "Wed, 16 Dec 2026 00:20:00 GMT",
-      "id": 56
+      "id": 67
     },
     {
       "categoria": "sociedad",
@@ -742,98 +885,7 @@
       "destacada": false,
       "tema": "defiende",
       "fecha": "Wed, 16 Dec 2026 00:15:00 GMT",
-      "id": 57
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Tiburon",
-      "resumen": "Estimado lector (a): usted, pensará con razón, que el título de este comentario es un tanto extraño. Es cierto, pero en definitiva lo dejé porque creo que tal palabra resume un tanto el objetivo que persigo: demostrar la similitud de dos presidentes, uno cubano de allá por el período de 1909 a 1913,",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/la-opinion/tiburon/",
-      "destacada": false,
-      "tema": "tiburon",
-      "fecha": "Tue, 15 Dec 2026 22:10:01 +0000",
-      "id": 58
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Varadero, la imagen apocalíptica del turismo en Cuba según la prensa oficialista rusa",
-      "resumen": "Un enviado del semanario ‘Argumenty i Fakty’ recorre el balneario en plena temporada alta y describe hoteles al 5% de ocupación, apagones nocturnos y empleados que sobreviven con sobras de los platos",
-      "imagen_url": "https://static.14ymedio.com/clip/e31e3ccb-b7d9-4542-a340-8190e99ce482_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/economia/varadero-imagen-apocaliptica-turismo-cuba-prensa-oficialista-rusa_1_1134547.html",
-      "destacada": false,
-      "tema": "varadero",
-      "fecha": "Tue, 15 Dec 2026 21:55:59 +0000",
-      "id": 59
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Una política de la derecha radical española regala a Cuba un camión de bomberos",
-      "resumen": "La ciudad belga de Lovaina aprueba también fondos para la Isla en plena ola de recortes y con el rechazo de la derecha flamenca",
-      "imagen_url": "https://static.14ymedio.com/clip/973d7a93-1d59-43ba-b06e-13e6fd0113f9_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/politica-derecha-radical-espanola-regala-cuba-camion-bomberos_1_1134543.html",
-      "destacada": false,
-      "tema": "política",
-      "fecha": "Tue, 15 Dec 2026 21:40:40 +0000",
-      "id": 60
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Ofac autoriza inversiones de EE UU para reactivar los proyectos mineros de Antilles Gold en Cuba",
-      "resumen": "El grupo GEM prevé aportar 18 millones de dólares por el 25% de la filial australiana en Minera La Victoria, pese a las sanciones de Washington",
-      "imagen_url": "https://static.14ymedio.com/clip/a712aae9-ac80-4622-9730-5ce191a6a255_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/ofac-autoriza-antilles-negociar-con-estadounidenses_1_1134542.html",
-      "destacada": false,
-      "tema": "autoriza",
-      "fecha": "Tue, 15 Dec 2026 20:14:15 +0000",
-      "id": 61
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Gaceta Oficial cubana está bloqueada para el exterior: la solución es Legalis",
-      "resumen": "El sitio oficial de la publicación donde se divulgan las leyes cubanas permanece inaccesible fuera de la isla. Legalis, la plataforma de elTOQUE que replica la Gaceta, mantiene disponibles y actualizadas las normas.",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/15_12_2026_legalis_gaceta_oficial_cuba_d373b62c77.jpg",
-      "enlace_original": "https://eltoque.com/cuba-gaceta-oficial-bloqueada-exterior-solucion-legalis",
-      "destacada": false,
-      "tema": "gaceta",
-      "fecha": "Tue, 15 Dec 2026 20:10:06 GMT",
-      "id": 62
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Adopta La Habana enfoque estratégico para el desarrollo territorial",
-      "resumen": "La capital da pasos en la adopción del Localization Blueprint, una metodología orientada a acelerar la localización de los Objetivos de Desarrollo Sostenible (ODS), fortalecer la gobernanza multinivel y movilizar financiamiento para prioridades de desarrollo territorial La entrada Adopta La Habana e",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/adopta-la-habana-enfoque-estrategico-para-el-desarrollo-territorial/",
-      "destacada": false,
-      "tema": "adopta",
-      "fecha": "Tue, 15 Dec 2026 19:20:39 +0000",
-      "id": 63
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Rompamos el asedio, nueva campaña de solidaridad con Cuba en Italia",
-      "resumen": "Organizaciones sociales italianas pusieron en marcha hoy la campaña “Rompamos el asedio”, destinada a recaudar fondos para ayudar a Cuba y reclamar el levantamiento del bloqueo impuesto por Estados Unidos",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261215/rompamos-el-asedio-nueva-campana-de-solidaridad-con-cuba-en-italia/",
-      "destacada": false,
-      "tema": "rompamos",
-      "fecha": "Tue, 15 Dec 2026 18:15:15 +0000",
-      "id": 64
+      "id": 68
     }
   ]
 }
