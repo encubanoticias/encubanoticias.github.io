@@ -1,8 +1,320 @@
 {
   "fecha": "2026-12-18",
-  "hora": "14:31",
-  "total": 58,
+  "hora": "19:23",
+  "total": 56,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cerdo a 2.400 pesos la libra a pocos días de Navidad y qué piden los cubanos a San Lázaro",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797621433_70337.html",
+      "destacada": true,
+      "tema": "cerdo",
+      "fecha": "Fri, 18 Dec 2026 20:17:13 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Sociedades mercantiles, petróleo y banca: EEUU amplía las sanciones a La Habana",
+      "resumen": "EEUU amplía las sanciones contra el régimen de Cuba e incluye empresas estatales, firmas financieras, un banco y una mipyme privada con vínculos con el aparato estatal.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797618467_70328.html",
+      "destacada": true,
+      "tema": "sociedades",
+      "fecha": "Fri, 18 Dec 2026 19:27:47 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. sanciona a tres cubanos y un británico vinculados al banco Havin",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e199894-s27061-nid348570-eeuu-sanciona-tres-cubanos-britanico-vinculados-al",
+      "destacada": true,
+      "tema": "sanciona",
+      "fecha": "Fri, 18 Dec 2026 19:17:47 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ingresar más para reducir el déficit fiscal",
+      "resumen": "La meta de los ingresos al Presupuesto del Estado no puede ser lo planificado, sino que deben sobrecumplirse, enfatizó Miguel Díaz-Canel Bermúdez, presidente de la República, al intervenir en el debate sobre la Ley del Presupuesto del Estado para 2027.",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261218/ingresar-mas-para-reducir-el-deficit-fiscal/",
+      "destacada": true,
+      "tema": "ingresar",
+      "fecha": "Fri, 18 Dec 2026 19:16:49 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Universidad de Cuba forma nuevos profesionales",
+      "resumen": "Camagüey, Cuba, 18 dic (Prensa Latina) La formación de profesionales capaces de contribuir al desarrollo económico, científico y cultural de Cuba centra hoy el aporte de la Universidad de Camagüey, con la graduación de 53 nuevos másteres en distintas áreas del conocimiento. The post Universidad de C",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/18/universidad-de-cuba-forma-nuevos-profesionales/",
+      "destacada": true,
+      "tema": "universidad",
+      "fecha": "Fri, 18 Dec 2026 19:08:58 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "‎Cuba reitera voluntad de diálogo con EEUU, pese a hostilidad  ‎",
+      "resumen": "La Habana, 18 dic (Prensa Latina) El canciller de Cuba, Bruno Rodríguez, subrayó hoy la disposición de la isla a mantener un diálogo de respeto y sin injerencias con Estados Unidos, pese a la agresividad y las amenazas de su actual Gobierno. The post ‎Cuba reitera voluntad de diálogo con EEUU, pese ",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/18/cuba-reitera-voluntad-de-dialogo-con-eeuu-pese-a-hostilidad/",
+      "destacada": false,
+      "tema": "reitera",
+      "fecha": "Fri, 18 Dec 2026 18:55:32 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Sin lograr un crecimiento del 1% del PIB en 2026, el régimen de Cuba proyecta uno del 2%",
+      "resumen": "El ministro de Economía de Cuba, Joaquín Alonso Vázquez, pronostica un incremento en la producción de alimentos y en el fondo de salarios, pero rebaja las expectativas de los trabajadores.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797616414_70327.html",
+      "destacada": false,
+      "tema": "lograr",
+      "fecha": "Fri, 18 Dec 2026 18:53:34 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "CNN fomenta campaña mediática que busca normalizar agresión a Cuba",
+      "resumen": "La cadena citó supuestas &amp;quot;fuentes anónimas&amp;quot; sobre planes del Pentágono, en sintonía con Th...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126780-cnn-fomenta-campana-mediatica-que-busca-normalizar-agresion-a-cuba.jpg?t=1797616026",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261218/126780/126780-cnn-fomenta-campana-mediatica-que-busca-normalizar-agresion-a-cuba",
+      "destacada": false,
+      "tema": "fomenta",
+      "fecha": "Fri, 18 Dec 26 18:46:00 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Tres relatos falsos sobre &quot;exilio dorado&quot; de la dirigencia cubana: la guerra de las filtraciones contra la Isla",
+      "resumen": "Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126779-tres-relatos-falsos-sobre-exilio-dorado-de-la-dirigencia-cubana-la-guerra-de-las-filtraciones-contra-la-isla.jpg?t=1797615948",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261218/126779/126779-tres-relatos-falsos-sobre-exilio-dorado-de-la-dirigencia-cubana-la-guerra-de-las-filtraciones-contra-la-isla",
+      "destacada": false,
+      "tema": "relatos",
+      "fecha": "Fri, 18 Dec 26 18:40:00 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Humo de basura para los niños: arde un vertedero junto a una escuela de La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797615240_70326.html",
+      "destacada": false,
+      "tema": "basura",
+      "fecha": "Fri, 18 Dec 2026 18:34:00 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. amplía las sanciones contra el régimen cubano e incorpora empresas estatales y firmas privadas",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e74-s27061-nid348566-eeuu-amplia-sanciones-contra-regimen-cubano-incorpora",
+      "destacada": false,
+      "tema": "amplía",
+      "fecha": "Fri, 18 Dec 2026 18:32:19 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Incendio devora una casa en Santiago de Cuba, sin daños humanos",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e209395-s27061-nid348562-incendio-devora-casa-santiago-cuba-danos-humanos",
+      "destacada": false,
+      "tema": "incendio",
+      "fecha": "Fri, 18 Dec 2026 18:22:53 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Donan a hospital cubano ayuda desde Canadá para adultos mayores",
+      "resumen": "Holguín, Cuba, 18 dic (Prensa Latina) El Hospital Lucía Iñiguez Landín de Holguín recibió hoy una donación de la organización canadiense A Lot of Love for Cuba, destinada a adultos mayores de esta provincia oriental. The post Donan a hospital cubano ayuda desde Canadá para adultos mayores first appe",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/18/donan-a-hospital-cubano-ayuda-desde-canada-para-adultos-mayores/",
+      "destacada": false,
+      "tema": "donan",
+      "fecha": "Fri, 18 Dec 2026 18:22:16 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Marina de EE.UU. no permitiría operación importante contra Cuba sin participar en ella, según National Review",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e207888-s27061-nid348563-marina-eeuu-permitiria-operacion-importante-contra",
+      "destacada": false,
+      "tema": "marina",
+      "fecha": "Fri, 18 Dec 2026 18:20:56 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "AFP también reporta que miembros del régimen cubano pidieron ayuda a EE.UU. para salir de la isla",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e74-s27061-nid348564-afp-tambien-reporta-miembros-regimen-cubano-pidieron",
+      "destacada": false,
+      "tema": "también",
+      "fecha": "Fri, 18 Dec 2026 18:19:16 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://eltoque.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Su nombre es Ozymandias, o la dictadura cubana",
+      "resumen": "La dictadura cubana es como “Ozymandias”, el soneto de Percy Bysshe Shelley sobre la fugacidad del poder y sus ruinas.",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_26319565380647_7ce5ba641a.jpg",
+      "enlace_original": "https://eltoque.com/su-nombre-es-ozymandias-cuba",
+      "destacada": false,
+      "tema": "nombre",
+      "fecha": "Fri, 18 Dec 2026 18:10:20 GMT",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Reportan la primera venta de una casa en Cuba a un extranjero no residente",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e74-s27061-nid348558-reportan-primera-venta-casa-cuba-extranjero-residente",
+      "destacada": false,
+      "tema": "reportan",
+      "fecha": "Fri, 18 Dec 2026 17:42:36 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Inauguran en La Habana exposición «Sandu Darie: Drama del espacio, la luz y el color»",
+      "resumen": "La muestra permanecerá expjesta hasta abril de 2027 en la sala de Exposiciones Transitorias del primer piso del Edificio de Arte Universal, del Museo Nacional de Bellas Artes La entrada Inauguran en La Habana exposición «Sandu Darie: Drama del espacio, la luz y el color» se publicó primero en Tribun",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/inauguran-en-la-habana-exposicion-sandu-darie-drama-del-espacio-la-luz-y-el-color/",
+      "destacada": false,
+      "tema": "inauguran",
+      "fecha": "Fri, 18 Dec 2026 17:41:27 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Bruno Rodríguez presenta proyecto de Ley de Tratados y Acuerdos Internacionales de Cuba ante la Asamblea Nacional",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u207888-e207888-s27061-nid348550-bruno-rodriguez-presenta-proyecto-ley-tratados",
+      "destacada": false,
+      "tema": "bruno",
+      "fecha": "Fri, 18 Dec 2026 17:39:00 +0100",
+      "id": 19
+    },
+    {
+      "categoria": "salud",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Canciller de Guinea Ecuatorial resalta colaboración con Cuba en salud",
+      "resumen": "El ministro de Asuntos Exteriores, Cooperación Internacional y Diáspora de Guinea Ecuatorial, Simeón Oyono Esono Angué, destacó este viernes, en Malabo, el esfuerzo conjunto con Cuba para formar especialistas y diplomados en salud en ese país africano. The post Canciller de Guinea Ecuatorial resalta",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/18/canciller-de-guinea-ecuatorial-resalta-colaboracion-con-cuba-en-salud/",
+      "destacada": false,
+      "tema": "canciller",
+      "fecha": "Fri, 18 Dec 2026 17:20:23 +0000",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "La traición de los obispos cubanos y el llamado del padre Reyes a una invasión estadounidense",
+      "resumen": "Argentino Tellini - Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126777-la-traicion-de-los-obispos-cubanos-y-el-llamado-del-padre-reyes-a-una-invasion-estadounidense.jpg?t=1797609739",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261218/126777/126777-la-traicion-de-los-obispos-cubanos-y-el-llamado-del-padre-reyes-a-una-invasion-estadounidense",
+      "destacada": false,
+      "tema": "traición",
+      "fecha": "Fri, 18 Dec 26 17:00:00 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Comenzó Semana Titoniana 2026",
+      "resumen": "La Semana Titoniana 2026 comenzó este viernes en la Casa Titón y Mirtha con una programación dedicada a rememorar el legado del cineasta cubano Tomás Gutiérrez Alea, (Titón) y a celebrar los vínculos entre el cine, la memoria y la ciudad",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261218/comenzo-hoy-semana-titoniana-2026/",
+      "destacada": false,
+      "tema": "comenzó",
+      "fecha": "Fri, 18 Dec 2026 16:29:03 +0000",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La cumbre del G20: cómo la cuestión de Cuba le amargó la fiesta a Trump (+Video)",
+      "resumen": "Cuba no es miembro del G20, no obstante, se hizo tremendamente presente en la última cumbre del foro, en EEUU. Principalmente, a través de la valentía de Claudia Sheinbaum y Luiz Inácio Lula da Silva, que le plantaron cara a Donald Trump, así como de un Serguéi Lavrov que, igualmente, puso en una si",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/18/la-cumbre-del-g20-como-la-cuestion-de-cuba-le-amargo-la-fiesta-a-trump/",
+      "destacada": false,
+      "tema": "cumbre",
+      "fecha": "Fri, 18 Dec 2026 15:30:25 +0000",
+      "id": 23
+    },
+    {
+      "categoria": "economia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Plan de la Economía para 2027 prevé un crecimiento del PIB cercano al 2% en Cuba",
+      "resumen": "Ante los diputados de la Asamblea Nacional, el ministro de Economía y Finanzas, Joaquín Alonso, explicó que la planificación del próximo año 2027 estará marcada por las restricciones externas, los desequilibrios internos y la necesidad de aprovechar las transformaciones económicas aprobadas en el pa",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/18/plan-de-la-economia-para-2027-preve-un-ligero-crecimiento-del-pib-en-torno-al-2/",
+      "destacada": false,
+      "tema": "economía",
+      "fecha": "Fri, 18 Dec 2026 15:03:59 +0000",
+      "id": 24
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cubainformacion.tv",
@@ -11,10 +323,23 @@
       "resumen": "Visita de Borrell a La Habana en mayo de 2023. Foto: Estudios Revolución....",
       "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126776-josep-borrell-califica-de-crimen-de-guerra-las-sanciones-de-eeuu-contra-cuba-y-alerta-de-una-gaza-silenciosa.jpg?t=1797602624",
       "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261218/126776/126776-josep-borrell-califica-de-crimen-de-guerra-las-sanciones-de-eeuu-contra-cuba-y-alerta-de-una-gaza-silenciosa",
-      "destacada": true,
+      "destacada": false,
       "tema": "josep",
       "fecha": "Fri, 18 Dec 26 15:00:00 +0100",
-      "id": 1
+      "id": 25
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Falleció en Remedios el artista cubano Julián Espinosa Rebollido, Wayacón",
+      "resumen": "El artista cubano Julián Espinosa Rebollido, conocido como Wayacón, falleció en la noche de este jueves 17 de diciembre, en la ciudad de Remedios",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261218/fallecio-en-remedios-el-artista-cubano-julian-espinosa-rebollido-wayacon/",
+      "destacada": false,
+      "tema": "falleció",
+      "fecha": "Fri, 18 Dec 2026 14:30:09 +0000",
+      "id": 26
     },
     {
       "categoria": "politica",
@@ -24,23 +349,10 @@
       "resumen": "Manuel Marrero Cruz, Primer Ministro de la República, anunció este jueves que para el venidero 2027 se incrementará la asistencia social y beneficiará a miles de cubanos, con una prestación mínima de cuatro mil pesos, al tiempo que aumentará el pago por años de servicio y por categorías académicas L",
       "imagen_url": "",
       "enlace_original": "https://www.tribuna.cu/incremento-de-asistencia-social-beneficiara-a-miles-de-cubanos/",
-      "destacada": true,
+      "destacada": false,
       "tema": "incremento",
       "fecha": "Fri, 18 Dec 2026 14:27:36 +0000",
-      "id": 2
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Les compra todo lo que le piden durante el año, pero esta Navidad una madre cubana ha tomado una decisión diferente",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348541-les-compra-todo-le-piden-durante-ano-esta-navidad",
-      "destacada": true,
-      "tema": "compra",
-      "fecha": "Fri, 18 Dec 2026 14:23:04 +0100",
-      "id": 3
+      "id": 27
     },
     {
       "categoria": "economia",
@@ -50,75 +362,49 @@
       "resumen": "En la segunda jornada del Octavo Período Ordinario de Sesiones de la Asamblea Nacional del Poder Popular (ANPP) en su X Legislatura, los diputados analizarán sobre las metas del Plan de la economía para el próximo período y el impacto que tienen en este proceso las acciones trasnformadoras que reali",
       "imagen_url": "",
       "enlace_original": "https://www.tribuna.cu/debatira-parlamento-cubano-sobre-el-plan-economico-para-2027/",
-      "destacada": true,
+      "destacada": false,
       "tema": "debatirá",
       "fecha": "Fri, 18 Dec 2026 14:19:07 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Mucho o poco? Cubana muestra todo lo que pudo comprar con 22 dólares en la isla",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348546-mucho-poco-cubana-muestra-todo-pudo-comprar-22",
-      "destacada": true,
-      "tema": "tipo_cambio",
-      "fecha": "Fri, 18 Dec 2026 14:15:41 +0100",
-      "id": 5
+      "id": 28
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://giron.cu/",
       "fuente_tipo": "alternativa",
-      "titulo": "USCIS levantó la pausa migratoria para cubanos: ¿Qué hacer si tu residencia sigue sin llegar?",
-      "resumen": "",
+      "titulo": "Contra el bloqueo, batallas que salvan vidas",
+      "resumen": "Roxana Méndez Borges, mamá de Marcos Arón de 10 meses, en medio de su batalla lo repite varias veces con total convicción: “Ni de las enfermeras ni de la dirección ni de los...",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e199370-s27061-nid348531-uscis-levanto-pausa-migratoria-cubanos-hacer",
+      "enlace_original": "https://giron.cu/2026/12/18/batallas-que-salvan-vidas/",
       "destacada": false,
-      "tema": "uscis",
-      "fecha": "Fri, 18 Dec 2026 14:13:24 +0100",
-      "id": 6
+      "tema": "contra",
+      "fecha": "Fri, 18 Dec 2026 14:16:47 +0000",
+      "id": 29
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EEUU revoca la visa a René Mesa García, hijo del exministro cubano de la Construcción",
+      "resumen": "Estados Unidos revocó las visas de René Mesa García, hijo del recién destituido ministro cubano de la Construcción, y de su esposa, en medio de revelaciones sobre sus viajes, negocios y vínculos empresariales en Cuba, Estados Unidos y España.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/eeuu-revoca-las-visas-a-ren%c3%a9-mesa-garc%c3%ada-hijo-del-exministro-cubano-de-la-construcci%c3%b3n-y-a-su-esposa/488094.html",
+      "destacada": false,
+      "tema": "revoca",
+      "fecha": "Fri, 18 Dec 2026 14:07:49 -0500",
+      "id": 30
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://giron.cu/",
       "fuente_tipo": "alternativa",
-      "titulo": "¿Qué harías? Yotuel toca la fibra más sensible de los cubanos con una sola pregunta",
-      "resumen": "",
+      "titulo": "Leñadores dan muestras de vida en el Latinoamericano",
+      "resumen": "En un juego donde la labor del serpentinero Rodolfo Díaz resultó clave, los leñadores de Las Tunas dominaron a Industriales 11-5, para colocar la gran final del béisbol cubano 2-1.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348539-harias-yotuel-toca-fibra-sensible-cubanos-sola",
+      "enlace_original": "https://giron.cu/2026/12/18/lenadores-dan-muestras-de-vida/",
       "destacada": false,
-      "tema": "harías",
-      "fecha": "Fri, 18 Dec 2026 14:12:17 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Plan económico de Cuba para 2027 prioriza disciplina financiera",
-      "resumen": "La Habana, 18 dic (Prensa Latina) El Plan de la Economía de Cuba para 2027 prioriza la disciplina financiera, afirmó hoy el ministro de Economía y Finanzas, Joaquín Alonso Vázquez, ante los diputados de la Asamblea Nacional del Poder Popular (ANPP). The post Plan económico de Cuba para 2027 prioriza",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/18/plan-economico-de-cuba-para-2027-prioriza-disciplina-financiera/",
-      "destacada": false,
-      "tema": "económico",
-      "fecha": "Fri, 18 Dec 2026 14:12:09 +0000",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubano en Miami confiesa lo que haría si Trump logra la libertad de Cuba y sorprende con su promesa",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348549-cubano-miami-confiesa-haria-trump-logra-libertad",
-      "destacada": false,
-      "tema": "cubano",
-      "fecha": "Fri, 18 Dec 2026 14:03:20 +0100",
-      "id": 9
+      "tema": "leñadores",
+      "fecha": "Fri, 18 Dec 2026 14:07:11 +0000",
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -131,33 +417,46 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Fri, 18 Dec 2026 14:00:21 +0100",
-      "id": 10
+      "id": 32
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Cubana rompe en llanto al contar la increíble promesa que su madre cumplió nueve veces a San Lázaro por su hijo",
+      "titulo": "Cuba al Día",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u65722-e65722-s27065-nid348536-cubana-rompe-llanto-al-contar-increible-promesa",
+      "enlace_original": "https://www.martinoticias.com/a/485583.html",
       "destacada": false,
-      "tema": "cubana",
-      "fecha": "Fri, 18 Dec 2026 13:58:26 +0100",
-      "id": 11
+      "tema": "",
+      "fecha": "Fri, 18 Dec 2026 14:00:00 -0500",
+      "id": 33
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Reino Unido anuncia 1,5 millones de libras esterlinas en ayuda humanitaria para Cuba",
-      "resumen": "",
+      "titulo": "\"Frío vacío. Hielo nada más\": la Navidad de una opositora cubana",
+      "resumen": "Opositora desde hace 17 años, esta guantanamera de 57 muestra lo que tiene para Navidad y pide paz, unión familiar y un solo milagro: \"Cuba libre\".",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-18-u1-e199370-s27061-nid348544-reino-unido-anuncia-15-millones-libras-esterlinas",
+      "enlace_original": "https://www.martinoticias.com/a/fr%c3%ado-vac%c3%ado-hielo-nada-m%c3%a1s-la-navidad-de-una-opositora-cubana/486624.html",
       "destacada": false,
-      "tema": "reino",
-      "fecha": "Fri, 18 Dec 2026 13:54:54 +0100",
-      "id": 12
+      "tema": "vacío",
+      "fecha": "Fri, 18 Dec 2026 14:00:00 -0500",
+      "id": 34
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El canciller cubano califica de “valientes” a los diplomáticos expulsados por Colombia",
+      "resumen": "Bruno Rodríguez dio la bienvenida al embajador y a su esposa, e insistió en presentar la ruptura de relaciones como un acto de “subordinación política” a EE UU",
+      "imagen_url": "https://static.14ymedio.com/clip/4c59960f-1d4b-479c-8f00-7cba670d2099_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/canciller-cubano-califica-valientes-diplomaticos_1_1134651.html",
+      "destacada": false,
+      "tema": "canciller",
+      "fecha": "Fri, 18 Dec 2026 13:48:09 +0000",
+      "id": 35
     },
     {
       "categoria": "economia",
@@ -170,20 +469,33 @@
       "destacada": false,
       "tema": "implica",
       "fecha": "Fri, 18 Dec 2026 13:36:57 +0100",
-      "id": 13
+      "id": 36
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
+      "fuente": "https://giron.cu/",
       "fuente_tipo": "alternativa",
-      "titulo": "La herencia cubana en la final del Mundial de fútbol Sub 17 de Catar",
-      "resumen": "",
-      "imagen_url": "https://static.14ymedio.com/clip/8c79b88c-3fb9-466b-b9ab-557969fe06f4_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/deportes/herencia-cubana-final-mundial-futbol_1_1134649.html",
+      "titulo": "La Misa de la Caridad: un himno de fe, cubanía y esperanza",
+      "resumen": "No pude estar allí. Y, sin embargo… allí estaba. (...) Porque hay obras que se quedan a vivir dentro de nosotros. Y esta Misa de la Caridad del Cobre es una de ellas.",
+      "imagen_url": "",
+      "enlace_original": "https://giron.cu/2026/12/18/misa-de-la-caridad-1-himno-de-fe-cubania/",
       "destacada": false,
-      "tema": "herencia",
-      "fecha": "Fri, 18 Dec 2026 13:30:21 +0000",
-      "id": 14
+      "tema": "caridad",
+      "fecha": "Fri, 18 Dec 2026 13:30:00 +0000",
+      "id": 37
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Consultora prevé que las remesas a Cuba caigan a su nivel más bajo en décadas",
+      "resumen": "Las remesas a Cuba caerían en 2026 a unos 750 millones de dólares, su nivel más bajo en décadas, según estimaciones de The Havana Consulting Group. La cifra implicaría un desplome de casi 80% respecto a 2019.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/consultora-prev%c3%a9-que-las-remesas-a-cuba-caigan-a-su-nivel-m%c3%a1s-bajo-en-d%c3%a9cadas/488097.html",
+      "destacada": false,
+      "tema": "consultora",
+      "fecha": "Fri, 18 Dec 2026 13:26:35 -0500",
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -196,7 +508,7 @@
       "destacada": false,
       "tema": "amenazas",
       "fecha": "Fri, 18 Dec 2026 13:00:59 +0000",
-      "id": 15
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -209,7 +521,20 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Fri, 18 Dec 2026 12:10:42 +0100",
-      "id": 16
+      "id": 40
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://giron.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Parlamento cubano aprueba designación de nuevo vice primer ministro y ministros",
+      "resumen": "El Parlamento cubano aprobó este jueves la designación de un nuevo vice primer ministro y tres ministros, como parte de la implementación de la Ley de Organización de la Administración Central del Estado, aprobada el 30 de julio pasado durante el séptimo período ordinario de sesiones de la décima le",
+      "imagen_url": "",
+      "enlace_original": "https://giron.cu/2026/12/18/parlamento-cubano-nuevos-ministros/",
+      "destacada": false,
+      "tema": "parlamento",
+      "fecha": "Fri, 18 Dec 2026 12:07:29 +0000",
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -222,7 +547,7 @@
       "destacada": false,
       "tema": "operación",
       "fecha": "Fri, 18 Dec 2026 11:44:33 +0100",
-      "id": 17
+      "id": 42
     },
     {
       "categoria": "transporte",
@@ -235,7 +560,7 @@
       "destacada": false,
       "tema": "dijeron",
       "fecha": "Fri, 18 Dec 2026 11:16:07 GMT",
-      "id": 18
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -248,7 +573,7 @@
       "destacada": false,
       "tema": "doble",
       "fecha": "Fri, 18 Dec 2026 10:33:59 +0000",
-      "id": 19
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -261,20 +586,7 @@
       "destacada": false,
       "tema": "solidaridad",
       "fecha": "Fri, 18 Dec 26 10:25:00 +0100",
-      "id": 20
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cubanos del voleibol de playa con boletos a los Panamericanos",
-      "resumen": "Cumplieron la tarea entre equipos de mayor experiencia y participaciones en la temporada",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/deportes/2026-12-18/cubanos-del-voleibol-de-playa-con-boletos-a-los-panamericanos-18-12-2026-09-12-01",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Fri, 18 Dec 2026 09:12:01 -0500",
-      "id": 21
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -287,7 +599,7 @@
       "destacada": false,
       "tema": "invadir",
       "fecha": "Fri, 18 Dec 26 09:09:00 +0100",
-      "id": 22
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -300,7 +612,7 @@
       "destacada": false,
       "tema": "deseos",
       "fecha": "Fri, 18 Dec 26 09:08:00 +0100",
-      "id": 23
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -313,7 +625,7 @@
       "destacada": false,
       "tema": "pensar",
       "fecha": "Fri, 18 Dec 26 09:07:00 +0100",
-      "id": 24
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -326,7 +638,20 @@
       "destacada": false,
       "tema": "naval",
       "fecha": "Fri, 18 Dec 26 09:06:00 +0100",
-      "id": 25
+      "id": 49
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://eltoque.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Noticias de la negociación de Donald Trump con Cuba",
+      "resumen": "La relación entre Estados Unidos y Cuba atraviesa uno de sus momentos más tensos en años, marcada por una combinación de presión económica, sanciones, crisis energética y contactos discretos, de los cuales, en muchos casos, solo se conoce lo que se filtra a la prensa. Desde elTOQUE monitoreamos la e",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_26166797069886_6957a116f2.jpg",
+      "enlace_original": "https://eltoque.com/noticias-de-la-negociacion-de-donald-trump-con-cuba",
+      "destacada": false,
+      "tema": "noticias",
+      "fecha": "Fri, 18 Dec 2026 09:05:00 GMT",
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -339,33 +664,7 @@
       "destacada": false,
       "tema": "suiza",
       "fecha": "Fri, 18 Dec 26 09:01:00 +0100",
-      "id": 26
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Doble asesinato en La Habana expone el alcance de la violencia feminicida en Cuba",
-      "resumen": "La Habana, volvió a colocar en el centro del debate el alcance de la violencia feminicida en Cuba y el riesgo que asumen quienes intentan proteger a las mujeres en peligro.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/doble-asesinato-en-la-habana-expone-el-alcance-de-la-violencia-feminicida-en-cuba/488033.html",
-      "destacada": false,
-      "tema": "doble",
-      "fecha": "Fri, 18 Dec 2026 08:23:16 -0500",
-      "id": 27
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Martinoticias AM",
-      "resumen": "Revista informativa con los últimos acontecimientos ocurridos en Cuba y el mundo. Con entrevistas y temas de actualidad relacionados a la política, la economía y de interés general.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485575.html",
-      "destacada": false,
-      "tema": "martinoticias",
-      "fecha": "Fri, 18 Dec 2026 08:00:00 -0500",
-      "id": 28
+      "id": 51
     },
     {
       "categoria": "economia",
@@ -378,98 +677,7 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Fri, 18 Dec 2026 07:46:40 +0100",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Lanzan manifiesto para la movilización global en defensa de Cuba y contra la bestia imperialista: por la reedición de las Brigadas Internacionales contra el fascismo (Para adhesiones colectivas e individuales)",
-      "resumen": "El colectivo cubano La Tizza publica este Manifiesto de solidaridad activa con la Revolución cubana ...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126766-lanzan-manifiesto-para-la-movilizacion-global-en-defensa-de-cuba-y-contra-la-bestia-imperialista-por-la-reedicion-de-las-brigadas-internacionales-contra-el-fascismo-para-adhesiones-colectivas-e-individuales.jpg?t=1797577012",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261218/126766/126766-lanzan-manifiesto-para-la-movilizacion-global-en-defensa-de-cuba-y-contra-la-bestia-imperialista-por-la-reedicion-de-las-brigadas-internacionales-contra-el-fascismo-para-adhesiones-colectivas-e-individuales",
-      "destacada": false,
-      "tema": "lanzan",
-      "fecha": "Fri, 18 Dec 26 07:45:00 +0100",
-      "id": 30
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba celebra el Día de San Lázaro en devoción sincrética a Babalú Ayé",
-      "resumen": "Señal en vivo Sur - Foto: Cubadebate.- Cada 17 de diciembre, el pueblo cubano celebra con profunda d...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126765-cuba-celebra-el-dia-de-san-lazaro-en-devocion-sincretica-a-babalu-aye.jpg?t=1797576202",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261218/126765/126765-cuba-celebra-el-dia-de-san-lazaro-en-devocion-sincretica-a-babalu-aye",
-      "destacada": false,
-      "tema": "celebra",
-      "fecha": "Fri, 18 Dec 26 07:42:00 +0100",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Esta insoportable levedad",
-      "resumen": "Hay algo profundamente obsceno en que The New York Times recurra a la afición de Nicolás Maduro y Cilia Flores por las telenovelas turcas para explicar una propuesta de exilio acompañada de amenazas militares contra Cuba. El detalle figura en una exclusiva del pasado 11 de diciembre, firmada por sei",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/18/esta-insoportable-levedad/",
-      "destacada": false,
-      "tema": "insoportable",
-      "fecha": "Fri, 18 Dec 2026 05:00:23 +0000",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Treinta años de “cimarroneo institucional”: Una alianza entre ciudades que desafian la geopolítica del Caribe",
-      "resumen": "Zobda es enfático al desmarcar este vínculo de cualquier paternalismo: “La solidaridad no es caridad. Nuestra relación es la expresión de una fraternidad activa, de ayuda mutua, de una cooperación que aprovecha las potencialidades de ambos territorios. Cuando se trabaja con Cuba es porque uno escoge",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/18/treinta-anos-de-cimarroneo-institucional-una-alianza-entre-ciudades-que-desafian-la-geopolitica-del-caribe/",
-      "destacada": false,
-      "tema": "treinta",
-      "fecha": "Fri, 18 Dec 2026 04:45:45 +0000",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Qué trae la prensa cubana, viernes 18 de diciembre de 2026",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/18/que-trae-la-prensa-cubana-viernes-18-de-diciembre-de-2026/",
-      "destacada": false,
-      "tema": "prensa",
-      "fecha": "Fri, 18 Dec 2026 04:30:00 +0000",
-      "id": 34
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Falleció en Remedios el artista cubano Julián Espinosa Rebollido, “Wayacón”",
-      "resumen": "El artista cubano Julián Espinosa Rebollido, conocido como Wayacón, falleció en la noche de este jueves 17 de diciembre, en la ciudad de Remedios. Pintor y escultor autodidacta, Wayacón construyó un lenguaje propio, caracterizado por el empleo de colores intensos, figuras de particular expresividad ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/17/fallecio-en-remedios-el-artista-cubano-julian-espinosa-rebollido-wayacon/",
-      "destacada": false,
-      "tema": "falleció",
-      "fecha": "Fri, 18 Dec 2026 03:29:37 +0000",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Las Parrandas de Remedios: Una tradición de siglos",
-      "resumen": "Nunca pensó el padre Francisco Vigil de Quiñones (Francisquito) que, cuando convocó a la muchachada para hacer bulla con lo que pudiera en el poblado de Remedios, hace más de 200 años, estaba dando inicio a la tradición popular más importante del centro de Cuba. The post Las Parrandas de Remedios: U",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/17/las-parrandas-de-remedios-una-tradicion-de-siglos/",
-      "destacada": false,
-      "tema": "parrandas",
-      "fecha": "Fri, 18 Dec 2026 03:22:23 +0000",
-      "id": 36
+      "id": 52
     },
     {
       "categoria": "politica",
@@ -482,33 +690,7 @@
       "destacada": false,
       "tema": "manuel",
       "fecha": "Fri, 18 Dec 2026 03:13:16 +0000",
-      "id": 37
-    },
-    {
-      "categoria": "energia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Felton finalizará este año la estructura de soporte de la caldera del bloque dos",
-      "resumen": "La Termoeléctrica Lidio Ramón Pérez, de Felton, proyecta completar antes de terminar 2026 el montaje de la estructura principal que sostendrá la caldera de su bloque dos, cuya incorporación ratificaría a la instalación como la de mayor capacidad emplazada en Cuba. La incorporación de esa unidad cont",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/17/felton-finalizara-este-ano-la-estructura-de-soporte-de-la-caldera-del-bloque-dos/",
-      "destacada": false,
-      "tema": "felton",
-      "fecha": "Fri, 18 Dec 2026 03:00:04 +0000",
-      "id": 38
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticias de la negociación de Donald Trump con Cuba",
-      "resumen": "La relación entre Estados Unidos y Cuba atraviesa uno de sus momentos más tensos en años, marcada por una combinación de presión económica, sanciones, crisis energética y contactos discretos, de los cuales, en muchos casos, solo se conoce lo que se filtra a la prensa. Desde elTOQUE monitoreamos la e",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_26166797069886_6957a116f2.jpg",
-      "enlace_original": "https://eltoque.com/noticias-de-la-negociacion-de-donald-trump-con-cuba",
-      "destacada": false,
-      "tema": "noticias",
-      "fecha": "Fri, 18 Dec 2026 02:05:45 GMT",
-      "id": 39
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -521,33 +703,7 @@
       "destacada": false,
       "tema": "declaración",
       "fecha": "Fri, 18 Dec 2026 01:49:09 +0000",
-      "id": 40
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Seguridad del Estado acusa de ultraje a los símbolos patrios a un estudiante cubano de la EICTV",
-      "resumen": "La principal escuela de #cine de #Cuba, con decenas de estudiantes extranjeros, se convierte en escenario represivo de la Seguridad del Estado. #EICTV",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1797554142_70319.html",
-      "destacada": false,
-      "tema": "seguridad",
-      "fecha": "Fri, 18 Dec 2026 01:35:42 +0100",
-      "id": 41
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EEUU eleva la alerta sanitaria para Cuba debido a casos de chikungunya entre viajeros",
-      "resumen": "Florida confirma 131 casos de #chikungunya asociados a viajes internacionales en 2026. De ellos, 84 son personas que estuvieron en #Cuba.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797549474_70318.html",
-      "destacada": false,
-      "tema": "eleva",
-      "fecha": "Fri, 18 Dec 2026 00:17:54 +0100",
-      "id": 42
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -560,33 +716,7 @@
       "destacada": false,
       "tema": "gestos",
       "fecha": "Fri, 18 Dec 2026 00:02:49 +0000",
-      "id": 43
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba al Día",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485572.html",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Fri, 18 Dec 2026 00:00:30 -0500",
-      "id": 44
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Casi tres meses después de su arresto arbitrario, el régimen excarcela al pastor Maikel Pupo",
-      "resumen": "El régimen de Cuba libera al pastor Maikel Pupo, casi tres meses después de su arresto. La excarcelación no está incluida en el indulto anunciado por La Habana, sino que responde a un proceso de libertad bajo fianza.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1797545432_70310.html",
-      "destacada": false,
-      "tema": "meses",
-      "fecha": "Thu, 17 Dec 2026 23:10:32 +0100",
-      "id": 45
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -599,163 +729,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Thu, 17 Dec 2026 23:02:11 +0000",
-      "id": 46
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Parlamento cubano aprueba designación de nuevo vice primer ministro y ministros",
-      "resumen": "La Asamblea Nacional del Poder Popular aprobó este jueves la designación de un nuevo vice primer ministro y tres ministros, como parte de la implementación de la Ley de Organización de la Administración Central del Estado, aprobada el 30 de julio pasado durante el séptimo período ordinario de sesion",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/parlamento-cubano-aprueba-designacion-de-nuevo-vice-primer-ministro-y-ministros/",
-      "destacada": false,
-      "tema": "parlamento",
-      "fecha": "Thu, 17 Dec 2026 20:59:39 +0000",
-      "id": 47
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 8:00 PM",
-      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486305.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Thu, 17 Dec 2026 20:00:00 -0500",
-      "id": 48
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ratificaron diputados cubanos su compromiso con la defensa de la Patria",
-      "resumen": "En el Octavo período de sesiones de la X Legislatura de la Asamblea Nacional del Poder Popular (Parlamento cubano) los diputados se pronunciaron, mediante una declaración, en defensa del país La entrada Ratificaron diputados cubanos su compromiso con la defensa de la Patria se publicó primero en Tri",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/ratificaron-diputados-cubanos-su-compromiso-con-la-defensa-de-la-patria/",
-      "destacada": false,
-      "tema": "ratificaron",
-      "fecha": "Thu, 17 Dec 2026 19:29:08 +0000",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Se debate de historia en Camagüey",
-      "resumen": "Del 16 al 19 de diciembre se debate de historia en Camagüey y se celebra el 45 aniversario de fundada la Unión de Historiadores de Cuba (Unhic)",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261217/se-debate-de-historia-en-camaguey/",
-      "destacada": false,
-      "tema": "debate",
-      "fecha": "Thu, 17 Dec 2026 19:27:23 +0000",
-      "id": 50
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cambios ministeriales en Cuba: ¿Renovación, chivos expiatorios... qué señales envía La Habana?",
-      "resumen": "El régimen cubano realizó este jueves una amplia reorganización de su gabinete, aunque tres intelectuales y activistas consultados por Martí Noticias consideran que los cambios no atacan las causas de fondo de la parálisis del país.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/cambios-ministeriales-en-cuba-renovaci%c3%b3n-chivos-expiatorios-qu%c3%a9-se%c3%b1ales-env%c3%ada-la-habana/488032.html",
-      "destacada": false,
-      "tema": "cambios",
-      "fecha": "Thu, 17 Dec 2026 18:36:55 -0500",
-      "id": 51
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La defensa de la Patria, deber supremo de cada cubano",
-      "resumen": "Durante la jornada, los diputados analizarán el informe sobre las principales tareas cumplidas por los órganos de defensa en interés de la preparación para la defensa integral de la nación “Guerra de Todo el Pueblo”",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261217/inicia-octavo-periodo-de-secciones-de-la-asamblea-nacional-del-poder-popular-cobertura-especial/",
-      "destacada": false,
-      "tema": "defensa",
-      "fecha": "Thu, 17 Dec 2026 18:07:21 +0000",
-      "id": 52
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EE UU eleva su alerta sanitaria sobre Cuba por un \"aumento brusco\" de casos de chikunguña",
-      "resumen": "Los Centros para el Control y la Prevención de Enfermedades recomiendan vacunarse antes de ir a la Isla y piden a las embarazadas que se replanteen la visita",
-      "imagen_url": "https://static.14ymedio.com/clip/20691c96-db4d-4574-a3d3-5446016b964b_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/ee-uu-eleva-alerta-sanitaria-aumento-brusco-chikunguna_1_1134627.html",
-      "destacada": false,
-      "tema": "eleva",
-      "fecha": "Thu, 17 Dec 2026 17:54:06 +0000",
-      "id": 53
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Dos de los indultados por el régimen cubano fueron condenados a 20 años por denunciar las malas condiciones de un hospital",
-      "resumen": "Hasta el momento, las organizaciones independientes han confirmado 34 excarcelaciones de presos políticos",
-      "imagen_url": "https://static.14ymedio.com/clip/81e82be9-61e4-41fa-aeeb-ab3683a263e4_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/indultados-regimen-cubano-condenados-20_1_1134622.html",
-      "destacada": false,
-      "tema": "indultados",
-      "fecha": "Thu, 17 Dec 2026 17:14:15 +0000",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Intercambio académico y cultural marca celebración por hermanamiento entre Santiago de Cuba y Le Lamentin",
-      "resumen": "La jornada concluyó con una ceremonia de la Regla de Ocha-Ifá consagrada al orisha Elegguá, en la cual los toques de tambores batá estuvieron a cargo de Lázaro Bandera, representante de la emblemática Conga de Los Hoyos",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261217/intercambio-academico-y-cultural-marca-celebracion-por-hermanamiento-entre-santiago-de-cuba-y-le-lamentin/",
-      "destacada": false,
-      "tema": "intercambio",
-      "fecha": "Thu, 17 Dec 2026 17:03:37 +0000",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El Mejunje rinde homenaje a Teresita Fernández con una jornada cultural y comunitaria",
-      "resumen": "Con esta jornada, El Mejunje vuelve a situar la creación artística en diálogo con la comunidad y rinde tributo a una de las voces más queridas de la cultura cubana",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261217/el-mejunje-rinde-homenaje-a-teresita-fernandez-con-una-jornada-cultural-y-comunitaria/",
-      "destacada": false,
-      "tema": "mejunje",
-      "fecha": "Thu, 17 Dec 2026 17:02:06 +0000",
       "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Abrazo de poesía y canto coral en Santiago de Cuba",
-      "resumen": "Una especial jornada de celebración cultural tendrá lugar este jueves en la ciudad de Santiago de Cuba con la realización de la Ruta Poética Coral Voces Vivas y el concierto del Orfeón Santiago por su 66 aniversario. &#160; La ruta inicia en la casa natal José María Heredia y Heredia, inmueble donde",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261217/abrazo-se-poesia-y-canto-coral-wn-santiago-de-cuba/",
-      "destacada": false,
-      "tema": "abrazo",
-      "fecha": "Thu, 17 Dec 2026 16:43:32 +0000",
-      "id": 57
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Detienen a un estudiante de la Escuela de Cine por colgar un cartel que decía \"Dignidad\" durante una visita de Díaz-Canel",
-      "resumen": "Con hombres armados en los techos, alumnos y trabajadores fueron encerrados durante una hora en el teatro mientras el mandatario disfrutaba de un concierto al aire libre",
-      "imagen_url": "https://static.14ymedio.com/clip/a837e316-0afc-4b86-a6e8-12cb61ab735d_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/detienen-estudiante-escuela-cine-cartel-dignidad-visita-diaz-canel_1_1134618.html",
-      "destacada": false,
-      "tema": "detienen",
-      "fecha": "Thu, 17 Dec 2026 14:55:58 +0000",
-      "id": 58
     }
   ]
 }
