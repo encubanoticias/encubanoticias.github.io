@@ -1,20 +1,137 @@
 {
   "fecha": "2026-12-20",
-  "hora": "01:34",
-  "total": 43,
+  "hora": "07:24",
+  "total": 49,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "El bloqueo en Ormuz pasa factura a EE.UU.: advierten de un preocupante desgaste militar",
+      "resumen": "Mantener la presencia de cerca del 40 % de sus buques en Oriente Medio obliga a Washington a destinar recursos que podría necesitar en otros escenarios, reporta NBC News.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b27676d59bf5b743b70625a.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/643721-bloqueo-ormuz-terminar-debilitando-eeuu?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": true,
+      "tema": "bloqueo",
+      "fecha": "Sun, 20 Dec 2026 06:39:53 +0000",
+      "id": 1
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Sismo se siente con fuerza en el oriente cubano: reportes de perceptibilidad en Granma, Holguín, Guantánamo y Santiago de Cuba",
+      "titulo": "Marco Rubio dice que Cuba tiene que cambiar: «Nuestra esperanza es que lo haga ahora»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348727-marco-rubio-dice-cuba-tiene-cambiar-nuestra",
+      "destacada": true,
+      "tema": "marco",
+      "fecha": "Sun, 20 Dec 2026 05:09:51 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Partidos de Izquierda de India expresan admiración por pueblo de Cuba",
+      "resumen": "Nueva Delhi, 20 dic (Prensa Latina) Los partidos de izquierda de India expresaron su más firme condena a las acciones agresivas de Estados Unidos contra Cuba y manifestaron su admiración por la valentía del pueblo cubano. The post Partidos de Izquierda de India expresan admiración por pueblo de Cuba",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/partidos-de-izquierda-de-india-expresan-admiracion-por-pueblo-de-cuba/",
+      "destacada": true,
+      "tema": "partidos",
+      "fecha": "Sun, 20 Dec 2026 04:36:37 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba evoca aniversario 104 de la fundación de la FEU",
+      "resumen": "La Habana, 20 dic (Prensa Latina) Cuba evoca hoy el aniversario 104 de la creación de la Federación de Estudiantes Universitarios (FEU), organización estudiantil fundada por Julio Antonio Mella en esta capital. The post Cuba evoca aniversario 104 de la fundación de la FEU first appeared on Noticias ",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/cuba-evoca-aniversario-104-de-la-fundacion-de-la-feu/",
+      "destacada": true,
+      "tema": "evoca",
+      "fecha": "Sun, 20 Dec 2026 04:21:06 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El sismo de este sábado tuvo magnitud de 4.8 y epicentro en Guamá, Santiago de Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348726-sismo-este-sabado-tuvo-magnitud-48-epicentro-guama",
+      "destacada": true,
+      "tema": "sismo",
+      "fecha": "Sun, 20 Dec 2026 03:55:20 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Así cierra el mercado informal en Cuba: el dólar finaliza estable y el euro gana terreno",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348722-asi-cierra-mercado-informal-cuba-dolar-finaliza",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Sun, 20 Dec 2026 02:28:48 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. emite alerta aérea en zonas bajo jurisdicción cubana para este domingo por prueba de Starship",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348721-eeuu-emite-alerta-aerea-zonas-bajo-jurisdiccion",
+      "destacada": false,
+      "tema": "emite",
+      "fecha": "Sun, 20 Dec 2026 02:17:13 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Al2 El Aldeano interpela a Marco Rubio en su nuevo tema: «Si van a hacer algo en Cuba, que sea en horas, no en meses»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u208487-e208487-s27061-nid348724-al2-aldeano-interpela-marco-rubio-nuevo-tema",
+      "destacada": false,
+      "tema": "aldeano",
+      "fecha": "Sun, 20 Dec 2026 02:09:26 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "“Nuestras necesidades básicas se convierten en lujos”: madre cubana cuestiona los precios tras pagar 530 pesos por un yogur para su hija enferma",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e209363-s27061-nid348705-nuestras-necesidades-basicas-convierten-lujos-madre",
+      "destacada": false,
+      "tema": "nuestras",
+      "fecha": "Sun, 20 Dec 2026 02:05:56 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Se sintió fuerte»: Reportan sismo perceptible en el Oriente cubano",
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348725-sismo-siente-fuerza-oriente-cubano-reportes",
-      "destacada": true,
-      "tema": "sismo",
+      "destacada": false,
+      "tema": "sintió",
       "fecha": "Sun, 20 Dec 2026 02:00:44 +0100",
-      "id": 1
+      "id": 10
     },
     {
       "categoria": "energia",
@@ -24,36 +141,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e209363-s27061-nid348704-vivimos-bajo-regimen-apagonia-vecinos-habana-este",
-      "destacada": true,
+      "destacada": false,
       "tema": "apagones",
       "fecha": "Sun, 20 Dec 2026 01:31:27 +0100",
-      "id": 2
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "José Daniel Ferrer: «Más del 80 % de los cubanos recibiría con entusiasmo una operación quirúrgica como la de Venezuela»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348720-jose-daniel-ferrer-80-cubanos-recibiria-entusiasmo",
-      "destacada": true,
-      "tema": "daniel",
-      "fecha": "Sun, 20 Dec 2026 01:11:20 +0100",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Puerto Rico está alerta en medio de amenazas de EEUU hacia Cuba",
-      "resumen": "San Juan, 19 dic (Prensa Latina) Más de una decena de organizaciones de Puerto Rico se mantienen hoy alertas ante las amenazas que esgrimen desde Estados Unidos contra Cuba, la Revolución y sus principales dirigentes nacionales. The post Puerto Rico está alerta en medio de amenazas de EEUU hacia Cub",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/puerto-rico-esta-alerta-en-medio-de-amenazas-de-eeuu-hacia-cuba/",
-      "destacada": true,
-      "tema": "puerto",
-      "fecha": "Sun, 20 Dec 2026 01:02:38 +0000",
-      "id": 4
+      "id": 11
     },
     {
       "categoria": "politica",
@@ -63,49 +154,23 @@
       "resumen": "Cuba no es Venezuela. La operación que capturó a Maduro en 48 minutos y que derivó en una negociación con los criminales fue posible porque existió una estructura institucional dispuesta a una transición política. Pese a los requerimientos pseudo-judiciales, el gobierno nunca entregará a Raúl Castro",
       "imagen_url": "",
       "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/19/cuba-bajo-asedio/",
-      "destacada": true,
+      "destacada": false,
       "tema": "asedio",
       "fecha": "Sun, 20 Dec 2026 00:58:19 +0000",
-      "id": 5
+      "id": 12
     },
     {
       "categoria": "sociedad",
       "fuente": "http://www.cubadebate.cu",
       "fuente_tipo": "oficial",
       "titulo": "Reportan sismo perceptible en varias provincias del oriente cubano",
-      "resumen": "Según usuarios de redes sociales, en la noche de este sábado se registró un sismo perceptible en varias provincias del oriente de Cuba. De acuerdo con los testimonios difundidos en plataformas digitales, el movimiento se habría sentido en Granma, Santiago de Cuba, Holguín y Guantánamo. The post Repo",
+      "resumen": "Según usuarios de redes sociales, en la noche de este sábado se registró un sismo perceptible en varias provincias del oriente de Cuba. De acuerdo con los testimonios difundidos en plataformas digitales, el movimiento se habría sentido en Granma, Santiago de Cuba, Holguín y Guantánamo. De acuerdo co",
       "imagen_url": "",
       "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/19/reportan-sismo-perceptible-en-varias-provincias-del-oriente-cubano/",
       "destacada": false,
       "tema": "reportan",
       "fecha": "Sun, 20 Dec 2026 00:55:21 +0000",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Piloto Orestes Lorenzo a 34 años del rescate de su familia en Cuba: «Una vida en libertad»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348718-piloto-orestes-lorenzo-34-anos-rescate-familia-cuba",
-      "destacada": false,
-      "tema": "piloto",
-      "fecha": "Sun, 20 Dec 2026 00:44:03 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "«La de la rodilla partida para la tercera planta»: Cubana hace reír a todos al comparar una radiografía en Cuba y España",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u208487-e208487-s27065-nid348716-rodilla-partida-tercera-planta-cubana-hace-reir",
-      "destacada": false,
-      "tema": "rodilla",
-      "fecha": "Sun, 20 Dec 2026 00:34:30 +0100",
-      "id": 8
+      "id": 13
     },
     {
       "categoria": "politica",
@@ -118,7 +183,7 @@
       "destacada": false,
       "tema": "pueblo",
       "fecha": "Sat, 19 Dec 2026 23:41:37 +0000",
-      "id": 9
+      "id": 14
     },
     {
       "categoria": "sociedad",
@@ -131,33 +196,7 @@
       "destacada": false,
       "tema": "puertas",
       "fecha": "Sat, 19 Dec 2026 23:22:27 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Inauguran exposición de caricaturistas españoles en el centro de Cuba",
-      "resumen": "Santa Clara, Cuba, 19 dic (Prensa Latina) La exposición 50 años de Cómic Reivindicativo de los caricaturistas españoles Carlos Azagra y Encarna Revuelta fue inaugurada hoy como parte del 25 Salón Internacional de Humor Gráfico, en esta ciudad. The post Inauguran exposición de caricaturistas españole",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/inauguran-exposicion-de-caricaturistas-espanoles-en-el-centro-de-cuba/",
-      "destacada": false,
-      "tema": "inauguran",
-      "fecha": "Sat, 19 Dec 2026 23:09:10 +0000",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Navidad Andina en Quito por Cuba, Palestina y el pueblo saharaui",
-      "resumen": "Quito, 19 dic (Prensa Latina) Una jornada cultural por la paz y la solidaridad con Cuba, Palestina y el pueblo saharaui reunió hoy a familias y niños en la capital ecuatoriana durante una celebración del Kapak Raymi, conocido también como Navidad Andina. The post Navidad Andina en Quito por Cuba, Pa",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/navidad-andina-en-quito-por-cuba-palestina-y-el-pueblo-saharaui/",
-      "destacada": false,
-      "tema": "navidad",
-      "fecha": "Sat, 19 Dec 2026 23:04:20 +0000",
-      "id": 12
+      "id": 15
     },
     {
       "categoria": "sociedad",
@@ -170,7 +209,7 @@
       "destacada": false,
       "tema": "menos",
       "fecha": "Sat, 19 Dec 2026 23:00:42 +0100",
-      "id": 13
+      "id": 16
     },
     {
       "categoria": "sociedad",
@@ -183,7 +222,20 @@
       "destacada": false,
       "tema": "havanatur",
       "fecha": "Sat, 19 Dec 2026 22:22:43 +0000",
-      "id": 14
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Reportan sismo de magnitud 4.8 en el Oriente de Cuba",
+      "resumen": "Un sismo de magnitud 4.8 ocurrió a las 8 y 30 de la noche de este sábado, 19 de diciembre, a 10 kilómetros (km) al suroeste de la localidad de Chivirico, cabecera del municipio santiaguero de Guamá, informó el Servicio Sismológico Nacional",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-19/reportan-sismo-perceptible-en-el-oriente-de-cuba",
+      "destacada": false,
+      "tema": "reportan",
+      "fecha": "Sat, 19 Dec 2026 21:12:10 -0500",
+      "id": 18
     },
     {
       "categoria": "salud",
@@ -196,7 +248,7 @@
       "destacada": false,
       "tema": "méxico",
       "fecha": "Sat, 19 Dec 2026 20:02:29 +0000",
-      "id": 15
+      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -209,7 +261,7 @@
       "destacada": false,
       "tema": "luchando",
       "fecha": "Sat, 19 Dec 2026 20:01:45 +0100",
-      "id": 16
+      "id": 20
     },
     {
       "categoria": "sociedad",
@@ -222,7 +274,7 @@
       "destacada": false,
       "tema": "postmoderno",
       "fecha": "Sat, 19 Dec 2026 20:00:00 -0500",
-      "id": 17
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -235,7 +287,7 @@
       "destacada": false,
       "tema": "manifiesto",
       "fecha": "Sat, 19 Dec 2026 19:46:46 +0000",
-      "id": 18
+      "id": 22
     },
     {
       "categoria": "transporte",
@@ -248,7 +300,7 @@
       "destacada": false,
       "tema": "transporte",
       "fecha": "Sat, 19 Dec 2026 19:23:56 +0000",
-      "id": 19
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -261,7 +313,7 @@
       "destacada": false,
       "tema": "barcos",
       "fecha": "Sat, 19 Dec 2026 19:13:35 +0000",
-      "id": 20
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -274,7 +326,7 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Sat, 19 Dec 2026 19:03:30 +0000",
-      "id": 21
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -287,7 +339,7 @@
       "destacada": false,
       "tema": "militares",
       "fecha": "Sat, 19 Dec 2026 18:55:30 +0000",
-      "id": 22
+      "id": 26
     },
     {
       "categoria": "sociedad",
@@ -300,7 +352,7 @@
       "destacada": false,
       "tema": "interviene",
       "fecha": "Sat, 19 Dec 2026 18:36:58 +0100",
-      "id": 23
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -313,7 +365,7 @@
       "destacada": false,
       "tema": "teatro",
       "fecha": "Sat, 19 Dec 2026 18:15:08 +0000",
-      "id": 24
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -326,7 +378,7 @@
       "destacada": false,
       "tema": "oposición",
       "fecha": "Sat, 19 Dec 2026 17:00:00 -0500",
-      "id": 25
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -339,7 +391,7 @@
       "destacada": false,
       "tema": "atragantó",
       "fecha": "Sat, 19 Dec 2026 16:06:35 +0000",
-      "id": 26
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -352,7 +404,7 @@
       "destacada": false,
       "tema": "jugar",
       "fecha": "Sat, 19 Dec 2026 15:17:53 +0100",
-      "id": 27
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -365,7 +417,7 @@
       "destacada": false,
       "tema": "venta",
       "fecha": "Sat, 19 Dec 2026 15:00:24 +0100",
-      "id": 28
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -378,7 +430,20 @@
       "destacada": false,
       "tema": "turista",
       "fecha": "Sat, 19 Dec 2026 14:38:20 +0000",
-      "id": 29
+      "id": 33
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://giron.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Un fatídico décimo iguala la final de la 65.ª Serie Nacional",
+      "resumen": "En un tenso cuarto encuentro de la gran final de la pelota cubana en su edición 65, los Leñadores de Las Tunas derrotaron 18 a 10 a los Leones de Industriales",
+      "imagen_url": "",
+      "enlace_original": "https://giron.cu/2026/12/19/un-decimo-iguala-final-65-a-serie-nacional/",
+      "destacada": false,
+      "tema": "fatídico",
+      "fecha": "Sat, 19 Dec 2026 13:35:58 +0000",
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -391,7 +456,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sat, 19 Dec 2026 13:28:45 +0000",
-      "id": 30
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -404,7 +469,7 @@
       "destacada": false,
       "tema": "negociación",
       "fecha": "Sat, 19 Dec 2026 13:14:43 +0100",
-      "id": 31
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -417,7 +482,7 @@
       "destacada": false,
       "tema": "leñadores",
       "fecha": "Sat, 19 Dec 2026 13:14:37 +0000",
-      "id": 32
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -430,7 +495,7 @@
       "destacada": false,
       "tema": "autoridades",
       "fecha": "Sat, 19 Dec 2026 12:27:03 +0100",
-      "id": 33
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -443,7 +508,20 @@
       "destacada": false,
       "tema": "diputados",
       "fecha": "Sat, 19 Dec 2026 12:12:35 -0500",
-      "id": 34
+      "id": 39
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://giron.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Industriales pone en punto de mate final del béisbol cubano",
+      "resumen": "En un juego, sumamente tenso de principio a fin, los Leones de Industriales dejaron al campo a los Leñadores de Las Tunas 5-4 para adelantarse en la gran final del béisbol cubano tres juegos por dos.",
+      "imagen_url": "",
+      "enlace_original": "https://giron.cu/2026/12/19/industriales-lenadores-final-beisbol/",
+      "destacada": false,
+      "tema": "industriales",
+      "fecha": "Sat, 19 Dec 2026 11:41:00 +0000",
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -456,7 +534,7 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Sat, 19 Dec 26 10:53:00 +0100",
-      "id": 35
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -469,7 +547,7 @@
       "destacada": false,
       "tema": "presupuesto",
       "fecha": "Sat, 19 Dec 26 10:48:00 +0100",
-      "id": 36
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -482,7 +560,7 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Sat, 19 Dec 26 10:47:00 +0100",
-      "id": 37
+      "id": 43
     },
     {
       "categoria": "politica",
@@ -495,7 +573,7 @@
       "destacada": false,
       "tema": "cerraría",
       "fecha": "Sat, 19 Dec 2026 10:40:31 GMT",
-      "id": 38
+      "id": 44
     },
     {
       "categoria": "politica",
@@ -508,7 +586,7 @@
       "destacada": false,
       "tema": "confirma",
       "fecha": "Sat, 19 Dec 26 10:29:00 +0100",
-      "id": 39
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -521,7 +599,7 @@
       "destacada": false,
       "tema": "impone",
       "fecha": "Sat, 19 Dec 26 10:26:00 +0100",
-      "id": 40
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -534,7 +612,7 @@
       "destacada": false,
       "tema": "denuncia",
       "fecha": "Sat, 19 Dec 26 10:24:00 +0100",
-      "id": 41
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -547,7 +625,7 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Sat, 19 Dec 26 10:20:00 +0100",
-      "id": 42
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -560,7 +638,7 @@
       "destacada": false,
       "tema": "rechaza",
       "fecha": "Sat, 19 Dec 2026 10:12:58 -0500",
-      "id": 43
+      "id": 49
     }
   ]
 }
