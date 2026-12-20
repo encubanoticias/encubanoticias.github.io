@@ -1,8 +1,164 @@
 {
-  "fecha": "2026-12-19",
-  "hora": "22:39",
-  "total": 47,
+  "fecha": "2026-12-20",
+  "hora": "01:34",
+  "total": 43,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Sismo se siente con fuerza en el oriente cubano: reportes de perceptibilidad en Granma, Holguín, Guantánamo y Santiago de Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348725-sismo-siente-fuerza-oriente-cubano-reportes",
+      "destacada": true,
+      "tema": "sismo",
+      "fecha": "Sun, 20 Dec 2026 02:00:44 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "“Vivimos bajo el régimen de Apagonia”: vecinos de La Habana del Este denuncian 73 días de apagones de más de 18 horas al día",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e209363-s27061-nid348704-vivimos-bajo-regimen-apagonia-vecinos-habana-este",
+      "destacada": true,
+      "tema": "apagones",
+      "fecha": "Sun, 20 Dec 2026 01:31:27 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "José Daniel Ferrer: «Más del 80 % de los cubanos recibiría con entusiasmo una operación quirúrgica como la de Venezuela»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348720-jose-daniel-ferrer-80-cubanos-recibiria-entusiasmo",
+      "destacada": true,
+      "tema": "daniel",
+      "fecha": "Sun, 20 Dec 2026 01:11:20 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Puerto Rico está alerta en medio de amenazas de EEUU hacia Cuba",
+      "resumen": "San Juan, 19 dic (Prensa Latina) Más de una decena de organizaciones de Puerto Rico se mantienen hoy alertas ante las amenazas que esgrimen desde Estados Unidos contra Cuba, la Revolución y sus principales dirigentes nacionales. The post Puerto Rico está alerta en medio de amenazas de EEUU hacia Cub",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/puerto-rico-esta-alerta-en-medio-de-amenazas-de-eeuu-hacia-cuba/",
+      "destacada": true,
+      "tema": "puerto",
+      "fecha": "Sun, 20 Dec 2026 01:02:38 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba bajo asedio",
+      "resumen": "Cuba no es Venezuela. La operación que capturó a Maduro en 48 minutos y que derivó en una negociación con los criminales fue posible porque existió una estructura institucional dispuesta a una transición política. Pese a los requerimientos pseudo-judiciales, el gobierno nunca entregará a Raúl Castro",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/19/cuba-bajo-asedio/",
+      "destacada": true,
+      "tema": "asedio",
+      "fecha": "Sun, 20 Dec 2026 00:58:19 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Reportan sismo perceptible en varias provincias del oriente cubano",
+      "resumen": "Según usuarios de redes sociales, en la noche de este sábado se registró un sismo perceptible en varias provincias del oriente de Cuba. De acuerdo con los testimonios difundidos en plataformas digitales, el movimiento se habría sentido en Granma, Santiago de Cuba, Holguín y Guantánamo. The post Repo",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/19/reportan-sismo-perceptible-en-varias-provincias-del-oriente-cubano/",
+      "destacada": false,
+      "tema": "reportan",
+      "fecha": "Sun, 20 Dec 2026 00:55:21 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Piloto Orestes Lorenzo a 34 años del rescate de su familia en Cuba: «Una vida en libertad»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348718-piloto-orestes-lorenzo-34-anos-rescate-familia-cuba",
+      "destacada": false,
+      "tema": "piloto",
+      "fecha": "Sun, 20 Dec 2026 00:44:03 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«La de la rodilla partida para la tercera planta»: Cubana hace reír a todos al comparar una radiografía en Cuba y España",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u208487-e208487-s27065-nid348716-rodilla-partida-tercera-planta-cubana-hace-reir",
+      "destacada": false,
+      "tema": "rodilla",
+      "fecha": "Sun, 20 Dec 2026 00:34:30 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El pueblo cubano es el único dueño de su destino",
+      "resumen": "Discurso pronunciado por Miguel Mario Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, en la clausura del Octavo Periodo Ordinario de Sesiones de la Asamblea Nacional del Poder Popular en su X Legislatura, en el Palacio de Convenci",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261219/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/",
+      "destacada": false,
+      "tema": "pueblo",
+      "fecha": "Sat, 19 Dec 2026 23:41:37 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las puertas abiertas del Jazz Plaza",
+      "resumen": "La dinámica de un evento como el Jazz Plaza tiene la dimensión de un tsunami. Un ejemplo, fehaciente, resultó el JoJazz, que revolucionó las expectativas de quienes egresaban de nuestras escuelas de música La entrada Las puertas abiertas del Jazz Plaza se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/las-puertas-abiertas-del-jazz-plaza/",
+      "destacada": false,
+      "tema": "puertas",
+      "fecha": "Sat, 19 Dec 2026 23:22:27 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Inauguran exposición de caricaturistas españoles en el centro de Cuba",
+      "resumen": "Santa Clara, Cuba, 19 dic (Prensa Latina) La exposición 50 años de Cómic Reivindicativo de los caricaturistas españoles Carlos Azagra y Encarna Revuelta fue inaugurada hoy como parte del 25 Salón Internacional de Humor Gráfico, en esta ciudad. The post Inauguran exposición de caricaturistas españole",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/inauguran-exposicion-de-caricaturistas-espanoles-en-el-centro-de-cuba/",
+      "destacada": false,
+      "tema": "inauguran",
+      "fecha": "Sat, 19 Dec 2026 23:09:10 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Navidad Andina en Quito por Cuba, Palestina y el pueblo saharaui",
+      "resumen": "Quito, 19 dic (Prensa Latina) Una jornada cultural por la paz y la solidaridad con Cuba, Palestina y el pueblo saharaui reunió hoy a familias y niños en la capital ecuatoriana durante una celebración del Kapak Raymi, conocido también como Navidad Andina. The post Navidad Andina en Quito por Cuba, Pa",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/navidad-andina-en-quito-por-cuba-palestina-y-el-pueblo-saharaui/",
+      "destacada": false,
+      "tema": "navidad",
+      "fecha": "Sat, 19 Dec 2026 23:04:20 +0000",
+      "id": 12
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
@@ -11,153 +167,23 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797717642_70329.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "menos",
       "fecha": "Sat, 19 Dec 2026 23:00:42 +0100",
-      "id": 1
+      "id": 13
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El PP rechaza las «deportaciones masivas» de Vox a días de cerrar el pacto: qué significa para los cubanos en España",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348701-pp-rechaza-deportaciones-masivas-vox-dias-cerrar",
-      "destacada": true,
-      "tema": "rechaza",
-      "fecha": "Sat, 19 Dec 2026 22:42:57 +0100",
-      "id": 2
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel promete «el infierno en la tierra» ante posible agresión de EE.UU.",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u1-e208512-s27061-nid348702-diaz-canel-promete-infierno-tierra-posible-agresion",
-      "destacada": true,
-      "tema": "canel",
-      "fecha": "Sat, 19 Dec 2026 22:35:10 +0100",
-      "id": 3
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
+      "fuente": "https://www.trabajadores.cu",
       "fuente_tipo": "oficial",
-      "titulo": "MASCuba reafirma enérgico repudio a genocida bloqueo contra Cuba",
-      "resumen": "Buenos Aires, 19 dic (Prensa Latina) Tras larga jornada de exposiciones y reflexiones, el Movimiento Argentino de Solidaridad con Cuba, MASCuba, declaró hoy “su más enérgico repudio al gobierno de Estados Unidos por mantener el unilateral, ilegal, inhumano y genocida bloqueo” contra la isla. The pos",
+      "titulo": "Havanatur renovado en su aniversario 48",
+      "resumen": "El turoperador por excelencia de Cuba cumple un nuevo año decidido a conquistar nuevos mercados",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/mascuba-reafirma-energico-repudio-a-genocida-bloqueo-contra-cuba/",
-      "destacada": true,
-      "tema": "mascuba",
-      "fecha": "Sat, 19 Dec 2026 22:30:17 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Elías Amor señala a Marino Murillo: \"Hundió la economía y cobra en Tabacuba\"",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u1-e192519-s27061-nid348699-economista-senala-marino-murillo-hundio-cuba-cobra",
-      "destacada": true,
-      "tema": "elías",
-      "fecha": "Sat, 19 Dec 2026 22:14:07 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "«¿Soy yo el único que estaba feo?»: Ultrack enseña sin complejos una foto de cuando estaba en Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u208487-e208487-s27065-nid348700-soy-unico-estaba-feo-ultrack-ensena-complejos",
+      "enlace_original": "https://www.trabajadores.cu/20261219/havanatur-renovado-en-su-aniversario-48/",
       "destacada": false,
-      "tema": "único",
-      "fecha": "Sat, 19 Dec 2026 22:11:26 +0100",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Parlamento aprueba nueva Ley de Educación sin resolver las dificultades que enfrentan los maestros cubanos",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u1-e209363-s27061-nid348694-parlamento-aprueba-nueva-ley-educacion-resolver",
-      "destacada": false,
-      "tema": "parlamento",
-      "fecha": "Sat, 19 Dec 2026 21:58:47 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Chequera adapta canción de navidad mientras reúne dinero para comprar arroz en Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u1-e209395-s27065-nid348691-chequera-adapta-cancion-navidad-mientras-reune",
-      "destacada": false,
-      "tema": "chequera",
-      "fecha": "Sat, 19 Dec 2026 21:51:50 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubana gasta 41,400 pesos en una «salidita» por La Habana y le llueven las críticas en redes",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-19-u208487-e208487-s27061-nid348692-cubana-gasta-41400-pesos-salidita-habana-le",
-      "destacada": false,
-      "tema": "cubana",
-      "fecha": "Sat, 19 Dec 2026 21:39:40 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Industriales a un paso de la corona en el béisbol cubano",
-      "resumen": "La Habana, 19 dic (Prensa Latina) Los Leones de Industriales remontaron hoy una desventaja de dos carreras en el décimo episodio para vencer 5-4 a Las Tunas y colocarse a un triunfo de su decimotercera corona nacional. The post Industriales a un paso de la corona en el béisbol cubano first appeared ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/industriales-a-un-paso-de-la-corona-en-el-beisbol-cubano/",
-      "destacada": false,
-      "tema": "industriales",
-      "fecha": "Sat, 19 Dec 2026 21:25:52 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://actualidad.rt.com",
-      "fuente_tipo": "internacional",
-      "titulo": "Díaz-Canel desmonta los cuatro \"engaños\" más recurrentes sobre Cuba",
-      "resumen": "\"El pueblo cubano es el único dueño de su destino. No aceptamos tutelajes de nadie\", declaró el mandatario cubano.",
-      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b26ed2159bf5b660240084f.jpg",
-      "enlace_original": "https://actualidad-rt.com/actualidad/643688-diaz-anel-desmonta-cuatro-enganos-recurrentes-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Sat, 19 Dec 2026 21:05:17 +0000",
-      "id": 11
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Diputados argentinos instan a repudiar hostilidad de EEUU contra Cuba",
-      "resumen": "Buenos Aires, 19 dic (Prensa Latina) Los diputados argentinos Juan Marino y Javier Andrada llamaron hoy a defender a Cuba ante la intensa hostilidad del gobierno de Estados Unidos y el vendaval de amenazas de intervención militar a la que está sometida. The post Diputados argentinos instan a repudia",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/19/diputados-argentinos-instan-a-repudiar-hostilidad-de-eeuu-contra-cuba/",
-      "destacada": false,
-      "tema": "diputados",
-      "fecha": "Sat, 19 Dec 2026 20:45:01 +0000",
-      "id": 12
+      "tema": "havanatur",
+      "fecha": "Sat, 19 Dec 2026 22:22:43 +0000",
+      "id": 14
     },
     {
       "categoria": "salud",
@@ -170,7 +196,7 @@
       "destacada": false,
       "tema": "méxico",
       "fecha": "Sat, 19 Dec 2026 20:02:29 +0000",
-      "id": 13
+      "id": 15
     },
     {
       "categoria": "sociedad",
@@ -183,7 +209,20 @@
       "destacada": false,
       "tema": "luchando",
       "fecha": "Sat, 19 Dec 2026 20:01:45 +0100",
-      "id": 14
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Postmoderno",
+      "resumen": "El cineasta cubanoamericano Joe Cardona y sus invitados rompen los muros culturales que han aislado a Cuba por mucho tiempo y tienden un puente musical para conocer la música que una vez fue censurada, prohibida y descartada.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/485706.html",
+      "destacada": false,
+      "tema": "postmoderno",
+      "fecha": "Sat, 19 Dec 2026 20:00:00 -0500",
+      "id": 17
     },
     {
       "categoria": "sociedad",
@@ -196,7 +235,7 @@
       "destacada": false,
       "tema": "manifiesto",
       "fecha": "Sat, 19 Dec 2026 19:46:46 +0000",
-      "id": 15
+      "id": 18
     },
     {
       "categoria": "transporte",
@@ -209,20 +248,7 @@
       "destacada": false,
       "tema": "transporte",
       "fecha": "Sat, 19 Dec 2026 19:23:56 +0000",
-      "id": 16
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "UNEAC invita a un encuentro con Arturo O’Farrill, figura del jazz latino",
-      "resumen": "El fundador de la Afro Latin Jazz Orchestra y heredero del legado de Chico O'Farrill se presentará el 22 de diciembre a las 4:30 p.m. La entrada UNEAC invita a un encuentro con Arturo O&#8217;Farrill, figura del jazz latino se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/uneac-invita-a-un-encuentro-con-arturo-ofarrill-figura-del-jazz-latino/",
-      "destacada": false,
-      "tema": "apagones",
-      "fecha": "Sat, 19 Dec 2026 19:17:39 +0000",
-      "id": 17
+      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -235,7 +261,7 @@
       "destacada": false,
       "tema": "barcos",
       "fecha": "Sat, 19 Dec 2026 19:13:35 +0000",
-      "id": 18
+      "id": 20
     },
     {
       "categoria": "sociedad",
@@ -248,7 +274,7 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Sat, 19 Dec 2026 19:03:30 +0000",
-      "id": 19
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -261,7 +287,7 @@
       "destacada": false,
       "tema": "militares",
       "fecha": "Sat, 19 Dec 2026 18:55:30 +0000",
-      "id": 20
+      "id": 22
     },
     {
       "categoria": "sociedad",
@@ -274,7 +300,20 @@
       "destacada": false,
       "tema": "interviene",
       "fecha": "Sat, 19 Dec 2026 18:36:58 +0100",
-      "id": 21
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El Teatro Martí acogerá cierre del segundo Bis Music Fest Locos por la música",
+      "resumen": "La jornada conclusiva estará marcada por dos presentaciones especialmente concebidas para celebrar la creación musical cubana, reconocer la trayectoria de destacados artistas y mostrar la vitalidad de las nuevas generaciones",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261219/el-teatro-marti-acogera-cierre-del-segundo-bis-music-fest-locos-por-la-musica/",
+      "destacada": false,
+      "tema": "teatro",
+      "fecha": "Sat, 19 Dec 2026 18:15:08 +0000",
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -287,20 +326,7 @@
       "destacada": false,
       "tema": "oposición",
       "fecha": "Sat, 19 Dec 2026 17:00:00 -0500",
-      "id": 22
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel en la Asamblea Nacional: “Aquí nacimos, aquí crecimos y aquí moriremos” (+ Fotos y Video)",
-      "resumen": "“Estamos y estaremos en Cuba porque lo hemos decidido así, porque aquí nacimos, aquí crecimos y aquí moriremos cuando corresponda: combatiendo o por ley de la vida”, afirmó este sábado el primer secretario del Comité Central del Partido Comunista de Cuba (PCC) y presidente de la República, Miguel Dí",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/19/diaz-canel-en-la-asamblea-nacional-aqui-nacimos-aqui-crecimos-y-aqui-moriremos/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Sat, 19 Dec 2026 16:53:41 +0000",
-      "id": 23
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -313,46 +339,7 @@
       "destacada": false,
       "tema": "atragantó",
       "fecha": "Sat, 19 Dec 2026 16:06:35 +0000",
-      "id": 24
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Expertos cuestionan impacto real de las leyes aprobadas por la Asamblea Nacional en Cuba",
-      "resumen": "Cuál es el alcance de las nuevas leyes aprobadas por la Asamblea Nacional, entre ellas el presupuesto para 2027, la reforma tributaria y la nueva Ley de Inversión Extranjera.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488174.html",
-      "destacada": false,
-      "tema": "expertos",
-      "fecha": "Sat, 19 Dec 2026 15:24:53 -0500",
-      "id": 25
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "\"Comida es lo que necesita el pueblo de Cuba\"",
-      "resumen": "El economista Elías Amor comentó que la sesión parlamentaria fue \"la pérdida de tiempo más increíble que se pueda producir en la dirección política de un país\".",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/comida-es-lo-que-necesita-el-pueblo-de-cuba/488173.html",
-      "destacada": false,
-      "tema": "comida",
-      "fecha": "Sat, 19 Dec 2026 15:24:00 -0500",
       "id": 26
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "\"Un patrón histórico del antiguo campo socialista\"",
-      "resumen": "Expertos dentro y fuera de Cuba cuestionaron el impacto real que tendrán las normas aprobadas durante el Octavo Período Ordinario de Sesiones de la Asamblea Nacional del Poder Popular.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/un-patr%c3%b3n-hist%c3%b3rico-del-antiguo-campo-socialista/488172.html",
-      "destacada": false,
-      "tema": "patrón",
-      "fecha": "Sat, 19 Dec 2026 15:22:49 -0500",
-      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -365,7 +352,7 @@
       "destacada": false,
       "tema": "jugar",
       "fecha": "Sat, 19 Dec 2026 15:17:53 +0100",
-      "id": 28
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -378,7 +365,7 @@
       "destacada": false,
       "tema": "venta",
       "fecha": "Sat, 19 Dec 2026 15:00:24 +0100",
-      "id": 29
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -391,20 +378,20 @@
       "destacada": false,
       "tema": "turista",
       "fecha": "Sat, 19 Dec 2026 14:38:20 +0000",
-      "id": 30
+      "id": 29
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Un fatídico décimo iguala la final de la 65.ª Serie Nacional",
-      "resumen": "En un tenso cuarto encuentro de la gran final de la pelota cubana en su edición 65, los Leñadores de Las Tunas derrotaron 18 a 10 a los Leones de Industriales",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Díaz-Canel: poner a los trabajadores en el centro de las transformaciones económicas y sociales",
+      "resumen": "La Ley de Educación es analizada en la tercera jornada del Octavo Período Ordinario de Sesiones del Parlamento, en su X Legislatura, que se realiza con la presencia del Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez * Aprue",
       "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/19/un-decimo-iguala-final-65-a-serie-nacional/",
+      "enlace_original": "https://www.trabajadores.cu/20261219/sesiona-tercera-y-ultima-jornada-del-parlamento/",
       "destacada": false,
-      "tema": "fatídico",
-      "fecha": "Sat, 19 Dec 2026 13:35:58 +0000",
-      "id": 31
+      "tema": "canel",
+      "fecha": "Sat, 19 Dec 2026 13:28:45 +0000",
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -417,6 +404,19 @@
       "destacada": false,
       "tema": "negociación",
       "fecha": "Sat, 19 Dec 2026 13:14:43 +0100",
+      "id": 31
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "OUT 27: Leñadores toman el Latino y se abraza la final",
+      "resumen": "Los visitantes demostraron por qué son el mejor equipo de la última década en Cuba y tomaron el Latinoamericano a base de pura ofensiva, o mejor, a puros hachazos",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261219/out-27-lenadores-toman-el-latino-y-se-abraza-la-final/",
+      "destacada": false,
+      "tema": "leñadores",
+      "fecha": "Sat, 19 Dec 2026 13:14:37 +0000",
       "id": 32
     },
     {
@@ -434,6 +434,19 @@
     },
     {
       "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Diputados aprueban cronograma legislativo para 2027",
+      "resumen": "Cuba prevé aprobar 13 leyes y cuatro decretos leyes durante 2027, como parte de la actualización del cronograma legislativo presentado por Rosabel Gamón Verde, ministra de Justicia, y aprobado por los diputados en la Asamblea Nacional del Poder Popular, en su X Legislatura",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-19/diputados-aprueban-cronograma-legislativo-para-2027-19-12-2026-12-12-35",
+      "destacada": false,
+      "tema": "diputados",
+      "fecha": "Sat, 19 Dec 2026 12:12:35 -0500",
+      "id": 34
+    },
+    {
+      "categoria": "sociedad",
       "fuente": "https://www.cubainformacion.tv",
       "fuente_tipo": "oficial",
       "titulo": "Asamblea Nacional de Cuba aprueba nueva Ley de Inversión Extranjera",
@@ -443,7 +456,7 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Sat, 19 Dec 26 10:53:00 +0100",
-      "id": 34
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -456,7 +469,7 @@
       "destacada": false,
       "tema": "presupuesto",
       "fecha": "Sat, 19 Dec 26 10:48:00 +0100",
-      "id": 35
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -469,7 +482,7 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Sat, 19 Dec 26 10:47:00 +0100",
-      "id": 36
+      "id": 37
     },
     {
       "categoria": "politica",
@@ -482,7 +495,7 @@
       "destacada": false,
       "tema": "cerraría",
       "fecha": "Sat, 19 Dec 2026 10:40:31 GMT",
-      "id": 37
+      "id": 38
     },
     {
       "categoria": "politica",
@@ -495,7 +508,7 @@
       "destacada": false,
       "tema": "confirma",
       "fecha": "Sat, 19 Dec 26 10:29:00 +0100",
-      "id": 38
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -508,7 +521,7 @@
       "destacada": false,
       "tema": "impone",
       "fecha": "Sat, 19 Dec 26 10:26:00 +0100",
-      "id": 39
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -521,7 +534,7 @@
       "destacada": false,
       "tema": "denuncia",
       "fecha": "Sat, 19 Dec 26 10:24:00 +0100",
-      "id": 40
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -534,85 +547,20 @@
       "destacada": false,
       "tema": "asamblea",
       "fecha": "Sat, 19 Dec 26 10:20:00 +0100",
-      "id": 41
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Entre pizarras y vocación, Unión de Reyes celebra",
-      "resumen": "La pizarra cubana jamás se apaga: cambian la tiza y los tiempos, permanece la vocación.",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/19/entre-pizarras-vocacion-union-de-reyes-celebra/",
-      "destacada": false,
-      "tema": "pizarras",
-      "fecha": "Sat, 19 Dec 2026 05:16:00 +0000",
       "id": 42
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Trump y la transición posible: 'Algo muy dramático y positivo ocurrirá con Cuba'",
-      "resumen": "\"Algo muy dramático y positivo ocurrirá con Cuba\", afirma Trump. Mientras, Rubio ratifica la política de seguir \"cortando los canales financieros\" que sustentan al régimen de La Habana.",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba rechaza nuevas medidas coercitivas de EE. UU. y denuncia castigo colectivo",
+      "resumen": "Cuba rechazó a través de su canciller, Bruno Rodríguez Parrilla, las nuevas medidas contra la Isla anunciadas por Estados Unidos, al que acusó de aplicar un castigo colectivo para generar hambre y sufrimiento",
       "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797639080_70345.html",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-19/cuba-rechaza-nuevas-medidas-coercitivas-de-ee-uu-y-denuncia-castigo-colectivo",
       "destacada": false,
-      "tema": "trump",
-      "fecha": "Sat, 19 Dec 2026 01:11:20 +0100",
+      "tema": "rechaza",
+      "fecha": "Sat, 19 Dec 2026 10:12:58 -0500",
       "id": 43
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Narco Rubio contra el compromiso de Cuba con los Derechos Humanos",
-      "resumen": "El compromiso de Cuba con los Derechos Humanos, con el Derecho Internacional, con la ONU, con el diá...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126783-narco-rubio-contra-el-compromiso-de-cuba-con-los-derechos-humanos.jpg?t=1797631231",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261218/126783/126783-narco-rubio-contra-el-compromiso-de-cuba-con-los-derechos-humanos",
-      "destacada": false,
-      "tema": "narco",
-      "fecha": "Fri, 18 Dec 26 23:00:00 +0100",
-      "id": 44
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba se agranda ante la inmoralidad de De la Espriella",
-      "resumen": "Por Hedelberto López Blanch*/Foto Virgilio Ponce.- A nadie tomó por sorpresa cuando el abogado de na...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126781-cuba-se-agranda-ante-la-inmoralidad-de-de-la-espriella.jpg?t=1797630838",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261218/126781/126781-cuba-se-agranda-ante-la-inmoralidad-de-de-la-espriella",
-      "destacada": false,
-      "tema": "agranda",
-      "fecha": "Fri, 18 Dec 26 22:53:00 +0100",
-      "id": 45
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El régimen cubano admite una caída del PIB del 12% en 2026, peor que la prevista por la Cepal",
-      "resumen": "El Gobierno pronostica una recuperación económica del 2% en 2027, pese a prever un mayor déficit fiscal y carecer de divisas suficientes para importar alimentos",
-      "imagen_url": "https://static.14ymedio.com/clip/157daf5e-c7bc-401a-8112-78d0242957de_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html",
-      "destacada": false,
-      "tema": "régimen",
-      "fecha": "Fri, 18 Dec 2026 22:48:27 +0000",
-      "id": 46
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "MultiSerF, la primera mipyme cubana en la lista negra de la OFAC",
-      "resumen": "MultiSerF S.R.L., con sede en Bayamo, sería la primera mipyme cubana incorporada individualmente a la lista negra de la OFAC. Lo más relevante de la sanción podría ser el mensaje de Washington: que ser una empresa privada no la deja fuera del alcance de las sanciones.",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/2026_mipyme_multiserf_83a63f0d3c.jpg",
-      "enlace_original": "https://eltoque.com/multiserf-la-primera-mipyme-cubana-en-la-lista-negra-de-la-ofac",
-      "destacada": false,
-      "tema": "mipymes",
-      "fecha": "Fri, 18 Dec 2026 22:45:00 GMT",
-      "id": 47
     }
   ]
 }
