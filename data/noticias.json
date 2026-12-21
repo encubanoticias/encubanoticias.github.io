@@ -1,8 +1,138 @@
 {
-  "fecha": "2026-12-20",
-  "hora": "22:01",
-  "total": 56,
+  "fecha": "2026-12-21",
+  "hora": "01:43",
+  "total": 47,
   "noticias": [
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Calma cambiaria en Cuba: ¿A cuánto cierran el dólar y el euro este domingo?",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e209395-s27061-nid348810-calma-cambiaria-cuba-cuanto-cierran-dolar-euro-este",
+      "destacada": true,
+      "tema": "tipo_cambio",
+      "fecha": "Mon, 21 Dec 2026 01:44:26 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Informan que ya estaría con sus padres y recuperándose niño rescatado de ahogamiento en playa de La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e209395-s27061-nid348807-informan-estaria-sus-padres-recuperandose-nino",
+      "destacada": true,
+      "tema": "informan",
+      "fecha": "Mon, 21 Dec 2026 01:11:38 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Ya no hay lugar»: Nuevos videos revelan la desesperación de los cubanos varados por Viva en Cancún",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208933-s27061-nid348809-hay-lugar-nuevos-videos-revelan-desesperacion",
+      "destacada": true,
+      "tema": "lugar",
+      "fecha": "Mon, 21 Dec 2026 01:01:46 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Madre de cubana asesinada en Italia logra una indemnización de 50,000 euros 16 años después del crimen",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208933-s27061-nid348806-madre-cubana-asesinada-italia-logra-indemnizacion",
+      "destacada": true,
+      "tema": "tipo_cambio",
+      "fecha": "Mon, 21 Dec 2026 00:43:22 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Aplazan el lanzamiento de Starship: ¿Qué pasará con la alerta aérea cerca de Cuba?",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208933-s27061-nid348801-aplazan-lanzamiento-starship-pasara-alerta-aerea",
+      "destacada": true,
+      "tema": "aplazan",
+      "fecha": "Mon, 21 Dec 2026 00:19:46 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Desde este lunes USCIS rechazará el I-131 viejo: lo que cambia para los cubanos con parole que piden re-parole o permiso de viaje",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208512-s27061-nid348802-este-lunes-uscis-rechazara-131-viejo-cambia-cubanos",
+      "destacada": false,
+      "tema": "apagones",
+      "fecha": "Mon, 21 Dec 2026 00:16:05 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "El Latino, donde Cuba juega de azul",
+      "resumen": "El Latino tiene una memoria propia. Está en sus pasillos, en sus asientos azules y en el graderío que ha reunido a multitudes de distintas edades. Está en el bullicio de las entradas, en las discusiones sobre una decisión arbitral, en los pronósticos antes de cada partido y en esa mezcla de ansiedad",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/el-latino-donde-cuba-juega-de-azul/",
+      "destacada": false,
+      "tema": "latino",
+      "fecha": "Mon, 21 Dec 2026 00:06:59 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Bajo presión máxima, La Habana reitera que está abierta al diálogo con EEUU",
+      "resumen": "\"Nadie en Cuba está pensando en rendirse, en abandonar, y nadie en Cuba piensa huir\", dice el embajador del régimen de Cuba ante la ONU.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797807627_70359.html",
+      "destacada": false,
+      "tema": "presión",
+      "fecha": "Mon, 21 Dec 2026 00:00:27 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Preocupa a religiosos en Puerto Rico amenazas de EEUU a Cuba",
+      "resumen": "San Juan, 20 dic (Prensa Latina) Con motivo del Día Internacional de la Solidaridad, dos entidades religiosas de Puerto Rico expresaron hoy su “profunda preocupación ante la actual situación” que atraviesa Cuba, dadas las amenazas de agresión militar de EEUU. The post Preocupa a religiosos en Puerto",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/preocupa-a-religiosos-en-puerto-rico-amenazas-de-eeuu-a-cuba/",
+      "destacada": false,
+      "tema": "preocupa",
+      "fecha": "Sun, 20 Dec 2026 23:29:58 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Teatro Caribeño despide diciembre con la obra Juana en la Sala Llauradó",
+      "resumen": "La puesta en escena, dirigida artísticamente por Nelson González, combina humor, farsa y música en vivo para abordar los desafíos de la vida en pareja La entrada Teatro Caribeño despide diciembre con la obra Juana en la Sala Llauradó se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/teatro-caribeno-despide-diciembre-con-la-obra-juana-en-la-sala-llaurado/",
+      "destacada": false,
+      "tema": "teatro",
+      "fecha": "Sun, 20 Dec 2026 23:02:55 +0000",
+      "id": 10
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
@@ -11,23 +141,23 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797804039_70331.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "habana",
       "fecha": "Sun, 20 Dec 2026 23:00:39 +0100",
-      "id": 1
+      "id": 11
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Presentan en La Habana el volumen «Fidel Castro. Qué se encontró al triunfo de la Revolución»",
-      "resumen": "La presentación constituyó un homenaje al líder histórico de la Revolución Cubana en el año del centenario de su natalicio y puso fin a la jornada «Leer la historia», desarrollada en todo el país desde el pasado 16 de diciembre La entrada Presentan en La Habana el volumen «Fidel Castro. Qué se encon",
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Trump y Rubio traman agredir a Cuba, estadounidenses no quieren eso",
+      "resumen": "Washington, 20 dic (Prensa Latina) El senador demócrata por Maryland Chris Van Hollen afirmó hoy, al denunciar las amenazas de agresión del Gobierno de Donald Trump contra Cuba, que \"los estadounidenses no quieren otra guerra absurda e ilegal para cambiar un régimen\". The post Trump y Rubio traman a",
       "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/presentan-en-la-habana-el-volumen-fidel-castro-que-se-encontro-al-triunfo-de-la-revolucion/",
-      "destacada": true,
-      "tema": "presentan",
-      "fecha": "Sun, 20 Dec 2026 21:20:33 +0000",
-      "id": 2
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/trump-y-rubio-traman-agredir-a-cuba-estadounidenses-no-quieren-eso/",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Sun, 20 Dec 2026 22:30:38 +0000",
+      "id": 12
     },
     {
       "categoria": "politica",
@@ -37,23 +167,10 @@
       "resumen": "Foto de archivo: Aviones militares de EEUU en el Aeropuerto Internacional de las Américas (AILA) de ...",
       "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126811-organizaciones-de-solidaridad-con-cuba-en-republica-dominicana-piden-al-gobierno-aclarar-presunta-presencia-de-aeronaves-militares-de-ee-uu.jpg?t=1797798187",
       "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261220/126811/126811-organizaciones-de-solidaridad-con-cuba-en-republica-dominicana-piden-al-gobierno-aclarar-presunta-presencia-de-aeronaves-militares-de-ee-uu",
-      "destacada": true,
+      "destacada": false,
       "tema": "organizaciones",
       "fecha": "Sun, 20 Dec 26 21:20:00 +0100",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Canciller cubano felicita a nuevo homólogo brasileño",
-      "resumen": "La Habana, 20 dic (Prensa Latina) El canciller cubano, Bruno Rodríguez, felicitó hoy a su homólogo de Brasil, Audo Araújo, por su reciente designación. The post Canciller cubano felicita a nuevo homólogo brasileño first appeared on Noticias Prensa Latina.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/canciller-cubano-felicita-a-nuevo-homologo-brasileno/",
-      "destacada": true,
-      "tema": "canciller",
-      "fecha": "Sun, 20 Dec 2026 21:19:31 +0000",
-      "id": 4
+      "id": 13
     },
     {
       "categoria": "sociedad",
@@ -63,23 +180,10 @@
       "resumen": "El gran historietista Carlos Azagra, publicaba en su red X: &amp;quot;Exponiendo en Cuba, tan lejos y ta...",
       "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126810-historietistas-carlos-azagra-y-encarna-revuelta-inauguran-exposicion-en-cuba.jpg?t=1797797927",
       "enlace_original": "https://www.cubainformacion.tv/cuba/20261220/126810/126810-historietistas-carlos-azagra-y-encarna-revuelta-inauguran-exposicion-en-cuba",
-      "destacada": true,
+      "destacada": false,
       "tema": "historietistas",
       "fecha": "Sun, 20 Dec 26 21:12:00 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Corte total del gas manufacturado dejará sin servicio a cinco municipios de La Habana",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348789-corte-total-gas-manufacturado-dejara-servicio-cinco",
-      "destacada": false,
-      "tema": "corte",
-      "fecha": "Sun, 20 Dec 2026 21:11:51 +0100",
-      "id": 6
+      "id": 14
     },
     {
       "categoria": "politica",
@@ -92,7 +196,7 @@
       "destacada": false,
       "tema": "manos",
       "fecha": "Sun, 20 Dec 26 21:09:00 +0100",
-      "id": 7
+      "id": 15
     },
     {
       "categoria": "transporte",
@@ -105,33 +209,7 @@
       "destacada": false,
       "tema": "transporte",
       "fecha": "Sun, 20 Dec 26 21:06:00 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Reconstruyen importante edificio patrimonial en Trinidad de Cuba",
-      "resumen": "Sancti Spíritus, Cuba, 20 dic (Prensa Latina) La restauración de un importante edificio colonial, en el Valle de los Ingenios, Patrimonio de la Humanidad, avanza hoy con la conducción de la Oficina del Conservador de la Ciudad de Trinidad, en el centro de Cuba. The post Reconstruyen importante edifi",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/reconstruyen-importante-edificio-patrimonial-en-trinidad-de-cuba/",
-      "destacada": false,
-      "tema": "reconstruyen",
-      "fecha": "Sun, 20 Dec 2026 21:05:31 +0000",
-      "id": 9
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Sociedad española recién creada gestionará 3 hoteles cubanos en La Habana y Varadero",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208512-s27061-nid348788-sociedad-espanola-recien-creada-gestionara-3-hoteles",
-      "destacada": false,
-      "tema": "sociedad",
-      "fecha": "Sun, 20 Dec 2026 21:02:30 +0100",
-      "id": 10
+      "id": 16
     },
     {
       "categoria": "sociedad",
@@ -144,111 +222,7 @@
       "destacada": false,
       "tema": "nadie",
       "fecha": "Sun, 20 Dec 26 21:01:00 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Francia rechaza frenar la deportación de un cubano con cáncer y VIH que teme por la falta de medicamentos en la isla",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208933-s27061-nid348783-francia-rechaza-frenar-deportacion-cubano-cancer-vih",
-      "destacada": false,
-      "tema": "francia",
-      "fecha": "Sun, 20 Dec 2026 20:58:55 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "“Nos dejaron congelados en el tiempo”: jubilados cubanos bajo la antigua ley reclaman pensiones acordes con sus años de trabajo",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e209363-s27061-nid348772-nos-dejaron-congelados-tiempo-jubilados-cubanos-bajo",
-      "destacada": false,
-      "tema": "dejaron",
-      "fecha": "Sun, 20 Dec 2026 20:38:21 +0100",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubano irá a juicio en Italia acusado de encerrar a su pareja en un garaje",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208933-s27061-nid348781-cubano-ira-juicio-italia-acusado-encerrar-pareja",
-      "destacada": false,
-      "tema": "cubano",
-      "fecha": "Sun, 20 Dec 2026 20:35:15 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "«La condición era renunciar al equipaje»: Otto Ortiz denuncia que Viva Aerobus dejó varados a 70 cubanos en México",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e74-s27061-nid348784-condicion-era-renunciar-al-equipaje-otto-ortiz-denuncia",
-      "destacada": false,
-      "tema": "condición",
-      "fecha": "Sun, 20 Dec 2026 20:33:14 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Presidente de los obispos cubanos advierte que hay personas y familias en la isla que no consiguen ni una comida al día",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e209363-s27061-nid348773-presidente-obispos-cubanos-advierte-hay-personas",
-      "destacada": false,
-      "tema": "presidente",
-      "fecha": "Sun, 20 Dec 2026 20:21:22 +0100",
-      "id": 16
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Nuevas muestras de apoyo a Cuba en EEUU",
-      "resumen": "Washington, 20 dic (Prensa Latina) La organización socialista más grande de Estados Unidos, Democratic Socialists of America (DSA), expresó su respaldo a Cuba cuando son crecientes hoy las amenazas de una operación militar de la administración de Donald Trump contra la isla. The post Nuevas muestras",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/nuevas-muestras-de-apoyo-a-cuba-en-eeuu/",
-      "destacada": false,
-      "tema": "nuevas",
-      "fecha": "Sun, 20 Dec 2026 20:19:39 +0000",
       "id": 17
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba felicita a integrantes de la FEU",
-      "resumen": "La Habana, 20 dic (Prensa Latina) El ministro de Relaciones Exteriores de Cuba, Bruno Rodríguez, felicitó hoy al alumnado cubano miembro de la Federación de Estudiantes Universitarios (FEU), en ocasión del aniversario 104 de su fundación. The post Cuba felicita a integrantes de la FEU first appeared",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/cuba-felicita-a-integrantes-de-la-feu/",
-      "destacada": false,
-      "tema": "felicita",
-      "fecha": "Sun, 20 Dec 2026 20:02:39 +0000",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba refrenda compromisos con la solidaridad y el humanismo",
-      "resumen": "La Habana, 20 dic (Prensa Latina) El canciller cubano, Bruno Rodríguez, reafirmó hoy que la solidaridad, el internacionalismo y el humanismo son principios invariables de Cuba, a propósito de celebrarse el Día Internacional de la Solidaridad Humana. The post Cuba refrenda compromisos con la solidari",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/20/cuba-refrenda-compromisos-con-la-solidaridad-y-el-humanismo/",
-      "destacada": false,
-      "tema": "refrenda",
-      "fecha": "Sun, 20 Dec 2026 20:01:39 +0000",
-      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -261,20 +235,7 @@
       "destacada": false,
       "tema": "firma",
       "fecha": "Sun, 20 Dec 2026 20:01:16 +0100",
-      "id": 20
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Jueza federal de Florida ordena liberar a cubano detenido por ICE cuya esposa tiene un embarazo de alto riesgo",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-20-u1-e208933-s27061-nid348776-jueza-federal-florida-ordena-liberar-cubano-detenido",
-      "destacada": false,
-      "tema": "jueza",
-      "fecha": "Sun, 20 Dec 2026 19:58:33 +0100",
-      "id": 21
+      "id": 18
     },
     {
       "categoria": "sociedad",
@@ -287,7 +248,7 @@
       "destacada": false,
       "tema": "tuerto",
       "fecha": "Sun, 20 Dec 2026 19:21:53 +0000",
-      "id": 22
+      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -300,7 +261,7 @@
       "destacada": false,
       "tema": "panamá",
       "fecha": "Sun, 20 Dec 26 19:08:00 +0100",
-      "id": 23
+      "id": 20
     },
     {
       "categoria": "energia",
@@ -313,7 +274,7 @@
       "destacada": false,
       "tema": "instalan",
       "fecha": "Sun, 20 Dec 2026 19:04:31 +0000",
-      "id": 24
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -326,7 +287,7 @@
       "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Sun, 20 Dec 26 18:53:00 +0100",
-      "id": 25
+      "id": 22
     },
     {
       "categoria": "sociedad",
@@ -339,7 +300,7 @@
       "destacada": false,
       "tema": "almería",
       "fecha": "Sun, 20 Dec 26 18:35:00 +0100",
-      "id": 26
+      "id": 23
     },
     {
       "categoria": "energia",
@@ -352,7 +313,7 @@
       "destacada": false,
       "tema": "anuncian",
       "fecha": "Sun, 20 Dec 2026 18:25:23 +0000",
-      "id": 27
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -365,7 +326,7 @@
       "destacada": false,
       "tema": "luchando",
       "fecha": "Sun, 20 Dec 2026 18:03:15 +0100",
-      "id": 28
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -378,20 +339,7 @@
       "destacada": false,
       "tema": "quieren",
       "fecha": "Sun, 20 Dec 26 18:02:00 +0100",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Santiago de Chile convoca a una &quot;Marcha por la Dignidad en defensa de Cuba&quot; el 4 de enero",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126802-santiago-de-chile-convoca-a-una-marcha-por-la-dignidad-en-defensa-de-cuba-el-4-de-enero.jpg?t=1797785908",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261220/126802/126802-santiago-de-chile-convoca-a-una-marcha-por-la-dignidad-en-defensa-de-cuba-el-4-de-enero",
-      "destacada": false,
-      "tema": "santiago",
-      "fecha": "Sun, 20 Dec 26 17:56:00 +0100",
-      "id": 30
+      "id": 26
     },
     {
       "categoria": "sociedad",
@@ -404,7 +352,7 @@
       "destacada": false,
       "tema": "llamado",
       "fecha": "Sun, 20 Dec 2026 17:25:19 +0000",
-      "id": 31
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -417,7 +365,7 @@
       "destacada": false,
       "tema": "cuatro",
       "fecha": "Sun, 20 Dec 2026 17:13:40 +0000",
-      "id": 32
+      "id": 28
     },
     {
       "categoria": "energia",
@@ -430,7 +378,7 @@
       "destacada": false,
       "tema": "parada",
       "fecha": "Sun, 20 Dec 2026 15:34:31 +0000",
-      "id": 33
+      "id": 29
     },
     {
       "categoria": "salud",
@@ -443,7 +391,7 @@
       "destacada": false,
       "tema": "alcance",
       "fecha": "Sun, 20 Dec 2026 15:09:30 -0500",
-      "id": 34
+      "id": 30
     },
     {
       "categoria": "politica",
@@ -456,7 +404,7 @@
       "destacada": false,
       "tema": "saldrá",
       "fecha": "Sun, 20 Dec 2026 15:03:13 +0000",
-      "id": 35
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -469,7 +417,7 @@
       "destacada": false,
       "tema": "florida",
       "fecha": "Sun, 20 Dec 2026 14:50:08 +0000",
-      "id": 36
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -482,20 +430,7 @@
       "destacada": false,
       "tema": "bienestar",
       "fecha": "Sun, 20 Dec 2026 14:40:22 +0000",
-      "id": 37
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Lara Sotelo expone en la Casa Oswaldo Guayasamín",
-      "resumen": "La exposición \"Axiomática Íntima\", del polifacético artista Jesús Lara Sotelo, permanece abierta al público en esa institución del Centro Histórico de La Habana Vieja La entrada Lara Sotelo expone en la Casa Oswaldo Guayasamín se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/lara-sotelo-expone-en-la-casa-oswaldo-guayasamin/",
-      "destacada": false,
-      "tema": "sotelo",
-      "fecha": "Sun, 20 Dec 2026 14:32:35 +0000",
-      "id": 38
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -508,7 +443,7 @@
       "destacada": false,
       "tema": "celebra",
       "fecha": "Sun, 20 Dec 2026 14:15:28 -0500",
-      "id": 39
+      "id": 34
     },
     {
       "categoria": "salud",
@@ -521,20 +456,7 @@
       "destacada": false,
       "tema": "",
       "fecha": "Sun, 20 Dec 2026 14:00:00 -0500",
-      "id": 40
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel en la Asamblea Nacional: “Aquí nacimos, aquí crecimos y aquí moriremos”",
-      "resumen": "Estamos y estaremos en Cuba porque lo hemos decidido así, porque aquí nacimos, aquí crecimos y aquí moriremos cuando corresponda: combatiendo o por ley de la vida”, afirmó este sábado Miguel Díaz Canel Bermúdez",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/20/diaz-canel-asamblea-nacional-aqui-nacimos-aqui-crecimos-y-aqui-moriremos/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Sun, 20 Dec 2026 13:58:38 +0000",
-      "id": 41
+      "id": 35
     },
     {
       "categoria": "politica",
@@ -547,20 +469,7 @@
       "destacada": false,
       "tema": "partido",
       "fecha": "Sun, 20 Dec 2026 13:50:42 +0000",
-      "id": 42
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "EEUU impone medidas a importadores de paneles solares y amplía presión sobre el sector privado en Cuba",
-      "resumen": "Estados Unidos anunció este viernes nuevas medidas coercitivas contra cinco personas y 11 entidades relacionadas con Cuba, entre ellas dos empresas dedicadas a la importación de paneles solares chinos a la isla y el banco británico Havin Bank,",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/20/eeuu-medidas-a-importadores-de-paneles-solares/",
-      "destacada": false,
-      "tema": "impone",
-      "fecha": "Sun, 20 Dec 2026 13:49:00 +0000",
-      "id": 43
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -573,7 +482,7 @@
       "destacada": false,
       "tema": "ballet",
       "fecha": "Sun, 20 Dec 2026 13:32:18 +0000",
-      "id": 44
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -586,7 +495,7 @@
       "destacada": false,
       "tema": "rostro",
       "fecha": "Sun, 20 Dec 2026 13:29:28 +0100",
-      "id": 45
+      "id": 38
     },
     {
       "categoria": "politica",
@@ -599,7 +508,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sun, 20 Dec 2026 13:24:15 +0000",
-      "id": 46
+      "id": 39
     },
     {
       "categoria": "energia",
@@ -612,7 +521,7 @@
       "destacada": false,
       "tema": "manipular",
       "fecha": "Sun, 20 Dec 2026 13:04:37 +0100",
-      "id": 47
+      "id": 40
     },
     {
       "categoria": "economia",
@@ -625,7 +534,7 @@
       "destacada": false,
       "tema": "navidad",
       "fecha": "Sun, 20 Dec 2026 12:54:02 +0000",
-      "id": 48
+      "id": 41
     },
     {
       "categoria": "politica",
@@ -638,7 +547,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sun, 20 Dec 2026 12:30:20 +0100",
-      "id": 49
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -651,7 +560,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Sun, 20 Dec 2026 12:00:00 -0500",
-      "id": 50
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -664,7 +573,7 @@
       "destacada": false,
       "tema": "silvio",
       "fecha": "Sun, 20 Dec 2026 11:27:52 +0100",
-      "id": 51
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -677,7 +586,7 @@
       "destacada": false,
       "tema": "rubio",
       "fecha": "Sun, 20 Dec 2026 08:52:35 -0500",
-      "id": 52
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -690,7 +599,7 @@
       "destacada": false,
       "tema": "cubano",
       "fecha": "Sun, 20 Dec 2026 08:00:00 -0500",
-      "id": 53
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -703,33 +612,7 @@
       "destacada": false,
       "tema": "santa",
       "fecha": "Sun, 20 Dec 2026 07:00:30 -0500",
-      "id": 54
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El pueblo cubano es el único dueño de su destino",
-      "resumen": "Discurso pronunciado por Miguel Mario Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, en la clausura del Octavo Periodo Ordinario de Sesiones de la Asamblea Nacional del Poder Popular en su X Legislatura, en el Palacio de Convenci",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261219/el-pueblo-cubano-es-el-unico-dueno-de-su-destino/",
-      "destacada": false,
-      "tema": "pueblo",
-      "fecha": "Sat, 19 Dec 2026 23:41:37 +0000",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Havanatur renovado en su aniversario 48",
-      "resumen": "El turoperador por excelencia de Cuba cumple un nuevo año decidido a conquistar nuevos mercados",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261219/havanatur-renovado-en-su-aniversario-48/",
-      "destacada": false,
-      "tema": "havanatur",
-      "fecha": "Sat, 19 Dec 2026 22:22:43 +0000",
-      "id": 56
+      "id": 47
     }
   ]
 }
