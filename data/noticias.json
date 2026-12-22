@@ -1,46 +1,358 @@
 {
   "fecha": "2026-12-22",
-  "hora": "01:07",
-  "total": 58,
+  "hora": "08:15",
+  "total": 61,
   "noticias": [
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "A solidariedade galega envía un novo contedor de axuda a Cuba",
+      "resumen": "Asociación de Amizade Galego-Cubana Francisco Villamil.- Vai rumo a Cuba un novo contedor de axuda d...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126833-a-solidariedade-galega-envia-un-novo-contedor-de-axuda-a-cuba.jpg?t=1797858252",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261222/126833/126833-a-solidariedade-galega-envia-un-novo-contedor-de-axuda-a-cuba",
+      "destacada": true,
+      "tema": "solidariedade",
+      "fecha": "Tue, 22 Dec 26 09:00:00 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "La relación entre Ucrania y EE.UU. toca uno de sus puntos más bajos",
+      "resumen": "Esta situación ha hecho que Kiev dependa cada vez más de Europa, sin embargo, los fondos europeos no son suficientes para reemplazar completamente el apoyo estadounidense, advierte The Hill.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b2a0bd1e9ff71352027ec3f.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/643941-relacion-ucrania-eeuu-toca-punto-bajo?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": true,
+      "tema": "relación",
+      "fecha": "Tue, 22 Dec 2026 08:11:21 +0000",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Quedan 10 días: ¿y la caída de la Revolución para cuándo?",
+      "resumen": "El Titan de #Cuba",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126851-quedan-10-dias-y-la-caida-de-la-revolucion-para-cuando.jpg?t=1797922796",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261222/126851/126851-quedan-10-dias-y-la-caida-de-la-revolucion-para-cuando",
+      "destacada": true,
+      "tema": "quedan",
+      "fecha": "Tue, 22 Dec 26 07:59:00 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EEUU manda cientos de marines a Guantánamo. ¿Rutina o más presión sobre La Habana?",
+      "resumen": "EEUU enviará cientos de soldados, sobre todo marines, a Guantánamo, mientras legisladores de ambos partidos chocan sobre si Trump necesita permiso del Congreso para actuar en Cuba, y la presidenta de México pide que no haya intervención. #RelacionesCubaEEUU",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797922700_70377.html",
+      "destacada": true,
+      "tema": "manda",
+      "fecha": "Tue, 22 Dec 2026 07:58:20 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "El presidente más corrupto. ¿VERDADERO o FALSO?",
+      "resumen": "CUBA No Es Miami",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126850-el-presidente-mas-corrupto-verdadero-o-falso.jpg?t=1797922622",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261222/126850/126850-el-presidente-mas-corrupto-verdadero-o-falso",
+      "destacada": true,
+      "tema": "presidente",
+      "fecha": "Tue, 22 Dec 26 07:57:00 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba: De la apacible bondad y alma noble, al infierno en la tierra",
+      "resumen": "Guerrero Cubano con su verdad al desnudo",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126849-cuba-de-la-apacible-bondad-y-alma-noble-al-infierno-en-la-tierra.jpg?t=1797922569",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261222/126849/126849-cuba-de-la-apacible-bondad-y-alma-noble-al-infierno-en-la-tierra",
+      "destacada": false,
+      "tema": "apacible",
+      "fecha": "Tue, 22 Dec 26 07:56:00 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "El show del miedo: La verdad detrás de la cobertura mediática contra Cuba",
+      "resumen": "Almaplustv.- La propaganda mediática actual contra Cuba funciona como una operación psicológica dise...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126848-el-show-del-miedo-la-verdad-detras-de-la-cobertura-mediatica-contra-cuba.jpg?t=1797921470",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261222/126848/126848-el-show-del-miedo-la-verdad-detras-de-la-cobertura-mediatica-contra-cuba",
+      "destacada": false,
+      "tema": "miedo",
+      "fecha": "Tue, 22 Dec 26 07:37:00 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Las armas cubanas ante una agresión de Trump",
+      "resumen": "¿Podría Cuba hacer en el canal de Panamá lo que Irán ha hecho en Ormuz? Eduardo García Granado Diari...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126847-las-armas-cubanas-ante-una-agresion-de-trump.jpg?t=1797921362",
+      "enlace_original": "https://www.cubainformacion.tv/opinion/20261222/126847/126847-las-armas-cubanas-ante-una-agresion-de-trump",
+      "destacada": false,
+      "tema": "armas",
+      "fecha": "Tue, 22 Dec 26 07:34:00 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "mediCuba-Europa cierra un fructífero 2026 y anuncia el refuerzo de la solidaridad sanitaria con Cuba: energía solar, medicamentos y tecnología médica para salvar vidas",
+      "resumen": "Franco Cavalli, presidente de mediCuba-Europa, se reunió con el presidente cubano Miguel Díaz-Canel....",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126846-medicuba-europa-cierra-un-fructifero-2026-y-anuncia-el-refuerzo-de-la-solidaridad-sanitaria-con-cuba-energia-solar-medicamentos-y-tecnologia-medica-para-salvar-vidas.jpg?t=1797920994",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261222/126846/126846-medicuba-europa-cierra-un-fructifero-2026-y-anuncia-el-refuerzo-de-la-solidaridad-sanitaria-con-cuba-energia-solar-medicamentos-y-tecnologia-medica-para-salvar-vidas",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Tue, 22 Dec 26 07:25:00 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Movimiento de Solidaridad Mutua Venezuela-Cuba denuncia el bloqueo y rechaza cualquier amenaza de agresión militar contra la Isla",
+      "resumen": "Cubainformación - Foto: Ciudad CCS.",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126845-movimiento-de-solidaridad-mutua-venezuela-cuba-denuncia-el-bloqueo-y-rechaza-cualquier-amenaza-de-agresion-militar-contra-la-isla.jpg?t=1797920652",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261222/126845/126845-movimiento-de-solidaridad-mutua-venezuela-cuba-denuncia-el-bloqueo-y-rechaza-cualquier-amenaza-de-agresion-militar-contra-la-isla",
+      "destacada": false,
+      "tema": "movimiento",
+      "fecha": "Tue, 22 Dec 26 07:21:00 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "«Regala una mirada»: proyecto solidario de la Federación de Asociaciones de Cubanos Residentes en España enviará 800 gafas graduadas",
+      "resumen": "Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126844-regala-una-mirada-proyecto-solidario-de-la-federacion-de-asociaciones-de-cubanos-residentes-en-espana-enviara-800-gafas-graduadas.jpg?t=1797920295",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261222/126844/126844-regala-una-mirada-proyecto-solidario-de-la-federacion-de-asociaciones-de-cubanos-residentes-en-espana-enviara-800-gafas-graduadas",
+      "destacada": false,
+      "tema": "regala",
+      "fecha": "Tue, 22 Dec 26 07:13:00 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba impulsa plan para fortalecer sector alimentario",
+      "resumen": "Señal en vivo Sur.- En medio de las restricciones económicas y las dificultades para importar materi...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126843-cuba-impulsa-plan-para-fortalecer-sector-alimentario.jpg?t=1797919769",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261222/126843/126843-cuba-impulsa-plan-para-fortalecer-sector-alimentario",
+      "destacada": false,
+      "tema": "impulsa",
+      "fecha": "Tue, 22 Dec 26 07:08:00 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ilegal una operación militar de EEUU contra Cuba, dice congresista",
+      "resumen": "Washington, 22 dic (Prensa Latina) El presidente electo del Comité de Asuntos Exteriores de la Cámara de Representantes de Estados Unidos, Gregory Meeks, calificó de ilegal e innecesaria una eventual operación militar estadounidense contra Cuba. The post Ilegal una operación militar de EEUU contra C",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/22/ilegal-una-operacion-militar-de-eeuu-contra-cuba-dice-congresista/",
+      "destacada": false,
+      "tema": "ilegal",
+      "fecha": "Tue, 22 Dec 2026 06:40:41 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La amenaza como arma: así opera la guerra psicológica contra Cuba",
+      "resumen": "Entre el 11 y el 21 de diciembre, una cadena de filtraciones de funcionarios anónimos de Washington instaló en la conversación digital la idea de una agresión militar inminente contra Cuba. El Observatorio de Medios de Cubadebate analizó cómo se construyó esa percepción, quién la amplificó y qué que",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/22/la-amenaza-como-arma-asi-opera-la-guerra-psicologica-contra-cuba/",
+      "destacada": false,
+      "tema": "amenaza",
+      "fecha": "Tue, 22 Dec 2026 04:51:49 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cubana a Díaz-Canel: ¿Qué felicidad? El optimismo no se come",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348880-cubana-diaz-canel-felicidad-optimismo-come",
+      "destacada": false,
+      "tema": "cubana",
+      "fecha": "Tue, 22 Dec 2026 04:27:28 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La escuela sin candado",
+      "resumen": "Redelio Rivero Valdés empezó a dirigir su escuela antes de que existiera. La vio levantarse en Campo Florido, en el municipio habanero de Habana del Este, y el 5 de junio de 2002 abrió sus puertas con 240 alumnos. Hoy son 415. Él sigue allí. De niño tenía en su casa de la playa de Guanabo una pizarr",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/22/la-escuela-sin-candado/",
+      "destacada": false,
+      "tema": "escuela",
+      "fecha": "Tue, 22 Dec 2026 04:08:39 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Cuánta energía recibe Cuba de EE.UU.? PolitiFact cuestiona la cifra del 80% de Marco Rubio",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348891-cuanta-energia-recibe-cuba-eeuu-politifact-cuestiona",
+      "destacada": false,
+      "tema": "cuánta",
+      "fecha": "Tue, 22 Dec 2026 04:06:33 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Alba Margarita Cortina: memoria de una brigadista",
+      "resumen": "Alba Margarita Cortina fue una de las jóvenes que llevó la enseñanza hasta los rincones más apartados de Cuba. En 1961, en medio de la Campaña de Alfabetización, también vivió la invasión por Playa Girón y, meses después, tuvo el honor de izar la bandera que proclamó al país Territorio Libre de Anal",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/22/alba-margarita-cortina-memoria-de-una-brigadista/",
+      "destacada": false,
+      "tema": "margarita",
+      "fecha": "Tue, 22 Dec 2026 04:05:30 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Banco Central debate banca moderna, digital y confiable en taller científico rumbo a 2027",
+      "resumen": "Este lunes sesionó en el Hotel Habana Libre de esta capital la primera jornada del Taller Científico “Hacia una banca moderna, proactiva y confiable”, con la presencia de la ministra presidente del Banco Central de Cuba (BCC), Juana Lilia Delgado Portal, precisó la institución financiera desde su we",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/22/banco-central-debate-banca-moderna-digital-y-confiable-en-taller-cientifico-rumbo-a-2027/",
+      "destacada": false,
+      "tema": "banco",
+      "fecha": "Tue, 22 Dec 2026 04:03:57 +0000",
+      "id": 19
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "¿Importa el estado donde ICE detiene a los cubanos? Varios fallos judiciales revelan la diferencia",
+      "titulo": "Embajada de EE.UU. en Cuba suspenderá servicios consulares de rutina durante Navidad y fin de año",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e208933-s27061-nid348863-importa-estado-donde-ice-detiene-cubanos-varios",
-      "destacada": true,
-      "tema": "importa",
-      "fecha": "Tue, 22 Dec 2026 01:09:26 +0100",
-      "id": 1
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348895-embajada-eeuu-cuba-suspendera-servicios-consulares",
+      "destacada": false,
+      "tema": "embajada",
+      "fecha": "Tue, 22 Dec 2026 03:17:10 +0100",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. desplegará marines en Guantánamo para ejercicios militares en plena campaña de presión contra Cuba, según ABC News",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348897-eeuu-desplegara-marines-guantanamo-ejercicios",
+      "destacada": false,
+      "tema": "desplegará",
+      "fecha": "Tue, 22 Dec 2026 03:06:43 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuando tu madre cubana llega a España y quiere secar el blúmer detrás del refrigerador",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u208487-e208487-s27065-nid348894-cuando-madre-cubana-llega-espana-quiere-secar",
+      "destacada": false,
+      "tema": "madre",
+      "fecha": "Tue, 22 Dec 2026 02:17:24 +0100",
+      "id": 22
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Arturo O’Farrill compartirá en la UNEAC sobre jazz latino y afrocubano",
+      "resumen": "La Unión de Escritores y Artistas de Cuba (UNEAC) invita a un encuentro especial con el pianista, compositor y director de orquesta Arturo O’Farrill, figura imprescindible del jazz latino y afrocubano contemporáneo. La cita será el martes 22 de diciembre, a las 4:30 p. m., en la Sala Villena de la U",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/arturo-ofarrill-compartira-en-la-uneac-sobre-jazz-latino-y-afrocubano/",
+      "destacada": false,
+      "tema": "apagones",
+      "fecha": "Tue, 22 Dec 2026 02:06:24 +0000",
+      "id": 23
     },
     {
       "categoria": "economia",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Cubana sale de compras por Navidad y alucina con el precio de las uvas: ¡15,000 pesos!",
+      "titulo": "Así cierra el mercado informal en Cuba: el dólar finaliza la jornada estable y el euro se congela",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u208487-e208487-s27061-nid348885-cubana-sale-compras-navidad-alucina-precio-uvas",
-      "destacada": true,
-      "tema": "cubana",
-      "fecha": "Tue, 22 Dec 2026 01:01:51 +0100",
-      "id": 2
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348893-asi-cierra-mercado-informal-cuba-dolar-finaliza",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Tue, 22 Dec 2026 01:49:13 +0100",
+      "id": 24
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Presidente de la Cámara de Representantes de EE.UU. sobre Cuba: Trump «tiene acceso a información que a veces los miembros del Congreso no tienen»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e208933-s27061-nid348890-presidente-camara-representantes-eeuu-cuba-trump",
+      "destacada": false,
+      "tema": "presidente",
+      "fecha": "Tue, 22 Dec 2026 01:42:06 +0100",
+      "id": 25
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El temblor, la defensa y la resiliencia de Cuba",
+      "resumen": "No sabemos qué pasará en los próximos meses. Sabemos que cuando regresemos encontraremos a las mismas personas, en su lugar, haciendo lo que la historia, la Patria y su deber les hayan llamado a hacer. Y mientras tanto la vida sigue, la cosecha de café no se detiene. Hoy más que nunca está claro que",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/21/el-temblor-la-defensa-y-la-resiliencia-de-cuba/",
+      "destacada": false,
+      "tema": "temblor",
+      "fecha": "Tue, 22 Dec 2026 01:37:41 +0000",
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Congresista de EE.UU. prevé acciones contra Cuba similares a las ejecutadas en Venezuela «en un futuro próximo»",
+      "titulo": "Cuba al Día",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348888-congresista-eeuu-preve-acciones-contra-cuba",
-      "destacada": true,
-      "tema": "congresista",
-      "fecha": "Tue, 22 Dec 2026 00:55:52 +0100",
-      "id": 3
+      "enlace_original": "https://www.martinoticias.com/a/485837.html",
+      "destacada": false,
+      "tema": "",
+      "fecha": "Tue, 22 Dec 2026 00:05:30 -0500",
+      "id": 27
     },
     {
       "categoria": "energia",
@@ -50,36 +362,10 @@
       "resumen": "El Cuerpo de la Guardia Revolucionaria Islámica de Irán (CGRI) comunicó que la noche del lunes al martes atacó la base aérea Ali Al Salem, en Kuwait, que alberga a fuerzas estadounidenses. The post Guardia Revolucionaria de Irán responde a EE. UU. y ataca base aérea en Kuwait first appeared on Cubad",
       "imagen_url": "",
       "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/guardia-revolucionaria-de-iran-responde-a-ee-uu-y-ataca-base-aerea-en-kuwait/",
-      "destacada": true,
+      "destacada": false,
       "tema": "guardia",
       "fecha": "Mon, 21 Dec 2026 23:53:16 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Quiso regresar a Cuba, el régimen se negó a recibirlo y ahora interviene la justicia",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208933-s27061-nid348855-quiso-regresar-cuba-regimen-nego-recibirlo-ahora",
-      "destacada": true,
-      "tema": "quiso",
-      "fecha": "Mon, 21 Dec 2026 23:44:19 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "MININT difunde video de preparación militar en plena tensión con EE.UU.: «¡La defensa de Cuba no se negocia!»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199291-s27061-nid348881-minint-difunde-video-preparacion-militar-plena",
-      "destacada": false,
-      "tema": "minint",
-      "fecha": "Mon, 21 Dec 2026 23:44:08 +0100",
-      "id": 6
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -92,20 +378,20 @@
       "destacada": false,
       "tema": "doble",
       "fecha": "Mon, 21 Dec 2026 23:41:29 +0100",
-      "id": 7
+      "id": 29
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "categoria": "transporte",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Que defiendan ellos sus privilegios: Cuba no va a morir por el régimen",
-      "resumen": "",
+      "titulo": "La libertad es una librería",
+      "resumen": "El verso de Joan Margarit, “La libertad es una librería”, da título a este podcast cuyo sentido es el de animar a la lectura y a crearnos una librería itinerante que viaje en nosotros. Esta quinta temporada tratará de libros sobre la gran literatura, cubana y universal.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u209407-e192519-s27068-nid348879-defiendan-ellos-sus-privilegios-cuba-morir",
+      "enlace_original": "https://www.martinoticias.com/a/485762.html",
       "destacada": false,
-      "tema": "defiendan",
-      "fecha": "Mon, 21 Dec 2026 23:24:42 +0100",
-      "id": 8
+      "tema": "libertad",
+      "fecha": "Mon, 21 Dec 2026 23:00:00 -0500",
+      "id": 30
     },
     {
       "categoria": "energia",
@@ -118,7 +404,7 @@
       "destacada": false,
       "tema": "mucho",
       "fecha": "Mon, 21 Dec 2026 22:32:07 +0000",
-      "id": 9
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -131,33 +417,20 @@
       "destacada": false,
       "tema": "guantánamo",
       "fecha": "Mon, 21 Dec 2026 21:23:53 +0000",
-      "id": 10
+      "id": 32
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;Decimos no a la intervención militar contra Cuba y pedimos acabar con el bloqueo, particularmente el último, el energético&quot;: Claudia Sheinbaum",
-      "resumen": "La presidenta de México, Claudia Sheinbaum, rechazó una intervención militar en la isla, mientra...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126838-decimos-no-a-la-intervencion-militar-contra-cuba-y-pedimos-acabar-con-el-bloqueo-particularmente-el-ultimo-el-energetico-claudia-sheinbaum.jpg?t=1797884359",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261221/126838/126838-decimos-no-a-la-intervencion-militar-contra-cuba-y-pedimos-acabar-con-el-bloqueo-particularmente-el-ultimo-el-energetico-claudia-sheinbaum",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Barbacoa de Pepe",
+      "resumen": "La Barbacoa de Pepe es un muestrario de la nostalgia cubana con datos y curiosidades de los temas más variados, para la audiencia cubana. También trataremos temas internacionales y locales, siempre con el fin de educar al Cubano de la Isla. Con la elocuencia de Pepe Forte.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/485755.html",
       "destacada": false,
-      "tema": "decimos",
-      "fecha": "Mon, 21 Dec 26 21:15:00 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "EE.UU.: Senadores demócratas impulsan ley contra una acción militar en Cuba",
-      "resumen": "La advertencia se conoció mediante una declaración en la que los congresistas situaron la maniobra ...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126837-ee-uu-senadores-democratas-impulsan-ley-contra-una-accion-militar-en-cuba.jpg?t=1797884112",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261221/126837/126837-ee-uu-senadores-democratas-impulsan-ley-contra-una-accion-militar-en-cuba",
-      "destacada": false,
-      "tema": "senadores",
-      "fecha": "Mon, 21 Dec 26 21:11:00 +0100",
-      "id": 12
+      "tema": "barbacoa",
+      "fecha": "Mon, 21 Dec 2026 21:00:00 -0500",
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -170,20 +443,7 @@
       "destacada": false,
       "tema": "vuelan",
       "fecha": "Mon, 21 Dec 2026 20:41:04 +0000",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "México llama a evitar intervención militar en Cuba y exige el fin del bloqueo energético",
-      "resumen": "La presidenta de México hizo un llamado a que “no haya intervención militar en Cuba”, advirtió que “las intervenciones no llevan a nada bueno nunca” y exigió acabar con el bloqueo y con el cerco energético impuesto por Washington a la Isla. Durante su habitual conferencia de prensa la mandataria ins",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/mexico-llama-a-evitar-intervencion-militar-en-cuba-y-exige-el-fin-del-bloqueo-energetico/",
-      "destacada": false,
-      "tema": "méxico",
-      "fecha": "Mon, 21 Dec 2026 20:38:47 +0000",
-      "id": 14
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -196,20 +456,7 @@
       "destacada": false,
       "tema": "sherritt",
       "fecha": "Mon, 21 Dec 2026 20:30:20 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Movimiento de Solidaridad con Cuba en Chile convoca marcha por la paz el 4 de enero",
-      "resumen": "El Movimiento de Solidaridad con Cuba en Chile convocó a una marcha por la paz para expresar su respaldo a la Isla, que enfrenta hoy las amenazas de una intervención militar por parte de Estados Unidos. La manifestación tendrá lugar el 4 de enero en el céntrico Paseo Ahumada, de Santiago de Chile, b",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/movimiento-de-solidaridad-con-cuba-en-chile-convoca-marcha-por-la-paz-el-4-de-enero/",
-      "destacada": false,
-      "tema": "movimiento",
-      "fecha": "Mon, 21 Dec 2026 20:26:58 +0000",
-      "id": 16
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -222,20 +469,7 @@
       "destacada": false,
       "tema": "conrado",
       "fecha": "Mon, 21 Dec 2026 20:11:54 +0100",
-      "id": 17
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 8:00 PM",
-      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485754.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Mon, 21 Dec 2026 20:00:00 -0500",
-      "id": 18
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -248,7 +482,7 @@
       "destacada": false,
       "tema": "jóvenes",
       "fecha": "Mon, 21 Dec 2026 19:28:06 GMT",
-      "id": 19
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -261,7 +495,7 @@
       "destacada": false,
       "tema": "aguas",
       "fecha": "Mon, 21 Dec 2026 19:26:12 +0000",
-      "id": 20
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -274,7 +508,7 @@
       "destacada": false,
       "tema": "política",
       "fecha": "Mon, 21 Dec 2026 19:22:20 +0000",
-      "id": 21
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -287,20 +521,7 @@
       "destacada": false,
       "tema": "oscura",
       "fecha": "Mon, 21 Dec 2026 19:12:41 -0500",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La guerra de las noticias",
-      "resumen": "En medio de nuevas medidas económicas, reveladoras de las intenciones estranguladoras al pueblo cubano, el coro mediático recrudece su bombardeo especulativo",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-21/la-guerra-de-las-noticias-21-12-2026-19-12-32",
-      "destacada": false,
-      "tema": "guerra",
-      "fecha": "Mon, 21 Dec 2026 19:12:32 -0500",
-      "id": 23
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -313,7 +534,7 @@
       "destacada": false,
       "tema": "jorge",
       "fecha": "Mon, 21 Dec 2026 19:05:25 +0000",
-      "id": 24
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -326,7 +547,7 @@
       "destacada": false,
       "tema": "newsweek",
       "fecha": "Mon, 21 Dec 2026 19:00:42 +0000",
-      "id": 25
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -339,7 +560,7 @@
       "destacada": false,
       "tema": "ángeles",
       "fecha": "Mon, 21 Dec 2026 18:56:25 +0000",
-      "id": 26
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -352,7 +573,7 @@
       "destacada": false,
       "tema": "tramas",
       "fecha": "Mon, 21 Dec 2026 18:49:54 +0000",
-      "id": 27
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -365,7 +586,7 @@
       "destacada": false,
       "tema": "nueva",
       "fecha": "Mon, 21 Dec 2026 18:49:25 +0000",
-      "id": 28
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -378,20 +599,7 @@
       "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Mon, 21 Dec 2026 18:45:10 +0100",
-      "id": 29
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Florida reporta un aumento de casos de dengue en viajeros procedentes de Cuba (VIDEO)",
-      "resumen": "Florida reportó 55 nuevos casos de dengue en viajeros procedentes de Cuba durante la semana del 6 al 12 de diciembre, lo que eleva a 520 la cifra total de contagios vinculados a la isla en lo que va de 2026, y coincide con el aumento de los viajes por la temporada de fin de año.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/florida-reporta-un-aumento-de-casos-de-dengue-en-viajeros-procedentes-de-cuba-video/488254.html",
-      "destacada": false,
-      "tema": "florida",
-      "fecha": "Mon, 21 Dec 2026 18:18:59 -0500",
-      "id": 30
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -404,7 +612,7 @@
       "destacada": false,
       "tema": "seguridad",
       "fecha": "Mon, 21 Dec 2026 18:12:05 +0000",
-      "id": 31
+      "id": 47
     },
     {
       "categoria": "salud",
@@ -417,72 +625,7 @@
       "destacada": false,
       "tema": "paneles",
       "fecha": "Mon, 21 Dec 2026 18:00:54 +0100",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Rubio sanciona a la red financiera del régimen cubano",
-      "resumen": "El Departamento de Estado de EEUU anunció sanciones contra cinco personas y 11 entidades vinculadas con la red financiera y energética que sostiene al régimen cubano, en una nueva ofensiva contra lo que define como mecanismos de evasión de sanciones y represión interna.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/rubio-sanciona-la-red-financiera-del-r%c3%a9gimen-cubano/488256.html",
-      "destacada": false,
-      "tema": "rubio",
-      "fecha": "Mon, 21 Dec 2026 17:53:57 -0500",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba al día",
-      "resumen": "¿Para qué busca el Cangrejo al secretario Rubio? ¿Cuál es la propuesta? Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro, habria llamado personalmente a figuras del exilio cubano para que lo ayuden a comunicarse con Marco Rubio, según cuatro fuentes de Martí Noticias.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/cuba-al-d%c3%ada/488255.html",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Mon, 21 Dec 2026 17:41:52 -0500",
-      "id": 34
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Organización catalana Alkaria entrega donaciones de equipos de energía renovable y medicamentos a provincia de Villa Clara",
-      "resumen": "Santa Clara, Cuba, 21 dic (Prensa Latina) La Organización no gubernamental (ONG) catalana Alkaria ap...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126836-organizacion-catalana-alkaria-entrega-donaciones-de-equipos-de-energia-renovable-y-medicamentos-a-provincia-de-villa-clara.jpg?t=1797870719",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261221/126836/126836-organizacion-catalana-alkaria-entrega-donaciones-de-equipos-de-energia-renovable-y-medicamentos-a-provincia-de-villa-clara",
-      "destacada": false,
-      "tema": "organización",
-      "fecha": "Mon, 21 Dec 26 17:30:00 +0100",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "China llama a Estados Unidos a cesar bloqueo y amenazas contra Cuba",
-      "resumen": "El portavoz del Ministerio de Relaciones Exteriores chino, Guo Jiakun, condenó las medidas coercitiv...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126835-china-llama-a-estados-unidos-a-cesar-bloqueo-y-amenazas-contra-cuba.jpg?t=1797870589",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261221/126835/126835-china-llama-a-estados-unidos-a-cesar-bloqueo-y-amenazas-contra-cuba",
-      "destacada": false,
-      "tema": "china",
-      "fecha": "Mon, 21 Dec 26 17:27:00 +0100",
-      "id": 36
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 5:00 PM",
-      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485748.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Mon, 21 Dec 2026 17:00:30 -0500",
-      "id": 37
+      "id": 48
     },
     {
       "categoria": "economia",
@@ -495,20 +638,7 @@
       "destacada": false,
       "tema": "puertas",
       "fecha": "Mon, 21 Dec 2026 16:54:13 GMT",
-      "id": 38
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba economía 2026, en números rojos",
-      "resumen": "Cuba cierra 2026 como la peor economía de la región, superando incluso a Haití y la proyección para 2027 es -5.2% de crecimiento del Producto Interno Bruto, según la CEPAL, una predicción diametralmente opuesta a la expresada el oficialismo castrista.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/cuba-economia-2026-en-numeros-rojos/488251.html",
-      "destacada": false,
-      "tema": "economía",
-      "fecha": "Mon, 21 Dec 2026 16:31:22 -0500",
-      "id": 39
+      "id": 49
     },
     {
       "categoria": "energia",
@@ -521,7 +651,7 @@
       "destacada": false,
       "tema": "cuenta",
       "fecha": "Mon, 21 Dec 2026 15:28:39 +0100",
-      "id": 40
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -534,7 +664,7 @@
       "destacada": false,
       "tema": "pugna",
       "fecha": "Mon, 21 Dec 2026 14:17:25 +0100",
-      "id": 41
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -547,7 +677,7 @@
       "destacada": false,
       "tema": "demócratas",
       "fecha": "Mon, 21 Dec 2026 14:07:46 +0000",
-      "id": 42
+      "id": 52
     },
     {
       "categoria": "economia",
@@ -560,7 +690,7 @@
       "destacada": false,
       "tema": "esencial",
       "fecha": "Mon, 21 Dec 2026 14:01:30 +0000",
-      "id": 43
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -573,7 +703,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Mon, 21 Dec 2026 14:01:25 +0100",
-      "id": 44
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -586,46 +716,7 @@
       "destacada": false,
       "tema": "sulmira",
       "fecha": "Mon, 21 Dec 2026 13:46:56 +0000",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Silvio Rodríguez, Chico Buarque y Carol Proner se suman al Manifiesto Bolivariano por Nuestra América (+Para adherirse)",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126832-silvio-rodriguez-chico-buarque-y-carol-proner-se-suman-al-manifiesto-bolivariano-por-nuestra-america-para-adherirse.jpg?t=1797856837",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261221/126832/126832-silvio-rodriguez-chico-buarque-y-carol-proner-se-suman-al-manifiesto-bolivariano-por-nuestra-america-para-adherirse",
-      "destacada": false,
-      "tema": "silvio",
-      "fecha": "Mon, 21 Dec 26 13:38:00 +0100",
-      "id": 46
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;El pueblo argentino está con Cuba, independientemente de las decisiones del gobierno de Milei&quot;",
-      "resumen": "Video: @videoserrete.- Activistas argentinos destacan resistencia del pueblo cubano ante la escalada...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126831-el-pueblo-argentino-esta-con-cuba-independientemente-de-las-decisiones-del-gobierno-de-milei.jpg?t=1797856404",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261221/126831/126831-el-pueblo-argentino-esta-con-cuba-independientemente-de-las-decisiones-del-gobierno-de-milei",
-      "destacada": false,
-      "tema": "pueblo",
-      "fecha": "Mon, 21 Dec 26 13:29:00 +0100",
-      "id": 47
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Sindicalistas cubanos: diez años de denuncias, siete exámenes en la OIT y el régimen no cede",
-      "resumen": "La ASIC cumple diez años de denuncias ante la OIT sin que el régimen la reconozca. Siete informes, ninguna respuesta y represión organizada. #Cuba #LibertadSindical",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1797855398_70363.html",
-      "destacada": false,
-      "tema": "sindicalistas",
-      "fecha": "Mon, 21 Dec 2026 13:16:38 +0100",
-      "id": 48
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -638,20 +729,20 @@
       "destacada": false,
       "tema": "sobrevivientes",
       "fecha": "Mon, 21 Dec 2026 12:36:29 +0000",
-      "id": 49
+      "id": 56
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Ballet Nacional de Cuba presenta La magia de la danza en el Teatro Nacional",
-      "resumen": "Tras su gira por Vietnam, la compañía ofrecerá tres funciones los días 30 de diciembre, 1 y 3 de enero, bajo la dirección de Viengsay Valdés",
+      "categoria": "politica",
+      "fuente": "https://giron.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Un pueblo unido, preparado y consciente de por qué lucha, es invencible",
+      "resumen": "Discurso pronunciado por Miguel Mario Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, en la clausura...",
       "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cultura/2026-12-21/ballet-nacional-de-cuba-presenta-la-magia-de-la-danza-en-el-teatro-nacional-21-12-2026-12-12-24",
+      "enlace_original": "https://giron.cu/2026/12/21/discurso-1-pueblo-unido-preparado/",
       "destacada": false,
-      "tema": "ballet",
-      "fecha": "Mon, 21 Dec 2026 12:12:24 -0500",
-      "id": 50
+      "tema": "pueblo",
+      "fecha": "Mon, 21 Dec 2026 12:10:00 +0000",
+      "id": 57
     },
     {
       "categoria": "politica",
@@ -664,20 +755,20 @@
       "destacada": false,
       "tema": "canelopedia",
       "fecha": "Mon, 21 Dec 2026 11:31:02 GMT",
-      "id": 51
+      "id": 58
     },
     {
       "categoria": "sociedad",
       "fuente": "https://www.granma.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Reunión en Los Ángeles denuncia las amenazas militares de EE. UU. contra Cuba.",
+      "titulo": "Reunión en Los Ángeles denuncia las amenazas militares de EE. UU. contra Cuba",
       "resumen": "Un grupo de 45 personas se reunió en Los Ángeles para denunciar las amenazas militares de Estados Unidos contra Cuba",
       "imagen_url": "",
       "enlace_original": "http://www.granma.cu/mundo/2026-12-21/reunion-en-los-angeles-denuncia-las-amenazas-militares-de-ee-uu-contra-cuba-21-12-2026-11-12-35",
       "destacada": false,
       "tema": "reunión",
       "fecha": "Mon, 21 Dec 2026 11:12:35 -0500",
-      "id": 52
+      "id": 59
     },
     {
       "categoria": "salud",
@@ -690,7 +781,7 @@
       "destacada": false,
       "tema": "doctor",
       "fecha": "Mon, 21 Dec 2026 10:48:58 +0000",
-      "id": 53
+      "id": 60
     },
     {
       "categoria": "sociedad",
@@ -703,59 +794,7 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Mon, 21 Dec 2026 09:12:59 -0500",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "G20, Epstein y Cuba: las tensiones que marcan la agenda de Estados Unidos",
-      "resumen": "Al Mayadeen Español.- La cumbre del G20 en Miami concluyó con una declaración sobre crecimiento econ...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126827-g20-epstein-y-cuba-las-tensiones-que-marcan-la-agenda-de-estados-unidos.jpg?t=1797832477",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261221/126827/126827-g20-epstein-y-cuba-las-tensiones-que-marcan-la-agenda-de-estados-unidos",
-      "destacada": false,
-      "tema": "epstein",
-      "fecha": "Mon, 21 Dec 26 06:53:00 +0100",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cubanas y cubanos responden a las amenazas de invasión",
-      "resumen": "Belly of The Beast Cuba",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126826-cubanas-y-cubanos-responden-a-las-amenazas-de-invasion.jpg?t=1797832336",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261221/126826/126826-cubanas-y-cubanos-responden-a-las-amenazas-de-invasion",
-      "destacada": false,
-      "tema": "cubanas",
-      "fecha": "Mon, 21 Dec 26 06:52:00 +0100",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Educar",
-      "resumen": "La Campaña de Alfabetización de 1961 constituye una de las mayores epopeyas de la Revolución Cubana, símbolo de emancipación, compromiso popular y transformación cultural de la nación",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261220/educar/",
-      "destacada": false,
-      "tema": "educar",
-      "fecha": "Mon, 21 Dec 2026 03:22:03 +0000",
-      "id": 57
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Rodilla en tierra por la salud",
-      "resumen": "En el Día Internacional de la Cobertura Sa­nitaria Universal, el secretario general del Congreso de Sindicatos de Gran Bretaña, Paul Nowak, se soli­darizó con el pueblo de Cuba",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261220/rodilla-en-tierra-por-la-salud/",
-      "destacada": false,
-      "tema": "rodilla",
-      "fecha": "Mon, 21 Dec 2026 03:09:33 +0000",
-      "id": 58
+      "id": 61
     }
   ]
 }
