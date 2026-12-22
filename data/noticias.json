@@ -1,8 +1,372 @@
 {
-  "fecha": "2026-12-21",
-  "hora": "18:27",
-  "total": 50,
+  "fecha": "2026-12-22",
+  "hora": "01:07",
+  "total": 58,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Importa el estado donde ICE detiene a los cubanos? Varios fallos judiciales revelan la diferencia",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e208933-s27061-nid348863-importa-estado-donde-ice-detiene-cubanos-varios",
+      "destacada": true,
+      "tema": "importa",
+      "fecha": "Tue, 22 Dec 2026 01:09:26 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cubana sale de compras por Navidad y alucina con el precio de las uvas: ¡15,000 pesos!",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u208487-e208487-s27061-nid348885-cubana-sale-compras-navidad-alucina-precio-uvas",
+      "destacada": true,
+      "tema": "cubana",
+      "fecha": "Tue, 22 Dec 2026 01:01:51 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Congresista de EE.UU. prevé acciones contra Cuba similares a las ejecutadas en Venezuela «en un futuro próximo»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199291-s27061-nid348888-congresista-eeuu-preve-acciones-contra-cuba",
+      "destacada": true,
+      "tema": "congresista",
+      "fecha": "Tue, 22 Dec 2026 00:55:52 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Guardia Revolucionaria de Irán responde a EE. UU. y ataca base aérea en Kuwait",
+      "resumen": "El Cuerpo de la Guardia Revolucionaria Islámica de Irán (CGRI) comunicó que la noche del lunes al martes atacó la base aérea Ali Al Salem, en Kuwait, que alberga a fuerzas estadounidenses. The post Guardia Revolucionaria de Irán responde a EE. UU. y ataca base aérea en Kuwait first appeared on Cubad",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/guardia-revolucionaria-de-iran-responde-a-ee-uu-y-ataca-base-aerea-en-kuwait/",
+      "destacada": true,
+      "tema": "guardia",
+      "fecha": "Mon, 21 Dec 2026 23:53:16 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Quiso regresar a Cuba, el régimen se negó a recibirlo y ahora interviene la justicia",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e208933-s27061-nid348855-quiso-regresar-cuba-regimen-nego-recibirlo-ahora",
+      "destacada": true,
+      "tema": "quiso",
+      "fecha": "Mon, 21 Dec 2026 23:44:19 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "MININT difunde video de preparación militar en plena tensión con EE.UU.: «¡La defensa de Cuba no se negocia!»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199291-s27061-nid348881-minint-difunde-video-preparacion-militar-plena",
+      "destacada": false,
+      "tema": "minint",
+      "fecha": "Mon, 21 Dec 2026 23:44:08 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La doble jugada de EEUU al sancionar las importaciones cubanas de tecnología solar de China",
+      "resumen": "Un examen cuidadoso de la intención implícita de #EEUU en su presión contra el régimen de #Cuba permite apreciar por qué incluye en su lista negra a empresas de #China.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797892889_70375.html",
+      "destacada": false,
+      "tema": "doble",
+      "fecha": "Mon, 21 Dec 2026 23:41:29 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Que defiendan ellos sus privilegios: Cuba no va a morir por el régimen",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u209407-e192519-s27068-nid348879-defiendan-ellos-sus-privilegios-cuba-morir",
+      "destacada": false,
+      "tema": "defiendan",
+      "fecha": "Mon, 21 Dec 2026 23:24:42 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Con mucho por darnos",
+      "resumen": "Pinar del Río – Río Feo, una barriada situada en la carretera que une a la ciudad de Pinar del Río con el municipio de San Juan y Martínez, fue el sitio en el que transcurrieron los primeros años de la vida de Caridad Bravo Abreu, Heroína del Trabajo de la República de Cuba. Eran [&#8230;]",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261221/con-mucho-por-darnos/",
+      "destacada": false,
+      "tema": "mucho",
+      "fecha": "Mon, 21 Dec 2026 22:32:07 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Guantánamo conquista tres premios Memoria Viva 2026",
+      "resumen": "Tres tradiciones de Guantánamo figuran entre los premios Memoria Viva 2026, que otorga el Instituto Cubano de Investigación Cultural Juan Marinello a quienes contribuyen a preservar la cultura popular. El Alto Oriente sobresalió en la nómina de laureados, tras evaluar 62 propuestas, lo que demuestra",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/guantanamo-conquista-tres-premios-memoria-viva-2026/",
+      "destacada": false,
+      "tema": "guantánamo",
+      "fecha": "Mon, 21 Dec 2026 21:23:53 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "&quot;Decimos no a la intervención militar contra Cuba y pedimos acabar con el bloqueo, particularmente el último, el energético&quot;: Claudia Sheinbaum",
+      "resumen": "La presidenta de México, Claudia Sheinbaum, rechazó una intervención militar en la isla, mientra...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126838-decimos-no-a-la-intervencion-militar-contra-cuba-y-pedimos-acabar-con-el-bloqueo-particularmente-el-ultimo-el-energetico-claudia-sheinbaum.jpg?t=1797884359",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261221/126838/126838-decimos-no-a-la-intervencion-militar-contra-cuba-y-pedimos-acabar-con-el-bloqueo-particularmente-el-ultimo-el-energetico-claudia-sheinbaum",
+      "destacada": false,
+      "tema": "decimos",
+      "fecha": "Mon, 21 Dec 26 21:15:00 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "EE.UU.: Senadores demócratas impulsan ley contra una acción militar en Cuba",
+      "resumen": "La advertencia se conoció mediante una declaración en la que los congresistas situaron la maniobra ...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126837-ee-uu-senadores-democratas-impulsan-ley-contra-una-accion-militar-en-cuba.jpg?t=1797884112",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261221/126837/126837-ee-uu-senadores-democratas-impulsan-ley-contra-una-accion-militar-en-cuba",
+      "destacada": false,
+      "tema": "senadores",
+      "fecha": "Mon, 21 Dec 26 21:11:00 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Vuelan a La Habana casi 70 cubanos que estuvieron varados 12 horas en Cancún por culpa de Viva Aerobus",
+      "resumen": "La aerolínea tiene un pésimo historial por retrasos, problemas con el equipaje y negativas de abordaje",
+      "imagen_url": "https://static.14ymedio.com/clip/f9be2f0d-7a32-4baf-b784-29d57f6b0a88_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/migracion/vuelan-habana-70-cubanos-estuvieron_1_1134794.html",
+      "destacada": false,
+      "tema": "vuelan",
+      "fecha": "Mon, 21 Dec 2026 20:41:04 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "México llama a evitar intervención militar en Cuba y exige el fin del bloqueo energético",
+      "resumen": "La presidenta de México hizo un llamado a que “no haya intervención militar en Cuba”, advirtió que “las intervenciones no llevan a nada bueno nunca” y exigió acabar con el bloqueo y con el cerco energético impuesto por Washington a la Isla. Durante su habitual conferencia de prensa la mandataria ins",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/mexico-llama-a-evitar-intervencion-militar-en-cuba-y-exige-el-fin-del-bloqueo-energetico/",
+      "destacada": false,
+      "tema": "méxico",
+      "fecha": "Mon, 21 Dec 2026 20:38:47 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Sherritt pone fecha a la probable reactivación de sus negocios en Cuba",
+      "resumen": "La minera canadiense #SherrittInternational gana tiempo y oxígeno, pero aún necesita una fuerte inyección de capital y permisos de #EEUU para restablecer sus operaciones en #Cuba.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797881420_70374.html",
+      "destacada": false,
+      "tema": "sherritt",
+      "fecha": "Mon, 21 Dec 2026 20:30:20 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Movimiento de Solidaridad con Cuba en Chile convoca marcha por la paz el 4 de enero",
+      "resumen": "El Movimiento de Solidaridad con Cuba en Chile convocó a una marcha por la paz para expresar su respaldo a la Isla, que enfrenta hoy las amenazas de una intervención militar por parte de Estados Unidos. La manifestación tendrá lugar el 4 de enero en el céntrico Paseo Ahumada, de Santiago de Chile, b",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/movimiento-de-solidaridad-con-cuba-en-chile-convoca-marcha-por-la-paz-el-4-de-enero/",
+      "destacada": false,
+      "tema": "movimiento",
+      "fecha": "Mon, 21 Dec 2026 20:26:58 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "José Conrado Rodríguez sobre una posible acción exterior: 'No hay otra salida'",
+      "resumen": "El histórico sacerdote #JoséConrado habla con DIARIO DE CUBA sobre la tragedia humanitaria de #Cuba y el papel de la #IglesiaCatólica.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797880314_70372.html",
+      "destacada": false,
+      "tema": "conrado",
+      "fecha": "Mon, 21 Dec 2026 20:11:54 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Noticiero de Radio Martí 8:00 PM",
+      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/485754.html",
+      "destacada": false,
+      "tema": "noticiero",
+      "fecha": "Mon, 21 Dec 2026 20:00:00 -0500",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.bc.gob.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Jóvenes exponen su compromiso y visión de la banca cubana",
+      "resumen": "Panel dedicado a la juventud bancaria durante taller del BCC, devela criterios sobre el presente y futuro del sector, el compromiso de las nuevas generaciones con el Sistema Bancario y Financiero y los retos que asumen en el perfeccionamiento de las normativas del Eje 11.",
+      "imagen_url": "",
+      "enlace_original": "https://www.bc.gob.cu/media/noticias/jovenes-exponen-su-compromiso-y-vision-de-la-banca",
+      "destacada": false,
+      "tema": "jóvenes",
+      "fecha": "Mon, 21 Dec 2026 19:28:06 GMT",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Aguas de La Habana informa sobre avería en Cuenca Sur",
+      "resumen": "Una avería de gran magnitud en la conductora principal de 78¨ de #CuencaSur, en la Finca de Manresa, ha generando afectaciones en el abasto de agua en la totalidad de los municipios del centro de la ciudad y zonas de Boyeros, por bajas presiones, por lo que se hace necesario realizar ajustes en los ",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/aguas-de-la-habana-informa-sobre-averia-en-cuenca-sur/",
+      "destacada": false,
+      "tema": "aguas",
+      "fecha": "Mon, 21 Dec 2026 19:26:12 +0000",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba tiene la política de visados más restrictiva de América Latina en pleno desplome turístico",
+      "resumen": "La Isla exige un visado previo a los titulares de 177 de los 198 pasaportes extranjeros analizados por Passport Reports",
+      "imagen_url": "https://static.14ymedio.com/clip/2a2a3891-ceb2-4bc5-a00d-c6362cf62a54_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/cuba-politica-visados-restrictiva-america-latina-desplome-turistico_1_1134787.html",
+      "destacada": false,
+      "tema": "política",
+      "fecha": "Mon, 21 Dec 2026 19:22:20 +0000",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La hora oscura de la ciberseguridad",
+      "resumen": "Para países como Cuba, la soberanía tecnológica pasa también por formar especialistas y desarrollar capacidades propias",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-21/la-hora-oscura-de-la-ciberseguridad-21-12-2026-19-12-41",
+      "destacada": false,
+      "tema": "oscura",
+      "fecha": "Mon, 21 Dec 2026 19:12:41 -0500",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La guerra de las noticias",
+      "resumen": "En medio de nuevas medidas económicas, reveladoras de las intenciones estranguladoras al pueblo cubano, el coro mediático recrudece su bombardeo especulativo",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-21/la-guerra-de-las-noticias-21-12-2026-19-12-32",
+      "destacada": false,
+      "tema": "guerra",
+      "fecha": "Mon, 21 Dec 2026 19:12:32 -0500",
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Jorge Olivera obtiene el primer premio del salón concurso nacional Post-it 2026",
+      "resumen": "Organizado por la galería Collage Habana, perteneciente al Fondo Cubano de Bienes Culturales, el salón concurso nacional Post-it atrajo en su decimotercera edición a más de 80 artistas noveles de todo el país",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261221/jorge-olivera-obtiene-el-primer-premio-del-salon-concurso-nacional-post-it-2026/",
+      "destacada": false,
+      "tema": "jorge",
+      "fecha": "Mon, 21 Dec 2026 19:05:25 +0000",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "'Newsweek' dibuja cinco escenarios de una posible intervención de EE UU en Cuba",
+      "resumen": "Desde una ofensiva aérea hasta una campaña de presión que precipite el colapso interno del régimen, la revista analiza las opciones de Washington",
+      "imagen_url": "https://static.14ymedio.com/clip/178a8003-29d1-426c-8770-47f1886f1d44_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/newsweek-dibuja-cinco-escenarios-posible-intervencion-ee-uu-cuba_1_1134783.html",
+      "destacada": false,
+      "tema": "newsweek",
+      "fecha": "Mon, 21 Dec 2026 19:00:42 +0000",
+      "id": 25
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Desde Los Ángeles, voces solidarias denuncian amenazas de EE. UU. contra Cuba",
+      "resumen": "Un encuentro convocado por el comité Manos fuera de Cuba reunió a 45 personas y combinó la denuncia de la política estadounidense con acciones de apoyo humanitario a la Isla",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261221/desde-los-angeles-voces-solidarias-denuncian-amenazas-de-ee-uu-contra-cuba/",
+      "destacada": false,
+      "tema": "ángeles",
+      "fecha": "Mon, 21 Dec 2026 18:56:25 +0000",
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Tramas Alimentarias, pegamento de las almas",
+      "resumen": "La cúpula de madera que crece en el Vedado, en calle 35, abrió sus puertas a fincas y proyectos que defienden la agroecología y la ecogastronomía La entrada Tramas Alimentarias, pegamento de las almas se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/tramas-alimentarias-pegamento-de-las-almas/",
+      "destacada": false,
+      "tema": "tramas",
+      "fecha": "Mon, 21 Dec 2026 18:49:54 +0000",
+      "id": 27
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Qué trae la nueva Ley del Sistema Tributario?",
+      "resumen": "El objetivo de la normativa es actualizar el marco regulatorio para dar respuesta a las transformaciones La entrada ¿Qué trae la nueva Ley del Sistema Tributario? se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/que-trae-la-nueva-ley-del-sistema-tributario/",
+      "destacada": false,
+      "tema": "nueva",
+      "fecha": "Mon, 21 Dec 2026 18:49:25 +0000",
+      "id": 28
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
@@ -11,10 +375,36 @@
       "resumen": "Los eurodiputados Adam Bielan, Carlo Fidanza, Mariusz Kamiński y Arkadiusz Mularczyk, de Conservadores y Reformistas Europeos, presentan un plan sobre la relación de la UE con el régimen cubano. Yaxys Cires, Carolina Barrero y Armando Ibarra opinan sobre la iniciativa.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797875110_70369.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Mon, 21 Dec 2026 18:45:10 +0100",
-      "id": 1
+      "id": 29
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Florida reporta un aumento de casos de dengue en viajeros procedentes de Cuba (VIDEO)",
+      "resumen": "Florida reportó 55 nuevos casos de dengue en viajeros procedentes de Cuba durante la semana del 6 al 12 de diciembre, lo que eleva a 520 la cifra total de contagios vinculados a la isla en lo que va de 2026, y coincide con el aumento de los viajes por la temporada de fin de año.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/florida-reporta-un-aumento-de-casos-de-dengue-en-viajeros-procedentes-de-cuba-video/488254.html",
+      "destacada": false,
+      "tema": "florida",
+      "fecha": "Mon, 21 Dec 2026 18:18:59 -0500",
+      "id": 30
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Seguridad del Estado cita por quinta vez en dos meses al periodista de 'CubaNet' Adelth Bonne",
+      "resumen": "La citación llega cuatro días después de que Amnistía Internacional exigiera el cese de las represalias contra el reportero y sus colegas Camila Acosta y Vladimir Turró",
+      "imagen_url": "https://static.14ymedio.com/clip/a44cd330-5ffa-4414-802d-90d0e387df66_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/estado-seguridad-cita-quinta-vez-periodista-cubanet-adelth-bonne_1_1134781.html",
+      "destacada": false,
+      "tema": "seguridad",
+      "fecha": "Mon, 21 Dec 2026 18:12:05 +0000",
+      "id": 31
     },
     {
       "categoria": "salud",
@@ -24,49 +414,36 @@
       "resumen": "Bloqueada en #Italia la cuenta de la Comercializadora de Servicios Médicos Cubanos, la misión ordena a sus sanitarios pagar por kits solares para terceros con el dinero que antes entregaban al Estado. #DiarioDeCuba revela los detalles. #Cuba #MédicosCubanos",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1797872454_70339.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "paneles",
       "fecha": "Mon, 21 Dec 2026 18:00:54 +0100",
-      "id": 2
+      "id": 32
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Senador demócrata advierte que Trump necesita autorización del Congreso para cualquier acción militar en Cuba",
-      "resumen": "",
+      "titulo": "Rubio sanciona a la red financiera del régimen cubano",
+      "resumen": "El Departamento de Estado de EEUU anunció sanciones contra cinco personas y 11 entidades vinculadas con la red financiera y energética que sostiene al régimen cubano, en una nueva ofensiva contra lo que define como mecanismos de evasión de sanciones y represión interna.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e207888-s27061-nid348821-senador-democrata-advierte-trump-necesita",
-      "destacada": true,
-      "tema": "senador",
-      "fecha": "Mon, 21 Dec 2026 17:49:00 +0100",
-      "id": 3
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "«No seas cínico, compadre»: Armando Tomey responde a Díaz-Canel por su promesa de convertir Cuba en un infierno",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e74-s27061-nid348836-seas-cinico-compadre-armando-tomey-responde-diaz-canel",
-      "destacada": true,
-      "tema": "cínico",
-      "fecha": "Mon, 21 Dec 2026 17:31:49 +0100",
-      "id": 4
+      "enlace_original": "https://www.martinoticias.com/a/rubio-sanciona-la-red-financiera-del-r%c3%a9gimen-cubano/488256.html",
+      "destacada": false,
+      "tema": "rubio",
+      "fecha": "Mon, 21 Dec 2026 17:53:57 -0500",
+      "id": 33
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Irán anuncia planes para romper bloqueo naval de EEUU",
-      "resumen": "Teherán, 21 dic (Prensa Latina) La Guardia Revolucionaria de Irán preparó varios planes para romper el bloqueo naval impuesto por Estados Unidos y aseguró que actuará próximamente, afirmó hoy su portavoz, Hossein Mohebi. The post Irán anuncia planes para romper bloqueo naval de EEUU first appeared o",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba al día",
+      "resumen": "¿Para qué busca el Cangrejo al secretario Rubio? ¿Cuál es la propuesta? Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro, habria llamado personalmente a figuras del exilio cubano para que lo ayuden a comunicarse con Marco Rubio, según cuatro fuentes de Martí Noticias.",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/21/iran-anuncia-planes-para-romper-bloqueo-naval-de-eeuu/",
-      "destacada": true,
-      "tema": "anuncia",
-      "fecha": "Mon, 21 Dec 2026 17:31:28 +0000",
-      "id": 5
+      "enlace_original": "https://www.martinoticias.com/a/cuba-al-d%c3%ada/488255.html",
+      "destacada": false,
+      "tema": "",
+      "fecha": "Mon, 21 Dec 2026 17:41:52 -0500",
+      "id": 34
     },
     {
       "categoria": "energia",
@@ -79,20 +456,7 @@
       "destacada": false,
       "tema": "organización",
       "fecha": "Mon, 21 Dec 26 17:30:00 +0100",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Sigue cerrada lucha por Mejor deportista (m) latinoamericano",
-      "resumen": "La Habana, 21 dic (Prensa Latina) La lucha por llevarse el galardón a Mejor deportista masculino en la Encuesta de la agencia Prensa Latina para escoger a los mejores de Latinoamérica y el Caribe sigue cerrada hoy, a menos de una semana del cierre. The post Sigue cerrada lucha por Mejor deportista (",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/21/sigue-cerrada-lucha-por-mejor-deportista-m-latinoamericano/",
-      "destacada": false,
-      "tema": "sigue",
-      "fecha": "Mon, 21 Dec 2026 17:27:13 +0000",
-      "id": 7
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -105,46 +469,20 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Mon, 21 Dec 26 17:27:00 +0100",
-      "id": 8
+      "id": 36
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Grave avería en una conductora deja sin agua a varios municipios de La Habana",
-      "resumen": "",
+      "titulo": "Noticiero de Radio Martí 5:00 PM",
+      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e74-s27061-nid348835-grave-averia-conductora-deja-agua-varios-municipios",
+      "enlace_original": "https://www.martinoticias.com/a/485748.html",
       "destacada": false,
-      "tema": "grave",
-      "fecha": "Mon, 21 Dec 2026 17:22:05 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel pide a los cubanos «luchar por la felicidad»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199370-s27061-nid348832-diaz-canel-pide-cubanos-luchar-felicidad",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Mon, 21 Dec 2026 17:15:07 +0100",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El fútbol también puede ser un espacio de militancia por la justicia",
-      "resumen": "El Bohemian Football Club, de la primera división del fútbol irlandés, anunció que su primera donación proveniente de la venta de la camiseta lanzada junto a la banda británica Massive Attack en solidaridad con Cuba ya está en camino hacia organizaciones que facilitan el envío de ayuda médica a la I",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/21/el-futbol-tambien-puede-ser-un-espacio-de-militancia-por-la-justicia/",
-      "destacada": false,
-      "tema": "fútbol",
-      "fecha": "Mon, 21 Dec 2026 17:02:27 +0000",
-      "id": 11
+      "tema": "noticiero",
+      "fecha": "Mon, 21 Dec 2026 17:00:30 -0500",
+      "id": 37
     },
     {
       "categoria": "economia",
@@ -157,46 +495,20 @@
       "destacada": false,
       "tema": "puertas",
       "fecha": "Mon, 21 Dec 2026 16:54:13 GMT",
-      "id": 12
+      "id": 38
     },
     {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
+      "categoria": "economia",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "«A nosotros no nos metas»: cubanos rechazan que Díaz-Canel hable en nombre de todo el pueblo",
-      "resumen": "",
+      "titulo": "Cuba economía 2026, en números rojos",
+      "resumen": "Cuba cierra 2026 como la peor economía de la región, superando incluso a Haití y la proyección para 2027 es -5.2% de crecimiento del Producto Interno Bruto, según la CEPAL, una predicción diametralmente opuesta a la expresada el oficialismo castrista.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e74-s27061-nid348833-nosotros-nos-metas-cubanos-rechazan-diaz-canel-hable",
+      "enlace_original": "https://www.martinoticias.com/a/cuba-economia-2026-en-numeros-rojos/488251.html",
       "destacada": false,
-      "tema": "nosotros",
-      "fecha": "Mon, 21 Dec 2026 16:45:43 +0100",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Así amanecen las divisas en el mercado informal en Cuba hoy",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199370-s27061-nid348831-asi-amanecen-divisas-mercado-informal-cuba-hoy",
-      "destacada": false,
-      "tema": "tipo_cambio",
-      "fecha": "Mon, 21 Dec 2026 16:29:16 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Qué exige Washington y qué pide La Habana: Dos posiciones, frente a frente, tras las palabras de Rubio y del embajador cubano en la ONU",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-21-u1-e199370-s27061-nid348823-exige-washington-pide-habana-dos-posiciones-frente",
-      "destacada": false,
-      "tema": "exige",
-      "fecha": "Mon, 21 Dec 2026 16:11:24 +0100",
-      "id": 15
+      "tema": "economía",
+      "fecha": "Mon, 21 Dec 2026 16:31:22 -0500",
+      "id": 39
     },
     {
       "categoria": "energia",
@@ -209,7 +521,7 @@
       "destacada": false,
       "tema": "cuenta",
       "fecha": "Mon, 21 Dec 2026 15:28:39 +0100",
-      "id": 16
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -222,20 +534,33 @@
       "destacada": false,
       "tema": "pugna",
       "fecha": "Mon, 21 Dec 2026 14:17:25 +0100",
-      "id": 17
+      "id": 41
     },
     {
-      "categoria": "transporte",
+      "categoria": "sociedad",
       "fuente": "https://www.14ymedio.com",
       "fuente_tipo": "alternativa",
-      "titulo": "El senador Jack Reed sostiene que Trump no puede atacar Cuba sin permiso del Congreso",
-      "resumen": "El legislador republicano Tim Scott dice que el presidente “no tiene interés” en invadir a la Isla y Ron DeSantis duda de que enviar tropas tenga éxito",
+      "titulo": "Demócratas acusan a Trump de \"conspirar\" para lanzar una operación militar en Cuba",
+      "resumen": "El senador Jack Reed advierte que la Casa Blanca necesita permiso del Congreso, y los republicanos Tim Scott y Ron DeSantis se muestran escépticos ante una invasión de la Isla",
       "imagen_url": "https://static.14ymedio.com/clip/f2e089bb-29a0-4a23-8a3f-df158300ec22_source-aspect-ratio_default_0.jpg",
       "enlace_original": "https://www.14ymedio.com/cuba/intervencion-militar-cuba-permiso-congreso_1_1134778.html",
       "destacada": false,
-      "tema": "senador",
+      "tema": "demócratas",
       "fecha": "Mon, 21 Dec 2026 14:07:46 +0000",
-      "id": 18
+      "id": 42
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Esencial: concretar un buen contrato",
+      "resumen": "A partir de nuevas dudas sobre cómo se protegerían los derechos individuales del trabajador en una mipyme donde no exista organización sindical y no se pueda concertar un Convenio Colectivo de Trabajo, la Esfera de Asuntos Laborales y Sociales de la Central de Trabajadores de Cuba (CTC) responde con",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261221/esencial-concretar-un-buen-contrato/",
+      "destacada": false,
+      "tema": "esencial",
+      "fecha": "Mon, 21 Dec 2026 14:01:30 +0000",
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -248,7 +573,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Mon, 21 Dec 2026 14:01:25 +0100",
-      "id": 19
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -261,7 +586,7 @@
       "destacada": false,
       "tema": "sulmira",
       "fecha": "Mon, 21 Dec 2026 13:46:56 +0000",
-      "id": 20
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -274,7 +599,7 @@
       "destacada": false,
       "tema": "silvio",
       "fecha": "Mon, 21 Dec 26 13:38:00 +0100",
-      "id": 21
+      "id": 46
     },
     {
       "categoria": "politica",
@@ -287,20 +612,7 @@
       "destacada": false,
       "tema": "pueblo",
       "fecha": "Mon, 21 Dec 26 13:29:00 +0100",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El nieto de Raúl Castro llama a exiliados cubanos para contactar a Marco Rubio, según fuentes",
-      "resumen": "Raúl Guillermo Rodríguez Castro, nieto y antiguo escolta de Raúl Castro, ha intentado acercarse a figuras del exilio cubano para facilitar una comunicación con el secretario de Estado de Estados Unidos, Marco Rubio, según revelaron fuentes a Martí Noticias.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/el-nieto-de-ra%c3%bal-castro-llama-a-exiliados-cubanos-para-contactar-a-marco-rubio-seg%c3%ban-fuentes/488229.html",
-      "destacada": false,
-      "tema": "nieto",
-      "fecha": "Mon, 21 Dec 2026 13:25:01 -0500",
-      "id": 23
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -313,20 +625,7 @@
       "destacada": false,
       "tema": "sindicalistas",
       "fecha": "Mon, 21 Dec 2026 13:16:38 +0100",
-      "id": 24
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El 'ordenamiento' en Cuba y la retirada del estado social: 'todos somos vulnerables'",
-      "resumen": "Los cubanos pasaron del subsidio universal a una protección que cada vez depende más de quién es considerado \"vulnerable\", en medio de la pobreza extendida. #Cuba #AsistenciaSocial",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797854452_70200.html",
-      "destacada": false,
-      "tema": "ordenamiento",
-      "fecha": "Mon, 21 Dec 2026 13:00:52 +0100",
-      "id": 25
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -339,33 +638,7 @@
       "destacada": false,
       "tema": "sobrevivientes",
       "fecha": "Mon, 21 Dec 2026 12:36:29 +0000",
-      "id": 26
-    },
-    {
-      "categoria": "energia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Qué trae la prensa cubana, lunes 21 de diciembre de 2026",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/que-trae-la-prensa-cubana-lunes-21-de-diciembre-de-2026/",
-      "destacada": false,
-      "tema": "apagones",
-      "fecha": "Mon, 21 Dec 2026 12:30:00 +0000",
-      "id": 27
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "'Cuba se está devastando en hambre': verdades incómodas para el régimen",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797851820_70341.html",
-      "destacada": false,
-      "tema": "devastando",
-      "fecha": "Mon, 21 Dec 2026 12:17:00 +0100",
-      "id": 28
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -378,72 +651,7 @@
       "destacada": false,
       "tema": "ballet",
       "fecha": "Mon, 21 Dec 2026 12:12:24 -0500",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Presidenta de México llama a fin de bloqueo y no intervención en Cuba",
-      "resumen": "La presidenta de México, Claudia Sheinbaum, llamó hoy a poner fin al bloqueo contra Cuba y a que no haya una intervención militar en la isla, en medio de crecientes amenazas de Estados Unidos",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-21/presidenta-de-mexico-llama-a-fin-de-bloqueo-y-no-intervencion-en-cuba-21-12-2026-12-12-12",
-      "destacada": false,
-      "tema": "presidenta",
-      "fecha": "Mon, 21 Dec 2026 12:12:12 -0500",
-      "id": 30
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Un pueblo unido, preparado y consciente de por qué lucha, es invencible",
-      "resumen": "Discurso pronunciado por Miguel Mario Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, en la clausura...",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/21/discurso-1-pueblo-unido-preparado/",
-      "destacada": false,
-      "tema": "pueblo",
-      "fecha": "Mon, 21 Dec 2026 12:10:00 +0000",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 12:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485736.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Mon, 21 Dec 2026 12:00:00 -0500",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Embajada de EEUU en La Habana suspende servicios consulares por fin de año",
-      "resumen": "La Embajada de Estados Unidos en La Habana suspenderá los servicios consulares de rutina del 23 al 25 de diciembre y del 30 de diciembre al 1 de enero de 2027 por las festividades de fin de año.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/embajada-de-eeuu-en-la-habana-suspende-servicios-consulares-por-fin-de-a%c3%b1o/488233.html",
-      "destacada": false,
-      "tema": "embajada",
-      "fecha": "Mon, 21 Dec 2026 11:57:56 -0500",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El papa León celebra los indultos anunciados por La Habana pero las excarcelaciones pararon, alertan ONG",
-      "resumen": "Justicia 11J y el OCDH piden al Vaticano que se interese por los cubanos que continúan privados de libertad por motivos políticos y denuncian \"un parón\" en las excarcelaciones mediante los indultos anunciados por el régimen.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1797849241_70364.html",
-      "destacada": false,
-      "tema": "celebra",
-      "fecha": "Mon, 21 Dec 2026 11:34:01 +0100",
-      "id": 34
+      "id": 50
     },
     {
       "categoria": "politica",
@@ -456,20 +664,7 @@
       "destacada": false,
       "tema": "canelopedia",
       "fecha": "Mon, 21 Dec 2026 11:31:02 GMT",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Barrio adentro",
-      "resumen": "La realidad de Cuba a través del testimonio de residentes dentro de la isla, quienes actualizarán el panorama interno de la mano de su conductora, la activista y escritora cubana Janisset Rivero.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485734.html",
-      "destacada": false,
-      "tema": "barrio",
-      "fecha": "Mon, 21 Dec 2026 11:30:00 -0500",
-      "id": 36
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -482,20 +677,20 @@
       "destacada": false,
       "tema": "reunión",
       "fecha": "Mon, 21 Dec 2026 11:12:35 -0500",
-      "id": 37
+      "id": 52
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El futuro es ya",
-      "resumen": "Un espacio donde analistas, expertos y activistas examinan y debaten las últimas noticias y acontecimientos que marcan la realidad cubana.”",
+      "categoria": "salud",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El doctor Ulpiano Dellundé, amigo de José Martí en Cabo Haitiano",
+      "resumen": "El médico y patriota cubano Ulpiano Dellundé brindó apoyo decisivo a José Martí en Haití, al ofrecerle refugio, asistencia médica y recursos para la preparación de la Guerra Necesaria.",
       "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485731.html",
+      "enlace_original": "https://www.trabajadores.cu/20261221/el-doctor-ulpiano-dellunde-amigo-de-jose-marti-en-cabo-haitiano/",
       "destacada": false,
-      "tema": "futuro",
-      "fecha": "Mon, 21 Dec 2026 10:00:00 -0500",
-      "id": 38
+      "tema": "doctor",
+      "fecha": "Mon, 21 Dec 2026 10:48:58 +0000",
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -508,20 +703,7 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Mon, 21 Dec 2026 09:12:59 -0500",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Puede Trump intervenir en Cuba sin aval del Congreso? Esto dicen senadores",
-      "resumen": "El senador demócrata que presidirá el Comité de las Fuerzas Armadas del Senado en enero dice que Trump necesita permiso del Congreso para una acción militar en Cuba. #RelacionesCubaEEUU #EEUU",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797835717_70362.html",
-      "destacada": false,
-      "tema": "trump",
-      "fecha": "Mon, 21 Dec 2026 07:48:37 +0100",
-      "id": 40
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -534,7 +716,7 @@
       "destacada": false,
       "tema": "epstein",
       "fecha": "Mon, 21 Dec 26 06:53:00 +0100",
-      "id": 41
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -547,111 +729,33 @@
       "destacada": false,
       "tema": "cubanas",
       "fecha": "Mon, 21 Dec 26 06:52:00 +0100",
-      "id": 42
+      "id": 56
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
+      "fuente": "https://www.trabajadores.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Los héroes de la pantalla",
-      "resumen": "La Florecita Cubana",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126825-los-heroes-de-la-pantalla.jpg?t=1797832273",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261221/126825/126825-los-heroes-de-la-pantalla",
+      "titulo": "Educar",
+      "resumen": "La Campaña de Alfabetización de 1961 constituye una de las mayores epopeyas de la Revolución Cubana, símbolo de emancipación, compromiso popular y transformación cultural de la nación",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261220/educar/",
       "destacada": false,
-      "tema": "héroes",
-      "fecha": "Mon, 21 Dec 26 06:51:00 +0100",
-      "id": 43
+      "tema": "educar",
+      "fecha": "Mon, 21 Dec 2026 03:22:03 +0000",
+      "id": 57
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
+      "categoria": "salud",
+      "fuente": "https://www.trabajadores.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Salen a la luz videos extremadamente comprometedores de José Daniel Ferrer",
-      "resumen": "Guerrero Cubano con su verdad al desnudo",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126823-salen-a-la-luz-videos-extremadamente-comprometedores-de-jose-daniel-ferrer.jpg?t=1797832178",
-      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261221/126823/126823-salen-a-la-luz-videos-extremadamente-comprometedores-de-jose-daniel-ferrer",
-      "destacada": false,
-      "tema": "salen",
-      "fecha": "Mon, 21 Dec 26 06:49:00 +0100",
-      "id": 44
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Varios congresistas estadounidenses rechazan un ataque contra Cuba",
-      "resumen": "Demócratas de ambas cámaras y el republicano Thomas Massie advierten que una intervención en la isla sería ilegal, contraria a la voluntad de los electores y un \"error increíblemente estúpido\" The post Varios congresistas estadounidenses rechazan un ataque contra Cuba first appeared on Cubadebate.",
+      "titulo": "Rodilla en tierra por la salud",
+      "resumen": "En el Día Internacional de la Cobertura Sa­nitaria Universal, el secretario general del Congreso de Sindicatos de Gran Bretaña, Paul Nowak, se soli­darizó con el pueblo de Cuba",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/21/varios-congresistas-estadounidenses-rechazan-un-ataque-contra-cuba/",
+      "enlace_original": "https://www.trabajadores.cu/20261220/rodilla-en-tierra-por-la-salud/",
       "destacada": false,
-      "tema": "varios",
-      "fecha": "Mon, 21 Dec 2026 06:01:08 +0000",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Consejos prácticos para instalar sistemas fotovoltaicos en Cuba: orientación, cables, baterías y seguridad",
-      "resumen": "Esta guía reúne aspectos fundamentales que deben tenerse en cuenta al instalar cualquier sistema fotovoltaico en Cuba, considerando la gran diversidad de equipos existentes en el país —inversores híbridos, sistemas con cargador, inversor y regulador de carga independientes— y las condiciones específ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/21/consejos-practicos-para-instalar-sistemas-fotovoltaicos-en-cuba-orientacion-cables-baterias-y-seguridad/",
-      "destacada": false,
-      "tema": "consejos",
-      "fecha": "Mon, 21 Dec 2026 04:40:51 +0000",
-      "id": 46
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Havanatur reinauguró sus oficinas en La Rampa",
-      "resumen": "Havanatur SA reinauguró el pasado viernes su oficina comercial en la céntrica intersección de las calles 23 y M de la capital cubana, como parte de una estrategia de renovación de sus puntos de venta y de sus proyecciones para el venidero 2027. The post Havanatur reinauguró sus oficinas en La Rampa ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/20/havavatur-reinauguro-sus-oficinas-en-la-rampa/",
-      "destacada": false,
-      "tema": "havanatur",
-      "fecha": "Mon, 21 Dec 2026 01:23:12 +0000",
-      "id": 47
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Latino, donde Cuba juega de azul",
-      "resumen": "El Latino tiene una memoria propia. Está en sus pasillos, en sus asientos azules y en el graderío que ha reunido a multitudes de distintas edades. Está en el bullicio de las entradas, en las discusiones sobre una decisión arbitral, en los pronósticos antes de cada partido y en esa mezcla de ansiedad",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/el-latino-donde-cuba-juega-de-azul/",
-      "destacada": false,
-      "tema": "latino",
-      "fecha": "Mon, 21 Dec 2026 00:06:59 +0000",
-      "id": 48
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Teatro Caribeño despide diciembre con la obra Juana en la Sala Llauradó",
-      "resumen": "La puesta en escena, dirigida artísticamente por Nelson González, combina humor, farsa y música en vivo para abordar los desafíos de la vida en pareja La entrada Teatro Caribeño despide diciembre con la obra Juana en la Sala Llauradó se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/teatro-caribeno-despide-diciembre-con-la-obra-juana-en-la-sala-llaurado/",
-      "destacada": false,
-      "tema": "teatro",
-      "fecha": "Sun, 20 Dec 2026 23:02:55 +0000",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Tuerto contra El Cangrejo, la disputa familiar en las entrañas del régimen cubano",
-      "resumen": "El hijo y el nieto de Raúl Castro encarnan dos estrategias distintas para preservar el poder de la familia ante las presiones de Washington",
-      "imagen_url": "https://static.14ymedio.com/clip/55dc5e7e-cc8c-4bb5-995d-278c13add93b_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/tuerto-cangrejo-disputa-familiar-entranas_1_1134758.html",
-      "destacada": false,
-      "tema": "tuerto",
-      "fecha": "Sun, 20 Dec 2026 19:21:53 +0000",
-      "id": 50
+      "tema": "rodilla",
+      "fecha": "Mon, 21 Dec 2026 03:09:33 +0000",
+      "id": 58
     }
   ]
 }
