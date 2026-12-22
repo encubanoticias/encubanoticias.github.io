@@ -1,8 +1,307 @@
 {
   "fecha": "2026-12-22",
-  "hora": "16:21",
-  "total": 55,
+  "hora": "21:45",
+  "total": 54,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.bc.gob.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Agro Plus y Caja Extra: dos opciones que consolidan el nexo de la banca cubana con sus clientes",
+      "resumen": "Taller Científico del BCC, devela experiencias positivas para afianzar los vínculos entre la banca de la Isla y sus clientes y públicos potenciales.",
+      "imagen_url": "",
+      "enlace_original": "https://www.bc.gob.cu/media/noticias/agro-plus-y-caja-extra-dos-opciones-que-consolidan",
+      "destacada": true,
+      "tema": "extra",
+      "fecha": "Tue, 22 Dec 2026 22:15:07 GMT",
+      "id": 1
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.bc.gob.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Actores económicos frente a la banca cubana: retroalimentación necesaria y posible",
+      "resumen": "Taller Científico del Banco Central de Cuba efectúa debate abierto entre actores económicos y directivos del Sistema Bancario y Financiero de la Isla.",
+      "imagen_url": "",
+      "enlace_original": "https://www.bc.gob.cu/media/noticias/actores-economicos-frente-a-la-banca-cubana-retroa",
+      "destacada": true,
+      "tema": "actores",
+      "fecha": "Tue, 22 Dec 2026 21:54:11 GMT",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. intensifica planificación de posibles ataques militares contra Cuba, según The New York Times",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348943-eeuu-intensifica-planificacion-posibles-ataques",
+      "destacada": true,
+      "tema": "intensifica",
+      "fecha": "Tue, 22 Dec 2026 21:24:02 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Industriales recupera el trono del béisbol cubano",
+      "resumen": "La Habana, 22 dic (Prensa Latina) Industriales venció hoy 5-4 a Las Tunas en el estadio Julio Antonio Mella y conquistó el título de la 65.ª Serie Nacional de Béisbol, después de más de 16 años sin levantar la corona. The post Industriales recupera el trono del béisbol cubano first appeared on Notic",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/22/industriales-recupera-el-trono-del-beisbol-cubano/",
+      "destacada": true,
+      "tema": "industriales",
+      "fecha": "Tue, 22 Dec 2026 21:08:08 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Rusia multiplica las expulsiones sin juicio y detiene a más migrantes cubanos",
+      "resumen": "Las órdenes de salida forzosa se triplican hasta las 143.100 en nueve meses y comprometen la ruta sin visado por Moscú hacia Serbia y España",
+      "imagen_url": "https://static.14ymedio.com/clip/e8ff097e-2723-4d21-90cb-a26b47d0dd0f_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/migracion/rusia-multiplica-expulsiones-juicio-migrantes-cubanos_1_1134852.html",
+      "destacada": true,
+      "tema": "rusia",
+      "fecha": "Tue, 22 Dec 2026 21:06:37 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Observen lo que hacen, no lo que dicen»: Las señales de Washington sobre Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u207888-e207888-s27061-nid348942-observen-hacen-dicen-senales-washington-cuba",
+      "destacada": false,
+      "tema": "observen",
+      "fecha": "Tue, 22 Dec 2026 21:04:59 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ministro brasileño rechaza amenazas de Estados Unidos contra Cuba",
+      "resumen": "Brasilia, 22 dic (Prensa Latina) El ministro de la Secretaría General de la Presidencia brasileña, Guilherme Boulos, criticó hoy las amenazas de Estados Unidos contra Cuba y precisó que una agresión militar a la isla constituiría un ataque contra toda América Latina. The post Ministro brasileño rech",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/22/ministro-brasileno-rechaza-amenazas-de-estados-unidos-contra-cuba/",
+      "destacada": false,
+      "tema": "ministro",
+      "fecha": "Tue, 22 Dec 2026 20:59:23 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba celebra aniversario 65 de la Campaña de Alfabetización",
+      "resumen": "La Habana, 22 dic (Prensa Latina) El jefe de estado cubano, Miguel Díaz-Canel, presidió hoy el acto central en conmemoración del aniversario 65 de la Campaña de Alfabetización en Cuba. The post Cuba celebra aniversario 65 de la Campaña de Alfabetización first appeared on Noticias Prensa Latina.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/22/cuba-celebra-aniversario-65-de-la-campana-de-alfabetizacion/",
+      "destacada": false,
+      "tema": "celebra",
+      "fecha": "Tue, 22 Dec 2026 20:58:21 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La historia vuelve a escribirse en azul: ¡Industriales campeón!",
+      "resumen": "Los Leones de Industriales se coronaron hoy campeones de la 65.ª Serie Nacional de Béisbol al vencer 5-4 a los Leñadores de Las Tunas en el Julio Antonio Mella. The post La historia vuelve a escribirse en azul: ¡Industriales campeón! first appeared on Cubadebate.",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/22/la-historia-vuelve-a-escribirse-en-azul-industriales-campeon/",
+      "destacada": false,
+      "tema": "historia",
+      "fecha": "Tue, 22 Dec 2026 20:57:46 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Piloto que sobrevoló La Habana rechaza colectas para liberarlo: «La misión es liberar a Cuba»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e74-s27061-nid348940-piloto-sobrevolo-habana-rechaza-colectas-liberarlo",
+      "destacada": false,
+      "tema": "piloto",
+      "fecha": "Tue, 22 Dec 2026 20:44:45 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. deporta a otro cubano a Guyana: ¿qué inmigrantes acepta y cuáles rechaza ese país?",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e208933-s27061-nid348939-eeuu-deporta-otro-cubano-guyana-inmigrantes-acepta",
+      "destacada": false,
+      "tema": "deporta",
+      "fecha": "Tue, 22 Dec 2026 20:31:31 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Rubio apuesta por la presión económica sobre Cuba mientras Trump sopesa otras opciones, según Semafor",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348938-rubio-apuesta-presion-economica-cuba-mientras-trump",
+      "destacada": false,
+      "tema": "rubio",
+      "fecha": "Tue, 22 Dec 2026 20:27:16 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Emigró de Cuba a los 90 años y hoy, con 100, sorprende por su vitalidad en España",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e208933-s27061-nid348927-emigro-cuba-90-anos-hoy-100-sorprende-vitalidad",
+      "destacada": false,
+      "tema": "emigró",
+      "fecha": "Tue, 22 Dec 2026 20:13:32 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Marinero egipcio sobrevivió 36 horas nadando frente a las costas de Cuba tras el naufragio del Halima",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348937-marinero-egipcio-sobrevivio-36-horas-nadando-frente",
+      "destacada": false,
+      "tema": "marinero",
+      "fecha": "Tue, 22 Dec 2026 20:10:35 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El Jardín Botánico Nacional vuelve a abrir sus puertas al público",
+      "resumen": "Con un emotivo acto, en homenaje a los educadores cubanos, se festejó la reapertura al público del Jardín Botánico Nacional. Presidido por el Ministro de Educación Superior, Ciencia e Innovación; y la Rectora de la Universidad de La Habana, fueron reconocidas las organizaciones que han sido decisiva",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/22/el-jardin-botanico-nacional-vuelve-a-abrir-sus-puertas-al-publico/",
+      "destacada": false,
+      "tema": "jardín",
+      "fecha": "Tue, 22 Dec 2026 20:06:12 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cae la facturación comercial entre Cuba y sus aliados de la Unión Económica Euroasiática",
+      "resumen": "Los países exsoviéticos que el régimen de Cuba considera aliados prioritarios apenas invierten en la Isla. A Miguel Díaz-Canel no le queda otra que suplicarles apoyo. #MiguelDiazCanel #Cuba",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/economia/1797966106_70388.html",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Tue, 22 Dec 2026 20:01:46 +0100",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "En Cuba, el turismo cae al nivel del Período Especial",
+      "resumen": "Con apenas 537.828 visitantes entre enero y noviembre, nadie se acuerda del máximo histórico de 4,7 millones registrado en 2018",
+      "imagen_url": "https://static.14ymedio.com/clip/88f61221-e560-4c6e-9784-c07380c4f1a5_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/cuba-turismo-cae-nivel-periodo_1_1134849.html",
+      "destacada": false,
+      "tema": "turismo",
+      "fecha": "Tue, 22 Dec 2026 19:57:00 +0000",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "A pocos días de la Navidad, cerdo a 2.400 pesos la libra en La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797964740_70385.html",
+      "destacada": false,
+      "tema": "pocos",
+      "fecha": "Tue, 22 Dec 2026 19:39:00 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Presidente de los Obispos Católicos de EE.UU. insta a Trump a dialogar con Cuba por el bienestar de la isla",
+      "resumen": "Ante la retórica belicista de la administración norteamericana y la escalada de tensiones hacia Cuba, el arzobispo Paul S. Coakley, presidente de la Conferencia de Obispos Católicos de Estados Unidos, hizo un llamado a la paz y el diálogo entre ambas naciones. The post Presidente de los Obispos Cató",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/22/presidente-de-los-obispos-catolicos-de-ee-uu-insta-a-trump-a-dialogar-con-cuba-por-el-bienestar-de-la-isla-y-el-fin-del-cerco-energetico/",
+      "destacada": false,
+      "tema": "presidente",
+      "fecha": "Tue, 22 Dec 2026 19:20:02 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://eltoque.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Escritor de libro sobre la Red Avispa es socio registrado de Gaesa en Brasil",
+      "resumen": "El escritor brasileño Fernando Morais, autor de un libro sobre la Red Avispa y biógrafo de Lula, figura en los registros de Brasil como socio minoritario y apoderado de empresas del conglomerado militar cubano Gaesa.",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/morais_fidel_lula_red_avispa_94519d1d9b.jpg",
+      "enlace_original": "https://eltoque.com/escritor-de-libro-sobre-la-red-avispa-es-socio-registrado-de-gaesa-en-brasil",
+      "destacada": false,
+      "tema": "escritor",
+      "fecha": "Tue, 22 Dec 2026 19:10:29 GMT",
+      "id": 20
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Un tribunal español anula la expulsión de una cubana gracias a la regularización de inmigrantes",
+      "resumen": "La joven viajó en 2025 con el coro Ensemble Vocal Luna a un certamen de habaneras en Murcia y no volvió a la Isla",
+      "imagen_url": "https://static.14ymedio.com/clip/725854b0-ecc0-4e29-8ccf-b5894920608c_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/migracion/tribunal-espanol-anula-expulsion-cubana-gracias-regularizacion_1_1134845.html",
+      "destacada": false,
+      "tema": "tribunal",
+      "fecha": "Tue, 22 Dec 2026 19:04:38 +0000",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Víctor Rocha, exespía del régimen cubano, acepta la retirada de la ciudadanía estadounidense",
+      "resumen": "El exespía del régimen cubano en EEUU Víctor Rocha admite que mintió cuando juró defender la Constitución estadounidense, por lo que no cumplía los requisitos para obtener la nacionalidad.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797959758_70386.html",
+      "destacada": false,
+      "tema": "víctor",
+      "fecha": "Tue, 22 Dec 2026 18:15:58 +0100",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El 'infierno en la tierra' ya existe: es el régimen cubano",
+      "resumen": "La cúpula gobernante ha amenazado a #EEUU con la frase de que cualquier intervención militar convertiría a #Cuba en 'un infierno en la tierra'.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1797958902_70373.html",
+      "destacada": false,
+      "tema": "infierno",
+      "fecha": "Tue, 22 Dec 2026 18:01:42 +0100",
+      "id": 23
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cubainformacion.tv",
@@ -11,10 +310,10 @@
       "resumen": "Donde el hacer nunca acaba Yaima Puig Meneses Presidencia Cuba Esa es la dimensión más profunda de ...",
       "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126859-protagonistas-de-la-campana-de-alfabetizacion-reviven-la-emocion-de-hace-65-anos.jpg?t=1797953601",
       "enlace_original": "https://www.cubainformacion.tv/cuba/20261222/126859/126859-protagonistas-de-la-campana-de-alfabetizacion-reviven-la-emocion-de-hace-65-anos",
-      "destacada": true,
+      "destacada": false,
       "tema": "protagonistas",
       "fecha": "Tue, 22 Dec 26 16:31:00 +0100",
-      "id": 1
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -24,62 +323,49 @@
       "resumen": "Señal en vivo Sur.- Desde el Zócalo de la Ciudad de México, inició un campamento en solidaridad con ...",
       "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126858-ciudad-de-mexico-inicio-un-campamento-en-solidaridad-con-el-pueblo-de-cuba-15-dias-24-horas.jpg?t=1797953453",
       "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261222/126858/126858-ciudad-de-mexico-inicio-un-campamento-en-solidaridad-con-el-pueblo-de-cuba-15-dias-24-horas",
-      "destacada": true,
+      "destacada": false,
       "tema": "ciudad",
       "fecha": "Tue, 22 Dec 26 16:29:00 +0100",
-      "id": 2
+      "id": 25
     },
     {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba recibe a diplomáticos expulsados de Colombia",
-      "resumen": "La Habana, 22 dic (Prensa Latina) Cuba recibió hoy a los diplomáticos de su misión en Colombia, tras la ruptura de relaciones anunciada por el Gobierno de ese país sudamericano, encabezado por el presidente Abelardo de la Espriella. The post Cuba recibe a diplomáticos expulsados de Colombia first ap",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/22/cuba-recibe-a-diplomaticos-expulsados-de-colombia/",
-      "destacada": true,
-      "tema": "recibe",
-      "fecha": "Tue, 22 Dec 2026 16:10:53 +0000",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "categoria": "transporte",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "El bueno, el malo y el feo y la libertad de Cuba",
-      "resumen": "",
+      "titulo": "Víctor Manuel Rocha pierde la ciudadanía estadounidense",
+      "resumen": "Víctor Manuel Rocha, exembajador de Estados Unidos en Bolivia condenado a 15 años de prisión por actuar como agente encubierto de Cuba, aceptó que le revoquen la ciudadanía estadounidense en medio de un caso que destapó uno de los episodios de espionaje cubano más graves en el país.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u208253-e192519-s27068-nid348884-bueno-malo-feo-libertad-cuba",
-      "destacada": true,
-      "tema": "bueno",
-      "fecha": "Tue, 22 Dec 2026 16:03:02 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Tasa de cambio en Cuba: ¿A cuánto amanecieron el dólar y el euro en la venta informal en Cuba?",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e129488-s27061-nid348917-tasa-cambio-cuba-cuanto-amanecieron-dolar-euro-venta",
-      "destacada": true,
-      "tema": "tipo_cambio",
-      "fecha": "Tue, 22 Dec 2026 15:59:57 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Senador demócrata alerta sobre cinco peligros de una intervención militar de EE.UU. en Cuba: «Es una invitación al desastre»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199370-s27061-nid348912-senador-democrata-alerta-cinco-peligros-intervencion",
+      "enlace_original": "https://www.martinoticias.com/a/v%c3%adctor-manuel-rocha-pierde-la-ciudadan%c3%ada-estadounidense/488325.html",
       "destacada": false,
-      "tema": "senador",
-      "fecha": "Tue, 22 Dec 2026 15:59:17 +0100",
-      "id": 6
+      "tema": "víctor",
+      "fecha": "Tue, 22 Dec 2026 16:21:55 -0500",
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Día del Educador en Cuba: cuestionamientos por la crisis escolar tras aprobarse nueva ley",
+      "resumen": "Cubanos reaccionan al Día del Educador en medio de la crisis escolar y la nueva Ley de Educación.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/dia-del-educador-en-cuba-cuestionamientos-por-la-crisis-escolar-tras-aprobarse-nueva-ley/488326.html",
+      "destacada": false,
+      "tema": "educador",
+      "fecha": "Tue, 22 Dec 2026 16:10:05 -0500",
+      "id": 27
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las Noticias Como Son",
+      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/485859.html",
+      "destacada": false,
+      "tema": "noticias",
+      "fecha": "Tue, 22 Dec 2026 16:05:30 -0500",
+      "id": 28
     },
     {
       "categoria": "economia",
@@ -92,7 +378,7 @@
       "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Tue, 22 Dec 2026 15:49:37 +0000",
-      "id": 7
+      "id": 29
     },
     {
       "categoria": "transporte",
@@ -105,7 +391,7 @@
       "destacada": false,
       "tema": "exporta",
       "fecha": "Tue, 22 Dec 2026 15:48:38 +0100",
-      "id": 8
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -118,7 +404,7 @@
       "destacada": false,
       "tema": "eneida",
       "fecha": "Tue, 22 Dec 2026 15:40:49 +0000",
-      "id": 9
+      "id": 31
     },
     {
       "categoria": "politica",
@@ -131,33 +417,7 @@
       "destacada": false,
       "tema": "guerra",
       "fecha": "Tue, 22 Dec 2026 15:38:35 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Banco Metropolitano anuncia calendario de pago a los jubilados en 2027",
-      "resumen": "A solicitud de los clientes, Banco Metropolitano dio a conocer, en su perfil en Facebook, el calendario de pago a los jubilados para 2027 La entrada Banco Metropolitano anuncia calendario de pago a los jubilados en 2027 se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/banco-metropolitano-anuncia-calendario-de-pago-a-los-jubilados-en-2027/",
-      "destacada": false,
-      "tema": "banco",
-      "fecha": "Tue, 22 Dec 2026 15:25:34 +0000",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Colectivo uruguayo rechaza aprestos bélicos contra Cuba",
-      "resumen": "Montevideo, 22 dic (Prensa Latina) Agrupaciones políticas, sociales y organizaciones de base reiteran hoy en Uruguay el rechazo a las amenazas de agresión militar de Estados Unidos contra Cuba. The post Colectivo uruguayo rechaza aprestos bélicos contra Cuba first appeared on Noticias Prensa Latina.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/22/colectivo-uruguayo-rechaza-aprestos-belicos-contra-cuba-2/",
-      "destacada": false,
-      "tema": "colectivo",
-      "fecha": "Tue, 22 Dec 2026 15:18:16 +0000",
-      "id": 12
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -170,7 +430,7 @@
       "destacada": false,
       "tema": "televisión",
       "fecha": "Tue, 22 Dec 2026 15:17:55 +0000",
-      "id": 13
+      "id": 33
     },
     {
       "categoria": "politica",
@@ -183,7 +443,7 @@
       "destacada": false,
       "tema": "leñadores",
       "fecha": "Tue, 22 Dec 2026 15:08:16 +0000",
-      "id": 14
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -196,59 +456,7 @@
       "destacada": false,
       "tema": "agentes",
       "fecha": "Tue, 22 Dec 2026 14:57:29 +0000",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Los educadores cubanos son titanes de la Patria",
-      "resumen": "En este Día del Educador cuentan con el reconocimiento y admiración de su pueblo. En un contexto de recrudecimiento criminal del bloqueo económico, comercial, financiero y energético de los Estados Unidos, ellos se crecen, y con innovación e iniciativas creadoras garantizan la calidad de las materia",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/los-educadores-cubanos-son-titanes-de-la-patria/",
-      "destacada": false,
-      "tema": "educadores",
-      "fecha": "Tue, 22 Dec 2026 14:45:12 +0000",
-      "id": 16
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Muere cubana tras resultar gravemente herida en un presunto asalto en Matanzas",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e129488-s27061-nid348913-muere-madre-tres-hijos-tras-sufrir-violenta-agresion",
-      "destacada": false,
-      "tema": "muere",
-      "fecha": "Tue, 22 Dec 2026 14:43:53 +0100",
-      "id": 17
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Papa León XIV aplaude la liberación de un nuevo grupo de presos en Cuba por Navidad y pide gestos similares en otros países",
-      "resumen": "León XIV expresó este domingo, al término del Ángelus de la cuarta semana de Adviento, su “vivo agrado” por la decisión de devolver la libertad a “un nuevo grupo de personas” en Cuba con ocasión de la Navidad. Lo hizo desde la ventana del estudio del Palacio Apostólico, ante los fieles y peregrinos ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/22/papa-leon-xiv-aplaude-la-liberacion-de-un-nuevo-grupo-de-presos-en-cuba-por-navidad-y-pide-gestos-similares-en-otros-paises/",
-      "destacada": false,
-      "tema": "aplaude",
-      "fecha": "Tue, 22 Dec 2026 14:10:37 +0000",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Newsweek analiza cinco escenarios de una eventual acción militar de EE.UU. contra el régimen cubano",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348911-newsweek-analiza-cinco-escenarios-eventual-accion",
-      "destacada": false,
-      "tema": "newsweek",
-      "fecha": "Tue, 22 Dec 2026 14:00:21 +0100",
-      "id": 19
+      "id": 35
     },
     {
       "categoria": "economia",
@@ -261,7 +469,7 @@
       "destacada": false,
       "tema": "gafilat",
       "fecha": "Tue, 22 Dec 2026 13:58:11 +0100",
-      "id": 20
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -274,59 +482,33 @@
       "destacada": false,
       "tema": "indulto",
       "fecha": "Tue, 22 Dec 2026 13:37:59 +0100",
-      "id": 21
+      "id": 37
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cubanas quintas en balonmano regional",
+      "resumen": "Dispusieron de Guadalupe en el último partido del Trofeo de Naciones de Norteamérica y el Caribe",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/deportes/2026-12-22/cubanas-quintas-en-balonmano-regional-22-12-2026-13-12-48",
+      "destacada": false,
+      "tema": "cubanas",
+      "fecha": "Tue, 22 Dec 2026 13:12:48 -0500",
+      "id": 38
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La petición de Gustavo Petro a la ONU en medio de las tensiones entre Cuba y EE. UU.",
-      "resumen": "",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba entre los 20 primeros con boletos a Los Ángeles",
+      "resumen": "Se encuentra en el puesto 18 de ese listado",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e199370-s27061-nid348902-peticion-gustavo-petro-onu-medio-tensiones-cuba-ee",
+      "enlace_original": "http://www.granma.cu/deportes/2026-12-22/cuba-entre-los-20-primeros-con-boletos-a-los-angeles-22-12-2026-13-12-12",
       "destacada": false,
-      "tema": "petición",
-      "fecha": "Tue, 22 Dec 2026 13:17:57 +0100",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Comando Sur confirma ejercicios militares marítimos y anfibios cerca de Cuba y Guantánamo",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e207888-s27061-nid348910-comando-sur-confirma-ejercicios-militares-maritimos",
-      "destacada": false,
-      "tema": "comando",
-      "fecha": "Tue, 22 Dec 2026 13:16:52 +0100",
-      "id": 23
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Vuelos a Cuba desde México: ¿qué hacer si te niegan el embarque o no transportan tu equipaje?",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-22-u1-e129488-s27061-nid348907-vuelos-cuba-mexico-hacer-te-niegan-embarque",
-      "destacada": false,
-      "tema": "vuelos",
-      "fecha": "Tue, 22 Dec 2026 13:13:13 +0100",
-      "id": 24
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Panamá ve dos vías para el retorno de sus ciudadanos arrestados en Cuba por presunta 'subversión'",
-      "resumen": "El canciller de Panamá, Javier Martínez-Acha, admite que sus gestiones para que los panameños acusados de subversión en Cuba vuelvan a su país aún no dan resultado. Ve dos vías para su retorno, que dependen de la buena voluntad del régimen cubano.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797940980_70380.html",
-      "destacada": false,
-      "tema": "panamá",
-      "fecha": "Tue, 22 Dec 2026 13:03:00 +0100",
-      "id": 25
+      "tema": "primeros",
+      "fecha": "Tue, 22 Dec 2026 13:12:12 -0500",
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -339,7 +521,20 @@
       "destacada": false,
       "tema": "joven",
       "fecha": "Tue, 22 Dec 2026 12:30:02 +0000",
-      "id": 26
+      "id": 40
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Reciben en el Minrex a diplomáticos cubanos expulsados de Colombia",
+      "resumen": "El exembajador cubano en Colombia, Carlos de Céspedes Piedra, destacó la actitud mantenida por su equipo de trabajo en momentos tan difíciles y subrayó que la mayoría son jóvenes talentosos y valientes",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-22/reciben-en-el-minrex-a-diplomaticos-cubanos-expulsados-de-colombia-22-12-2026-12-12-26",
+      "destacada": false,
+      "tema": "reciben",
+      "fecha": "Tue, 22 Dec 2026 12:12:26 -0500",
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -352,20 +547,7 @@
       "destacada": false,
       "tema": "sindicato",
       "fecha": "Tue, 22 Dec 2026 12:09:57 +0000",
-      "id": 27
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Por qué quedaron al menos 66 cubanos varados en el Aeropuerto de Cancún y qué dice La Habana?",
-      "resumen": "Cubanos que debían viajar a la Isla desde Cancún no pudieron abordar el vuelo de Viva Aerobus. Un comunicado atribuye la situación a la falta de combustible en Cuba, pero los pasajeros denuncian una causa distinta.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797936296_70378.html",
-      "destacada": false,
-      "tema": "quedaron",
-      "fecha": "Tue, 22 Dec 2026 11:44:56 +0100",
-      "id": 28
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -378,20 +560,7 @@
       "destacada": false,
       "tema": "manuel",
       "fecha": "Tue, 22 Dec 2026 11:37:30 +0000",
-      "id": 29
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Una naviera de EEUU anuncia envíos de carga y combustible a puertos cubanos en 2027",
-      "resumen": "La empresa Florida Straits Express anuncia un servicio de buques desde Florida y Texas hacia varios puertos de Cuba. Dice que atenderá al sector privado y a organizaciones humanitarias, con primeras salidas en 2027. #Transporte #EEUU #Logística",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797935256_70379.html",
-      "destacada": false,
-      "tema": "naviera",
-      "fecha": "Tue, 22 Dec 2026 11:27:36 +0100",
-      "id": 30
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -404,7 +573,7 @@
       "destacada": false,
       "tema": "diplomacia",
       "fecha": "Tue, 22 Dec 26 11:11:00 +0100",
-      "id": 31
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -417,20 +586,7 @@
       "destacada": false,
       "tema": "fábrica",
       "fecha": "Tue, 22 Dec 26 11:10:00 +0100",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Lawton Libre",
-      "resumen": "El reconocido opositor cubano Dr. Oscar Elías Biscet aborda la situación de los derechos humanos en Cuba y la conquista de las libertades básicas de los cubanos, bajo el precepto de que “si aprendes a ser libre, todos los seremos”. Correo Electrónico: lawtonlibremarti@gmail.com",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485844.html",
-      "destacada": false,
-      "tema": "lawton",
-      "fecha": "Tue, 22 Dec 2026 11:00:00 -0500",
-      "id": 33
+      "id": 45
     },
     {
       "categoria": "politica",
@@ -443,7 +599,7 @@
       "destacada": false,
       "tema": "making",
       "fecha": "Tue, 22 Dec 2026 10:48:23 GMT",
-      "id": 34
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -456,7 +612,7 @@
       "destacada": false,
       "tema": "guantánamo",
       "fecha": "Tue, 22 Dec 26 10:40:00 +0100",
-      "id": 35
+      "id": 47
     },
     {
       "categoria": "transporte",
@@ -469,20 +625,20 @@
       "destacada": false,
       "tema": "solidariedade",
       "fecha": "Tue, 22 Dec 26 09:00:00 +0100",
-      "id": 36
+      "id": 48
     },
     {
-      "categoria": "economia",
-      "fuente": "https://www.martinoticias.com",
+      "categoria": "sociedad",
+      "fuente": "https://giron.cu/",
       "fuente_tipo": "alternativa",
-      "titulo": "Martinoticias AM",
-      "resumen": "Revista informativa con los últimos acontecimientos ocurridos en Cuba y el mundo. Con entrevistas y temas de actualidad relacionados a la política, la economía y de interés general.",
+      "titulo": "Matanzas premia la ciencia que se aplica",
+      "resumen": "Un total de 12 resultados científicos de Matanzas recibirán los premios territoriales del Citma 2026 en un acto previsto para el 14 de enero de 2027, víspera del Día de la Ciencia Cubana.",
       "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485840.html",
+      "enlace_original": "https://giron.cu/2026/12/22/matanzas-premia-la-ciencia-que-se-aplica/",
       "destacada": false,
-      "tema": "martinoticias",
-      "fecha": "Tue, 22 Dec 2026 08:00:00 -0500",
-      "id": 37
+      "tema": "matanzas",
+      "fecha": "Tue, 22 Dec 2026 08:49:00 +0000",
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -495,20 +651,7 @@
       "destacada": false,
       "tema": "quedan",
       "fecha": "Tue, 22 Dec 26 07:59:00 +0100",
-      "id": 38
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EEUU manda cientos de marines a Guantánamo. ¿Rutina o más presión sobre La Habana?",
-      "resumen": "EEUU enviará cientos de soldados, sobre todo marines, a Guantánamo, mientras legisladores de ambos partidos chocan sobre si Trump necesita permiso del Congreso para actuar en Cuba, y la presidenta de México pide que no haya intervención. #RelacionesCubaEEUU",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1797922700_70377.html",
-      "destacada": false,
-      "tema": "manda",
-      "fecha": "Tue, 22 Dec 2026 07:58:20 +0100",
-      "id": 39
+      "id": 50
     },
     {
       "categoria": "politica",
@@ -521,7 +664,7 @@
       "destacada": false,
       "tema": "presidente",
       "fecha": "Tue, 22 Dec 26 07:57:00 +0100",
-      "id": 40
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -534,7 +677,7 @@
       "destacada": false,
       "tema": "apacible",
       "fecha": "Tue, 22 Dec 26 07:56:00 +0100",
-      "id": 41
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -547,33 +690,7 @@
       "destacada": false,
       "tema": "miedo",
       "fecha": "Tue, 22 Dec 26 07:37:00 +0100",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba al Día",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485837.html",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Tue, 22 Dec 2026 00:05:30 -0500",
-      "id": 43
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La libertad es una librería",
-      "resumen": "El verso de Joan Margarit, “La libertad es una librería”, da título a este podcast cuyo sentido es el de animar a la lectura y a crearnos una librería itinerante que viaje en nosotros. Esta quinta temporada tratará de libros sobre la gran literatura, cubana y universal.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/485762.html",
-      "destacada": false,
-      "tema": "libertad",
-      "fecha": "Mon, 21 Dec 2026 23:00:00 -0500",
-      "id": 44
+      "id": 53
     },
     {
       "categoria": "energia",
@@ -586,137 +703,7 @@
       "destacada": false,
       "tema": "mucho",
       "fecha": "Mon, 21 Dec 2026 22:32:07 +0000",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Vuelan a La Habana casi 70 cubanos que estuvieron varados 12 horas en Cancún por culpa de Viva Aerobus",
-      "resumen": "La aerolínea tiene un pésimo historial por retrasos, problemas con el equipaje y negativas de abordaje",
-      "imagen_url": "https://static.14ymedio.com/clip/f9be2f0d-7a32-4baf-b784-29d57f6b0a88_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/migracion/vuelan-habana-70-cubanos-estuvieron_1_1134794.html",
-      "destacada": false,
-      "tema": "vuelan",
-      "fecha": "Mon, 21 Dec 2026 20:41:04 +0000",
-      "id": 46
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.bc.gob.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Jóvenes exponen su compromiso y visión de la banca cubana",
-      "resumen": "Panel dedicado a la juventud bancaria durante taller del BCC, devela criterios sobre el presente y futuro del sector, el compromiso de las nuevas generaciones con el Sistema Bancario y Financiero y los retos que asumen en el perfeccionamiento de las normativas del Eje 11.",
-      "imagen_url": "",
-      "enlace_original": "https://www.bc.gob.cu/media/noticias/jovenes-exponen-su-compromiso-y-vision-de-la-banca",
-      "destacada": false,
-      "tema": "jóvenes",
-      "fecha": "Mon, 21 Dec 2026 19:28:06 GMT",
-      "id": 47
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Aguas de La Habana informa sobre avería en Cuenca Sur",
-      "resumen": "Una avería de gran magnitud en la conductora principal de 78¨ de #CuencaSur, en la Finca de Manresa, ha generando afectaciones en el abasto de agua en la totalidad de los municipios del centro de la ciudad y zonas de Boyeros, por bajas presiones, por lo que se hace necesario realizar ajustes en los ",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/aguas-de-la-habana-informa-sobre-averia-en-cuenca-sur/",
-      "destacada": false,
-      "tema": "aguas",
-      "fecha": "Mon, 21 Dec 2026 19:26:12 +0000",
-      "id": 48
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba tiene la política de visados más restrictiva de América Latina en pleno desplome turístico",
-      "resumen": "La Isla exige un visado previo a los titulares de 177 de los 198 pasaportes extranjeros analizados por Passport Reports",
-      "imagen_url": "https://static.14ymedio.com/clip/2a2a3891-ceb2-4bc5-a00d-c6362cf62a54_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/cuba-politica-visados-restrictiva-america-latina-desplome-turistico_1_1134787.html",
-      "destacada": false,
-      "tema": "política",
-      "fecha": "Mon, 21 Dec 2026 19:22:20 +0000",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La hora oscura de la ciberseguridad",
-      "resumen": "Para países como Cuba, la soberanía tecnológica pasa también por formar especialistas y desarrollar capacidades propias",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-21/la-hora-oscura-de-la-ciberseguridad-21-12-2026-19-12-41",
-      "destacada": false,
-      "tema": "oscura",
-      "fecha": "Mon, 21 Dec 2026 19:12:41 -0500",
-      "id": 50
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La guerra de las noticias",
-      "resumen": "En medio de nuevas medidas económicas, reveladoras de las intenciones estranguladoras al pueblo cubano, el coro mediático recrudece su bombardeo especulativo",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-21/la-guerra-de-las-noticias-21-12-2026-19-12-32",
-      "destacada": false,
-      "tema": "guerra",
-      "fecha": "Mon, 21 Dec 2026 19:12:32 -0500",
-      "id": 51
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Jorge Olivera obtiene el primer premio del salón concurso nacional Post-it 2026",
-      "resumen": "Organizado por la galería Collage Habana, perteneciente al Fondo Cubano de Bienes Culturales, el salón concurso nacional Post-it atrajo en su decimotercera edición a más de 80 artistas noveles de todo el país",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261221/jorge-olivera-obtiene-el-primer-premio-del-salon-concurso-nacional-post-it-2026/",
-      "destacada": false,
-      "tema": "jorge",
-      "fecha": "Mon, 21 Dec 2026 19:05:25 +0000",
-      "id": 52
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "'Newsweek' dibuja cinco escenarios de una posible intervención de EE UU en Cuba",
-      "resumen": "Desde una ofensiva aérea hasta una campaña de presión que precipite el colapso interno del régimen, la revista analiza las opciones de Washington",
-      "imagen_url": "https://static.14ymedio.com/clip/178a8003-29d1-426c-8770-47f1886f1d44_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/newsweek-dibuja-cinco-escenarios-posible-intervencion-ee-uu-cuba_1_1134783.html",
-      "destacada": false,
-      "tema": "newsweek",
-      "fecha": "Mon, 21 Dec 2026 19:00:42 +0000",
-      "id": 53
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Desde Los Ángeles, voces solidarias denuncian amenazas de EE. UU. contra Cuba",
-      "resumen": "Un encuentro convocado por el comité Manos fuera de Cuba reunió a 45 personas y combinó la denuncia de la política estadounidense con acciones de apoyo humanitario a la Isla",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261221/desde-los-angeles-voces-solidarias-denuncian-amenazas-de-ee-uu-contra-cuba/",
-      "destacada": false,
-      "tema": "ángeles",
-      "fecha": "Mon, 21 Dec 2026 18:56:25 +0000",
       "id": 54
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.bc.gob.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Abre sus puertas Taller Científico «Hacia una banca moderna, proactiva y confiable»",
-      "resumen": "La ministra presidente del Banco Central de Cuba, Juana Lilia Delgado Portal, estuvo presente en la primera jornada del evento, que reúne a todas las instituciones del Sistema Bancario y Financiero para analizar las transformaciones económicas y sociales del país, intercambiar experiencias y definir",
-      "imagen_url": "",
-      "enlace_original": "https://www.bc.gob.cu/media/noticias/abre-sus-puertas-taller-cientifico-hacia-una-banca",
-      "destacada": false,
-      "tema": "puertas",
-      "fecha": "Mon, 21 Dec 2026 16:54:13 GMT",
-      "id": 55
     }
   ]
 }
