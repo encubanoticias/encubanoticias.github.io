@@ -1,8 +1,307 @@
 {
   "fecha": "2026-12-24",
-  "hora": "16:56",
-  "total": 58,
+  "hora": "21:47",
+  "total": 52,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Nochebuena en Cuba: no se cena lo que se quiere, sino lo que se puede (y no todos)",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e135253-s27061-nid349111-nochebuena-cuba-cena-quiere-sino-puede-todos",
+      "destacada": true,
+      "tema": "nochebuena",
+      "fecha": "Thu, 24 Dec 2026 21:40:33 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Qué se sabe y qué no de los planes de EE.UU. sobre Cuba: las filtraciones de la semana, medio por medio",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199894-s27061-nid349107-sabe-planes-eeuu-cuba-filtraciones-semana-medio",
+      "destacada": true,
+      "tema": "planes",
+      "fecha": "Thu, 24 Dec 2026 21:25:51 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Expresidente Correa expresa solidaridad con Cuba en mensaje navideño",
+      "resumen": "Quito, 24 dic (Prensa Latina) El expresidente de Ecuador Rafael Correa (2007-2017) manifestó hoy su solidaridad con Cuba, país al que consideró víctima de la “demencia imperial” ante el bloqueo económico y las amenazas de agresión de Estados Unidos. The post Expresidente Correa expresa solidaridad c",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/24/expresidente-correa-expresa-solidaridad-con-cuba-en-mensaje-navideno/",
+      "destacada": true,
+      "tema": "expresidente",
+      "fecha": "Thu, 24 Dec 2026 21:04:55 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Resaltan en Dominicana resistencia histórica de Cuba frente a EEUU",
+      "resumen": "Santo Domingo, 24 dic (Prensa Latina) El articulista Franklin Rosa destacó la resistencia del pueblo cubano frente a las agresiones de Estados Unidos y su determinación de defender la soberanía nacional, en un artículo publicado hoy en el medio dominicano Vértice Crítico. The post Resaltan en Domini",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/24/resaltan-en-dominicana-resistencia-historica-de-cuba-frente-a-eeuu/",
+      "destacada": true,
+      "tema": "resaltan",
+      "fecha": "Thu, 24 Dec 2026 20:57:41 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump decidirá en las próximas semanas si es necesaria una acción militar contra Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e135253-s27061-nid349106-trump-decidira-proximas-semanas-necesaria-accion",
+      "destacada": true,
+      "tema": "trump",
+      "fecha": "Thu, 24 Dec 2026 20:49:00 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Sabor y tradición: Buñuelos de Navidad, pollo agridulce, pollo asado en salsa de soya y pollo con cebolla al vino",
+      "resumen": "Silvia Mayra comparte recuerdos de la cocina tradicional cubana, evoca el antiguo arbolito de Navidad de Fontanar y comenta las experiencias de sus lectores. Esta semana propone cuatro preparaciones: buñuelos de Navidad, pollo agridulce, pollo asado en salsa de soya y pollo con cebolla al vino. The ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/24/sabor-y-tradicion-bunuelos-de-navidad-pollo-agridulce-pollo-asado-en-salsa-de-soya-y-pollo-con-cebolla-al-vino/",
+      "destacada": false,
+      "tema": "sabor",
+      "fecha": "Thu, 24 Dec 2026 20:46:12 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Cuba es un desastre»: Exdirector de la CIA advierte a Trump sobre los riesgos de una intervención militar",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e208933-s27061-nid349101-cuba-desastre-exdirector-cia-advierte-trump-riesgos",
+      "destacada": false,
+      "tema": "desastre",
+      "fecha": "Thu, 24 Dec 2026 20:36:24 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El régimen pone a Onelio Castillo Corderí, uno de los redactores de la Ley de Comunicación Social, al frente de la radio y la televisión cubanas",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199894-s27061-nid349100-regimen-pone-onelio-castillo-corderi-redactores-ley",
+      "destacada": false,
+      "tema": "régimen",
+      "fecha": "Thu, 24 Dec 2026 20:34:04 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Miami-Dade investiga 576 negocios que operan con Cuba: ¿qué pasará con los envíos, remesas y viajes?",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e129488-s27061-nid349076-miami-dade-investiga-576-negocios-operan-cuba-pasara",
+      "destacada": false,
+      "tema": "miami",
+      "fecha": "Thu, 24 Dec 2026 20:32:02 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La fruta que no cayó, un libro que analiza la intervención estadounidense en Cuba",
+      "resumen": "El volumen de la Editorial Capitán San Luis se incorpora así al conjunto de publicaciones que contribuyen a preservar y divulgar la memoria histórica cubana",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261224/la-fruta-que-no-cayo-un-libro-que-analiza-la-intervencion-estadounidense-en-cuba/",
+      "destacada": false,
+      "tema": "fruta",
+      "fecha": "Thu, 24 Dec 2026 20:27:59 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Rechazo académico a las pretensiones de Estados Unidos respecto a Cuba",
+      "resumen": "Académicos de diferentes países manifestaron su rechazo a cualquier intervención militar de Estados Unidos en Cuba y a las operaciones dirigidas a derrocar al Gobierno de la Isla, mediante una declaración pública difundida en hace pocas horas. The post Rechazo académico a las pretensiones de Estados",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/rechazo-academico-a-las-pretensiones-de-estados-unidos-respecto-a-cuba/",
+      "destacada": false,
+      "tema": "rechazo",
+      "fecha": "Thu, 24 Dec 2026 20:07:42 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Instituto Nacional de Endocrinología celebra 60 años de ciencia y servicio a la salud cubana",
+      "resumen": "La gala conmemorativa, efectuada en la Sala Avellaneda del Teatro Nacional, reunió a fundadores, trabajadores y personalidades de la cultura en un homenaje a seis décadas de labor científica y asistencial La entrada Instituto Nacional de Endocrinología celebra 60 años de ciencia y servicio a la salu",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/instituto-nacional-de-endocrinologia-celebra-60-anos-de-ciencia-y-servicio-a-la-salud-cubana/",
+      "destacada": false,
+      "tema": "instituto",
+      "fecha": "Thu, 24 Dec 2026 19:28:07 +0000",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Exponen calendario de eventos en Cuba para 2027",
+      "resumen": "La relación de más de 200 eventos para el año 2027 fue presentada y concebida como una agenta de oportunidades donde comulgan turismo, cultura, ciencia, educación y deportes entre otros. The post Exponen calendario de eventos en Cuba para 2027 first appeared on Cubadebate.",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/exponen-calendario-de-eventos-para-2027-en-cuba/",
+      "destacada": false,
+      "tema": "exponen",
+      "fecha": "Thu, 24 Dec 2026 19:19:24 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Memorial José Martí, espacio para la entrega del Premio Nacional de Enseñanza Artística 2026 y otras condecoraciones",
+      "resumen": "El Memorial José Martí fue escenario del acto central de homenaje al magisterio cubano, que celebró el 65 aniversario de la Campaña de Alfabetización, obra fundacional de la Revolución que llevó la enseñanza de la lectura y la escritura a millones de cubanos en todo el país La entrada Memorial José ",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/memorial-jose-marti-espacio-para-la-entrega-del-premio-nacional-de-ensenanza-artistica-2026-y-otras-condecoraciones/",
+      "destacada": false,
+      "tema": "memorial",
+      "fecha": "Thu, 24 Dec 2026 19:17:31 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Miembros de la Academia de todo el mundo firman en rechazo de una intervención militar de EEUU contra Cuba y exigen el fin del bloqueo",
+      "resumen": "Cubainformación",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126914-miembros-de-la-academia-de-todo-el-mundo-firman-en-rechazo-de-una-intervencion-militar-de-eeuu-contra-cuba-y-exigen-el-fin-del-bloqueo.jpg?t=1798133693",
+      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261224/126914/126914-miembros-de-la-academia-de-todo-el-mundo-firman-en-rechazo-de-una-intervencion-militar-de-eeuu-contra-cuba-y-exigen-el-fin-del-bloqueo",
+      "destacada": false,
+      "tema": "miembros",
+      "fecha": "Thu, 24 Dec 26 18:31:00 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "¿Cómo está reaccionando el pueblo cubano ante la amenaza de agresión militar por EEUU?",
+      "resumen": "Patria Grande en Canal Ciudadano, desde Chile.",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126913-como-esta-reaccionando-el-pueblo-cubano-ante-la-amenaza-de-agresion-militar-por-eeuu.jpg?t=1798133452",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261224/126913/126913-como-esta-reaccionando-el-pueblo-cubano-ante-la-amenaza-de-agresion-militar-por-eeuu",
+      "destacada": false,
+      "tema": "reaccionando",
+      "fecha": "Thu, 24 Dec 26 18:29:00 +0100",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cómo la prensa occidental legitima una invasión a Cuba: Un repaso a los medios cómplices de la agresión de Estados Unidos",
+      "resumen": "Pascual Serrano Vivimos fechas en las que a los sesenta años en los que Estados Unidos ha sometido a...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126912-como-la-prensa-occidental-legitima-una-invasion-a-cuba-un-repaso-a-los-medios-complices-de-la-agresion-de-estados-unidos.jpg?t=1798133357",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261224/126912/126912-como-la-prensa-occidental-legitima-una-invasion-a-cuba-un-repaso-a-los-medios-complices-de-la-agresion-de-estados-unidos",
+      "destacada": false,
+      "tema": "prensa",
+      "fecha": "Thu, 24 Dec 26 18:27:00 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba: más de seis décadas de agresión estadounidense y una amenaza que exige una respuesta internacional",
+      "resumen": "El pueblo cubano tiene derecho a vivir sin amenazas, sin sanciones y sin la intervención de una pote...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126911-cuba-mas-de-seis-decadas-de-agresion-estadounidense-y-una-amenaza-que-exige-una-respuesta-internacional.jpg?t=1798133251",
+      "enlace_original": "https://www.cubainformacion.tv/opinion/20261224/126911/126911-cuba-mas-de-seis-decadas-de-agresion-estadounidense-y-una-amenaza-que-exige-una-respuesta-internacional",
+      "destacada": false,
+      "tema": "décadas",
+      "fecha": "Thu, 24 Dec 26 18:26:00 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Nueva solinera en el Centro Histórico de La Habana: Un paso hacia la sostenibilidad energética",
+      "resumen": "Cambio de matriz energética: nace la primera Solinera del Centro Histórico Foto: Habana Radio....",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126910-nueva-solinera-en-el-centro-historico-de-la-habana-un-paso-hacia-la-sostenibilidad-energetica.jpg?t=1798133155",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261224/126910/126910-nueva-solinera-en-el-centro-historico-de-la-habana-un-paso-hacia-la-sostenibilidad-energetica",
+      "destacada": false,
+      "tema": "nueva",
+      "fecha": "Thu, 24 Dec 26 18:25:00 +0100",
+      "id": 19
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba denuncia que EE. UU. &quot;ejecuta una intensa guerra psicológica, con la complicidad de grandes medios corporativos&quot;",
+      "resumen": "Cubadebate El ministro de Relaciones Exteriores de Cuba Bruno Roriguez Parilla advirtió que Washin...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126909-cuba-denuncia-que-ee-uu-ejecuta-una-intensa-guerra-psicologica-con-la-complicidad-de-grandes-medios-corporativos.jpg?t=1798133090",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261224/126909/126909-cuba-denuncia-que-ee-uu-ejecuta-una-intensa-guerra-psicologica-con-la-complicidad-de-grandes-medios-corporativos",
+      "destacada": false,
+      "tema": "denuncia",
+      "fecha": "Thu, 24 Dec 26 18:23:00 +0100",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "En la defensa, seguirse preparando para evitar cualquier tipo de sorpresa",
+      "resumen": "Alina Perera Robbio - Presidencia Cuba",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126908-en-la-defensa-seguirse-preparando-para-evitar-cualquier-tipo-de-sorpresa.jpg?t=1798132976",
+      "enlace_original": "https://www.cubainformacion.tv/cuba/20261224/126908/126908-en-la-defensa-seguirse-preparando-para-evitar-cualquier-tipo-de-sorpresa",
+      "destacada": false,
+      "tema": "defensa",
+      "fecha": "Thu, 24 Dec 26 18:21:00 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Demasiadas ausencias y poco que poner en la mesa: la Navidad de los cubanos",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798131679_70407.html",
+      "destacada": false,
+      "tema": "demasiadas",
+      "fecha": "Thu, 24 Dec 2026 18:01:19 +0100",
+      "id": 22
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Crecen en Estados Unidos las voces contra una posible intervención militar en Cuba",
+      "resumen": "En los últimos días se han multiplicado las declaraciones de congresistas estadounidenses y otras personalidades de ese país, entre ellos el presidente de la Conferencia de Obispos Católicos de Estados Unidos, que cuestionan las amenazas de una posible intervención militar contra Cuba. The post Crec",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/crecen-en-estados-unidos-las-voces-contra-una-posible-intervencion-militar-en-cuba-congresistas-de-ambos-partidos-advierten-sobre-sus-consecuencias/",
+      "destacada": false,
+      "tema": "crecen",
+      "fecha": "Thu, 24 Dec 2026 17:34:59 +0000",
+      "id": 23
+    },
     {
       "categoria": "economia",
       "fuente": "https://www.diariodecuba.com",
@@ -11,10 +310,23 @@
       "resumen": "La gasolina cuya venta EEUU autorizó a entidades privadas de Cuba cada vez derrama más hacia zonas de la economía estatal que dejan dólares a La Habana. #Cuba #EEUU",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/economia/1798129865_70417.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "combustible",
       "fecha": "Thu, 24 Dec 2026 17:31:05 +0100",
-      "id": 1
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Dos balonmanistas cubanas se fugan durante el Premundial femenino en Canadá",
+      "resumen": "Ismary Chirino y Anna de la Caridad Román abandonaron la delegación de la Isla, que quedó fuera del Campeonato Mundial de Hungría 2027",
+      "imagen_url": "https://static.14ymedio.com/clip/277c54ab-e620-41b9-b344-3649ad0a271d_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/deportes/balonmanistas-cubanas-fugan-durante-premundial_1_1134952.html",
+      "destacada": false,
+      "tema": "balonmanistas",
+      "fecha": "Thu, 24 Dec 2026 17:27:12 +0000",
+      "id": 25
     },
     {
       "categoria": "salud",
@@ -24,23 +336,36 @@
       "resumen": "La resistencia al Servicio Militar crece entre las familias en Cuba. Madres de estudiantes de preuniversitario denuncian falta de información y exámenes médicos sin aviso previo.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1798128835_70418.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "exámenes",
       "fecha": "Thu, 24 Dec 2026 17:13:55 +0100",
-      "id": 2
+      "id": 26
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Carlos Giménez recuerda la advertencia de Trump sobre Cuba: «Nada se ha descartado»",
-      "resumen": "",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Celebra el Ministerio de Información y Comunicación Social aniversario 68 de la Revolución",
+      "resumen": "Con motivo del aniversario 65 del popular espacio televisivo, el ICS y las direcciones generales de la Televisión y la Radio cubanas entregaron estímulos a Jorge Luis Cruz Bermúdez, actual director del Canal Caribe, el Canal Cubano de Noticias, que desde su fundación en marzo de 2017 incluye en su p",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349082-carlos-gimenez-recuerda-advertencia-trump-cuba-nada",
-      "destacada": true,
-      "tema": "carlos",
-      "fecha": "Thu, 24 Dec 2026 17:08:21 +0100",
-      "id": 3
+      "enlace_original": "https://www.trabajadores.cu/20261224/celebra-el-ministerio-de-informacion-y-comunicacion-social-aniversario-68-de-la-revolucion/",
+      "destacada": false,
+      "tema": "celebra",
+      "fecha": "Thu, 24 Dec 2026 17:05:38 +0000",
+      "id": 27
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ratifica Díaz-Canel que la preparación para la defensa hay que seguirla puntualizándola",
+      "resumen": "El primer secretario del Partido y presidente de la República, Miguel Díaz-Canel Bermúdez, compartió la siguiente valoración: \"Creo que hemos logrado ya un nivel alto en esa disposición combativa, pero eso hay que seguirlo puntualizando y hay que seguirlo trabajando como parte de la preparación para",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/ratifica-diaz-canel-que-la-preparacion-para-la-defensa-hay-que-seguirla-puntualizandola/",
+      "destacada": false,
+      "tema": "ratifica",
+      "fecha": "Thu, 24 Dec 2026 16:59:00 +0000",
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -50,23 +375,10 @@
       "resumen": "La Asociación Hermanos Saíz (AHS) en Santiago de Cuba otorgó los Premios El Creador 2026, mayor reconocimiento instituido en la provincia por la joven vanguardia artística, a los cuales estaban nominados cerca de medio centenar de artistas, instituciones y proyectos socioculturales. Miguel Cosme Pér",
       "imagen_url": "",
       "enlace_original": "https://www.trabajadores.cu/20261224/ahs-en-santiago-de-cuba-premia-la-creacion-artistica/",
-      "destacada": true,
+      "destacada": false,
       "tema": "santiago",
       "fecha": "Thu, 24 Dec 2026 16:54:37 +0000",
-      "id": 4
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Voces de mujeres desplazadas por conflicto colombiano llegarán a Cuba",
-      "resumen": "La Habana, 24 dic (Prensa Latina) La escritora colombiana Elizabeth Patiño Jaramillo presentará este lunes su libro Como los pájaros, pero no tanto, en el espacio Mirada de Mujer de la Unión de Escritores y Artistas de Cuba (UNEAC), informó hoy la institución. The post Voces de mujeres desplazadas p",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/24/voces-de-mujeres-desplazadas-por-conflicto-colombiano-llegaran-a-cuba/",
-      "destacada": true,
-      "tema": "voces",
-      "fecha": "Thu, 24 Dec 2026 16:32:28 +0000",
-      "id": 5
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -79,111 +391,33 @@
       "destacada": false,
       "tema": "cuatro",
       "fecha": "Thu, 24 Dec 2026 16:30:00 GMT",
-      "id": 6
+      "id": 30
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las Noticias Como Son",
+      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/486378.html",
+      "destacada": false,
+      "tema": "noticias",
+      "fecha": "Thu, 24 Dec 2026 16:05:30 -0500",
+      "id": 31
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Marca se suma a la votación de la Encuesta Deportiva de Prensa Latina",
-      "resumen": "La Habana, 24 dic (Prensa Latina) El diario español Marca ejerció hoy su voto en la 62 edición de la Encuesta Deportiva de Prensa Latina, que elige cada año a los mejores atletas y equipos de Latinoamérica y el Caribe. The post Marca se suma a la votación de la Encuesta Deportiva de Prensa Latina fi",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/24/marca-se-suma-a-la-votacion-de-la-encuesta-deportiva-de-prensa-latina/",
-      "destacada": false,
-      "tema": "marca",
-      "fecha": "Thu, 24 Dec 2026 16:28:02 +0000",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Bruno Rodríguez acusa a EE.UU. de buscar apoyo para cometer un crimen contra Cuba",
-      "resumen": "",
+      "titulo": "Liberación",
+      "resumen": "Liberación es un espacio radial con Regis Iglesias, portavoz del Movimiento Cristiano Liberación, para abordar temas de actualidad y fomentar las voces e iniciativas que buscan transformar positivamente la sociedad cubana.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349081-bruno-rodriguez-acusa-eeuu-buscar-apoyo-cometer",
+      "enlace_original": "https://www.martinoticias.com/a/486372.html",
       "destacada": false,
-      "tema": "bruno",
-      "fecha": "Thu, 24 Dec 2026 16:20:26 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Tasa de cambio: ¿A cuánto se venden el dólar y el euro en Cuba este 24 de diciembre?",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e129488-s27061-nid349079-tasa-cambio-cuanto-vende-dolar-euro-cuba-este-24",
-      "destacada": false,
-      "tema": "tipo_cambio",
-      "fecha": "Thu, 24 Dec 2026 15:58:04 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Canciller cubano denuncia guerra psicológica de Estados Unidos contra Cuba",
-      "resumen": "Bruno Roriguez Parilla afirmó: No cabe dudas de la agresión multidimensional que lleva a cabo el gobierno de EEUU contra Cuba. Junto con la asfixia económica, el cerco energético y las presiones diplomáticas, ejecuta una intensa guerra psicológica contra nuestro país, con la complicidad de grandes m",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/canciller-cubano-denuncia-guerra-psicologica-de-estados-unidos-contra-cuba/",
-      "destacada": false,
-      "tema": "canciller",
-      "fecha": "Thu, 24 Dec 2026 15:47:49 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Vamos a ver, comunistas: ¿qué queda en Cuba de dignidad?",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u209407-e192519-s27068-nid349064-vamos-ver-comunistas-queda-cuba-dignidad",
-      "destacada": false,
-      "tema": "vamos",
-      "fecha": "Thu, 24 Dec 2026 15:47:01 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Pentágono elige la firma de un empresario cubanoamericano para abrir un centro de innovación militar en Miami",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e129488-s27061-nid349078-pentagono-elige-firma-empresario-cubanoamericano",
-      "destacada": false,
-      "tema": "pentágono",
-      "fecha": "Thu, 24 Dec 2026 15:38:38 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuánto cuesta la cena de fin de año en Cuba y cuántos dólares de remesa hacen falta para pagarla",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e43231-s27061-nid349069-cuanto-cuesta-cena-fin-ano-cuba-cuantos-dolares",
-      "destacada": false,
-      "tema": "tipo_cambio",
-      "fecha": "Thu, 24 Dec 2026 15:36:56 +0100",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Gerardo Hernández asegura que en Cuba «sobran flechas» para enfrentar a Estados Unidos",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-24-u1-e199370-s27061-nid349077-gerardo-hernandez-asegura-cuba-sobran-flechas",
-      "destacada": false,
-      "tema": "gerardo",
-      "fecha": "Thu, 24 Dec 2026 15:25:58 +0100",
-      "id": 14
+      "tema": "liberación",
+      "fecha": "Thu, 24 Dec 2026 15:30:00 -0500",
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -196,20 +430,7 @@
       "destacada": false,
       "tema": "unión",
       "fecha": "Thu, 24 Dec 2026 15:18:16 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Citmatel: Tecnología, educación y entretenimiento",
-      "resumen": "Citmatel se consolida como un ecosistema multimedial que integra tecnología, educación y entretenimiento, y reafirma su compromiso de llevar contenidos digitales de calidad a lectores cubanos y del mundo entero. Desde un inicio, aplicó la concepción de la unificación del sistema en su conjunto tras ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/citmatel-tecnologia-educacion-y-entretenimiento/",
-      "destacada": false,
-      "tema": "citmatel",
-      "fecha": "Thu, 24 Dec 2026 15:13:02 +0000",
-      "id": 16
+      "id": 33
     },
     {
       "categoria": "economia",
@@ -222,7 +443,7 @@
       "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Thu, 24 Dec 2026 15:01:00 GMT",
-      "id": 17
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -235,46 +456,7 @@
       "destacada": false,
       "tema": "pesca",
       "fecha": "Thu, 24 Dec 2026 14:59:55 +0100",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Universidad de La Habana anuncia la creación del Centro Nacional de Inteligencia Artificial (Cenia)",
-      "resumen": "Anuncian creación del Centro Nacional de Inteligencia Artificial (Cenia), que integrará las investigaciones en la materia y, junto a universidades y empresas del país, propondrá soluciones a problemas de la sociedad. La iniciativa se enmarca en los esfuerzos por consolidar un ecosistema cubano de da",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/universidad-de-la-habana-anuncia-la-creacion-del-centro-nacional-de-inteligencia-artificial-cenia/",
-      "destacada": false,
-      "tema": "universidad",
-      "fecha": "Thu, 24 Dec 2026 14:33:12 +0000",
-      "id": 19
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Recuerdan cena de Fidel Castro con carboneros de la Ciénaga de Zapata en 1959",
-      "resumen": "Roberto Morales Ojeda, miembro del Buró Político y secretario de Organización del Comité Central del Partido Comunista de Cuba, rememoró hoy en Facebook la cena del líder histórico de la Revolución Cubana, Comandante en Jefe Fidel Castro Ruz, con carboneros de la Ciénaga de Zapata el 24 de diciembre",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/cuba/2026/12/24/recuerdan-cena-de-fidel-castro-con-carboneros-de-la-cienaga-de-zapata-en-1959/",
-      "destacada": false,
-      "tema": "recuerdan",
-      "fecha": "Thu, 24 Dec 2026 14:23:25 +0000",
-      "id": 20
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Brasil rechaza declaraciones de Estados Unidos contra Cuba",
-      "resumen": "La Cancillería brasileña manifestó su rechazo a “las recientes declaraciones de autoridades estadounidenses alusivas al uso de la fuerza contra Cuba”, en defensa de los principios de no intervención y autodeterminación. The post Brasil rechaza declaraciones de Estados Unidos contra Cuba first appear",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/24/brasil-rechaza-declaraciones-de-estados-unidos-contra-cuba/",
-      "destacada": false,
-      "tema": "brasil",
-      "fecha": "Thu, 24 Dec 2026 14:06:16 +0000",
-      "id": 21
+      "id": 35
     },
     {
       "categoria": "salud",
@@ -287,20 +469,7 @@
       "destacada": false,
       "tema": "meses",
       "fecha": "Thu, 24 Dec 2026 13:40:04 +0100",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Impiden al periodista Henry Constantín recibir una visita por Navidad en la cárcel de Kilo 7",
-      "resumen": "El director de ‘La Hora de Cuba’ lleva más de tres meses en prisión preventiva",
-      "imagen_url": "https://static.14ymedio.com/clip/e1b4f4cc-5138-4181-9eb7-5c15e58856de_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/impiden-periodista-henry-constantin-recibir_1_1134945.html",
-      "destacada": false,
-      "tema": "impiden",
-      "fecha": "Thu, 24 Dec 2026 13:05:55 +0000",
-      "id": 23
+      "id": 36
     },
     {
       "categoria": "economia",
@@ -313,20 +482,7 @@
       "destacada": false,
       "tema": "nochemala",
       "fecha": "Thu, 24 Dec 2026 13:00:18 +0100",
-      "id": 24
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Condenas de hasta ocho años para cuatro opositores de Granma por \"propaganda contra el orden constitucional\"",
-      "resumen": "La Fiscalía señaló su afición por la música \"subversiva\" a alto volumen y sus vínculos con Cuba Primero, una organización calificada de \"terrorista\" por el régimen",
-      "imagen_url": "https://static.14ymedio.com/clip/ba576873-17ae-4689-90ba-6a134888eb70_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/condenas-ocho-anos-cuatro-opositores_1_1134944.html",
-      "destacada": false,
-      "tema": "condenas",
-      "fecha": "Thu, 24 Dec 2026 12:57:11 +0000",
-      "id": 25
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -339,7 +495,7 @@
       "destacada": false,
       "tema": "capturar",
       "fecha": "Thu, 24 Dec 2026 12:40:01 +0000",
-      "id": 26
+      "id": 38
     },
     {
       "categoria": "politica",
@@ -352,7 +508,7 @@
       "destacada": false,
       "tema": "designan",
       "fecha": "Thu, 24 Dec 2026 12:37:14 +0000",
-      "id": 27
+      "id": 39
     },
     {
       "categoria": "politica",
@@ -365,33 +521,7 @@
       "destacada": false,
       "tema": "matar",
       "fecha": "Thu, 24 Dec 2026 11:44:00 +0100",
-      "id": 28
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Barrio adentro",
-      "resumen": "La realidad de Cuba a través del testimonio de residentes dentro de la isla, quienes actualizarán el panorama interno de la mano de su conductora, la activista y escritora cubana Janisset Rivero.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486357.html",
-      "destacada": false,
-      "tema": "barrio",
-      "fecha": "Thu, 24 Dec 2026 11:30:00 -0500",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Lawton Libre",
-      "resumen": "El reconocido opositor cubano Dr. Oscar Elías Biscet aborda la situación de los derechos humanos en Cuba y la conquista de las libertades básicas de los cubanos, bajo el precepto de que “si aprendes a ser libre, todos los seremos”. Correo Electrónico: lawtonlibremarti@gmail.com",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486348.html",
-      "destacada": false,
-      "tema": "lawton",
-      "fecha": "Thu, 24 Dec 2026 11:00:00 -0500",
-      "id": 30
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -404,7 +534,7 @@
       "destacada": false,
       "tema": "piden",
       "fecha": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "id": 31
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -417,7 +547,7 @@
       "destacada": false,
       "tema": "cangrejo",
       "fecha": "Thu, 24 Dec 2026 10:38:41 +0000",
-      "id": 32
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -430,7 +560,7 @@
       "destacada": false,
       "tema": "abraham",
       "fecha": "Thu, 24 Dec 2026 10:38:18 +0000",
-      "id": 33
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -443,33 +573,7 @@
       "destacada": false,
       "tema": "rostros",
       "fecha": "Thu, 24 Dec 2026 10:37:38 +0000",
-      "id": 34
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba destaca solidaridad y movilización italiana frente al bloqueo",
-      "resumen": "El embajador de Cuba en Italia, Jorge Luis Cepero Aguilar, agradeció las numerosas expresiones de solidaridad del pueblo italiano con la isla y de condena al recrudecimiento del bloqueo estadounidense a lo largo de 2026",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-24/cuba-destaca-solidaridad-y-movilizacion-italiana-frente-al-bloqueo-24-12-2026-08-12-32",
-      "destacada": false,
-      "tema": "destaca",
-      "fecha": "Thu, 24 Dec 2026 08:12:32 -0500",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Apoyó PMA al oriente cubano a un año del azote de Melissa",
-      "resumen": "El Programa Mundial de Alimentos (PMA), de las Naciones Unidas, contribuyó a la recuperación del oriente cubano tras el paso del huracán Melissa, ocurrido en octubre de 2025, el cual dejó una huella aún visible en la región",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/huracan-melissa-cuba/2026-12-24/apoyo-pma-al-oriente-cubano-a-un-ano-del-azote-de-melissa",
-      "destacada": false,
-      "tema": "apoyó",
-      "fecha": "Thu, 24 Dec 2026 08:12:14 -0500",
-      "id": 36
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -482,7 +586,7 @@
       "destacada": false,
       "tema": "interesados",
       "fecha": "Thu, 24 Dec 26 08:06:00 +0100",
-      "id": 37
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -495,7 +599,7 @@
       "destacada": false,
       "tema": "momento",
       "fecha": "Thu, 24 Dec 26 08:05:00 +0100",
-      "id": 38
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -508,98 +612,7 @@
       "destacada": false,
       "tema": "guerra",
       "fecha": "Thu, 24 Dec 26 07:06:00 +0100",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Termina el año: Cuba invicta ante un imperio que amenaza",
-      "resumen": "Jack Reed advierte que Trump necesita autorización del Congreso para una intervención militar en Cub...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126902-termina-el-ano-cuba-invicta-ante-un-imperio-que-amenaza.jpg?t=1798091981",
-      "enlace_original": "https://www.cubainformacion.tv/opinion/20261224/126902/126902-termina-el-ano-cuba-invicta-ante-un-imperio-que-amenaza",
-      "destacada": false,
-      "tema": "termina",
-      "fecha": "Thu, 24 Dec 26 06:56:00 +0100",
-      "id": 40
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba cierra por cuarto año en recesión por bloqueo de EE.UU.: decreció 12 % en 2026",
-      "resumen": "Señal en vivo Sur - Foto: Cubadebate.- Cuba cierra 2026 encadenando su cuarto año en recesión, con u...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126901-cuba-cierra-por-cuarto-ano-en-recesion-por-bloqueo-de-ee-uu-decrecio-12-en-2026.jpg?t=1798091777",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261224/126901/126901-cuba-cierra-por-cuarto-ano-en-recesion-por-bloqueo-de-ee-uu-decrecio-12-en-2026",
-      "destacada": false,
-      "tema": "cierra",
-      "fecha": "Thu, 24 Dec 26 06:53:00 +0100",
-      "id": 41
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Dirigente del Partido Democrático italiano contra agresión a Cuba",
-      "resumen": "Roma, 23 dic (Prensa Latina) “Cuba no representa una amenaza para nadie”, afirmó hoy en su cuenta de...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126899-dirigente-del-partido-democratico-italiano-contra-agresion-a-cuba.jpg?t=1798091413",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261224/126899/126899-dirigente-del-partido-democratico-italiano-contra-agresion-a-cuba",
-      "destacada": false,
-      "tema": "dirigente",
-      "fecha": "Thu, 24 Dec 26 06:49:00 +0100",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Brasil repudia amenazas de EE.UU. sobre «uso de la fuerza contra Cuba»",
-      "resumen": "Brasil condenó las maniobras militares cerca de territorio cubano, advirtiendo que «se suman al ase...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126898-brasil-repudia-amenazas-de-ee-uu-sobre-uso-de-la-fuerza-contra-cuba.jpg?t=1798091304",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261224/126898/126898-brasil-repudia-amenazas-de-ee-uu-sobre-uso-de-la-fuerza-contra-cuba",
-      "destacada": false,
-      "tema": "brasil",
-      "fecha": "Thu, 24 Dec 26 06:46:00 +0100",
-      "id": 43
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Guterres expresa preocupación por «escalada retórica en torno a Cuba» y llama al diálogo",
-      "resumen": "Guterres expresó preocupación por el deterioro de la situación humanitaria en Cuba durante este año...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126897-guterres-expresa-preocupacion-por-escalada-retorica-en-torno-a-cuba-y-llama-al-dialogo.jpg?t=1798091142",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261224/126897/126897-guterres-expresa-preocupacion-por-escalada-retorica-en-torno-a-cuba-y-llama-al-dialogo",
-      "destacada": false,
-      "tema": "guterres",
-      "fecha": "Thu, 24 Dec 26 06:44:00 +0100",
-      "id": 44
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Marina mexicana envió en 2026 toneladas de ayuda a Cuba y Venezuela",
-      "resumen": "Foto: Semar.",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126896-marina-mexicana-envio-en-2026-toneladas-de-ayuda-a-cuba-y-venezuela.jpg?t=1798090981",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261224/126896/126896-marina-mexicana-envio-en-2026-toneladas-de-ayuda-a-cuba-y-venezuela",
-      "destacada": false,
-      "tema": "marina",
-      "fecha": "Thu, 24 Dec 26 06:40:00 +0100",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "El secreto de una rueda de casino cubano",
-      "resumen": "Cubavisión Internacional.- Para el cubano, bailar casino es pasión, entrega, socialización y cubaneo...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126903-el-secreto-de-una-rueda-de-casino-cubano.jpg?t=1798092082",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261224/126903/126903-el-secreto-de-una-rueda-de-casino-cubano",
-      "destacada": false,
-      "tema": "secreto",
-      "fecha": "Thu, 24 Dec 26 02:00:00 +0100",
-      "id": 46
+      "id": 47
     },
     {
       "categoria": "energia",
@@ -612,7 +625,7 @@
       "destacada": false,
       "tema": "apagones",
       "fecha": "Thu, 24 Dec 2026 01:42:00 +0000",
-      "id": 47
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -625,7 +638,7 @@
       "destacada": false,
       "tema": "washington",
       "fecha": "Thu, 24 Dec 2026 01:22:02 +0100",
-      "id": 48
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -638,19 +651,6 @@
       "destacada": false,
       "tema": "washington",
       "fecha": "Wed, 23 Dec 2026 23:38:59 +0000",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Tras los indultos, el régimen sentencia a cuatro opositores por 'propaganda contra el orden constitucional'",
-      "resumen": "Antes de Navidad y después de presumir de indultar a cientos de presos, el régimen de Cuba vuelve a llenar las cárceles. Ahora condena a cuatro opositores que llevan más de dos años presos.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1798065180_70408.html",
-      "destacada": false,
-      "tema": "indultos",
-      "fecha": "Wed, 23 Dec 2026 23:33:00 +0100",
       "id": 50
     },
     {
@@ -678,84 +678,6 @@
       "tema": "futuro",
       "fecha": "Wed, 23 Dec 2026 21:58:46 +0000",
       "id": 52
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.guerrillero.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Fiscalía de Pinar del Río: 53 años al servicio de la legalidad",
-      "resumen": "Este 23 de diciembre, la Fiscalía General de la República llega a los 53 años de creada. Esta institución, cuyo trabajo es asociado, fundamentalmente, con las investigaciones penales, los juicios y la solicitud de sanciones tiene en su haber responsabilidades mucho más amplias en la sociedad cubana ",
-      "imagen_url": "",
-      "enlace_original": "https://www.guerrillero.cu/fiscalia-de-pinar-del-rio-53-anos-al-servicio-de-la-legalidad/",
-      "destacada": false,
-      "tema": "fiscalía",
-      "fecha": "Wed, 23 Dec 2026 20:36:00 +0000",
-      "id": 53
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Tribunal Popular de Artemisa: 53 años fieles al legado",
-      "resumen": "Con el reconocimiento a trabajadores integrales, a la sección sindical y a profesionales con desempeño notorio, en el año del aniversario 53 de la fundación del sistema cubano del Tribunal Popular, celebraron los artemiseños tan importante fecha",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261223/tribunal-popular-de-artemisa-53-anos-fieles-al-legado/",
-      "destacada": false,
-      "tema": "tribunal",
-      "fecha": "Wed, 23 Dec 2026 19:02:05 +0000",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Los felinos,13 títulos (Fotorreportaje)",
-      "resumen": "Después de largos 16 años sin obtener el triunfo del deporte nacional, el equipo de Industriales de la capital de todos los cubanos logró subir a la cima en la 65 Serie Nacional de Béisbol",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261223/los-felinos13-titulos-fotorreportaje/",
-      "destacada": false,
-      "tema": "felinos",
-      "fecha": "Wed, 23 Dec 2026 18:36:44 +0000",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "La marcha de los campeones: Industriales vuelve a casa",
-      "resumen": "Hubo un tiempo en que los generales victoriosos de Roma regresaban a la ciudad entre laureles, estandartes y multitudes, pero hoy La Habana ha reservado sus calles para otros conquistadores: los Leones de Industriales, que vuelven con la corona después de 16 años de destierro deportivo La entrada La",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/la-marcha-de-los-campeones-industriales-vuelve-a-casa/",
-      "destacada": false,
-      "tema": "marcha",
-      "fecha": "Wed, 23 Dec 2026 17:51:15 +0000",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Carmona, el hombre que derribó la puerta de la historia",
-      "resumen": "Después de 16 años de espera, Guillermo Carmona condujo ayer a Industriales hasta la cima del béisbol cubano y convirtió en realidad un sueño que durante demasiado tiempo pareció escaparse entre los dedos La entrada Carmona, el hombre que derribó la puerta de la historia se publicó primero en Tribun",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/carmona-el-hombre-que-derribo-la-puerta-de-la-historia/",
-      "destacada": false,
-      "tema": "carmona",
-      "fecha": "Wed, 23 Dec 2026 17:45:17 +0000",
-      "id": 57
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "En el Cerro, acto provincial por el aniversario 68 de la Revolución",
-      "resumen": "Se llamó a hacer de 2027 un año superior, con unidad, compromiso La entrada En el Cerro, acto provincial por el aniversario 68 de la Revolución se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/en-el-cerro-acto-provincial-por-el-aniversario-68-de-la-revolucion/",
-      "destacada": false,
-      "tema": "cerro",
-      "fecha": "Wed, 23 Dec 2026 17:37:49 +0000",
-      "id": 58
     }
   ]
 }
