@@ -1,8 +1,333 @@
 {
   "fecha": "2026-12-26",
-  "hora": "15:25",
-  "total": 48,
+  "hora": "19:49",
+  "total": 52,
   "noticias": [
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Expresidente Petro de Colombia pide a la humanidad defender a Cuba",
+      "resumen": "Bogotá, 26 dic (Prensa Latina) El expresidente de Colombia Gustavo Petro (2022-2026) consideró hoy que la humanidad debe romper el bloqueo a Cuba y pidió cerrar filas solidarias en torno a la isla cuando las amenazas contra ella crecen desde Estados Unidos. The post Expresidente Petro de Colombia pi",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/expresidente-petro-de-colombia-pide-a-la-humanidad-defender-a-cuba/",
+      "destacada": true,
+      "tema": "expresidente",
+      "fecha": "Sat, 26 Dec 2026 19:36:53 +0000",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Residencia por la Ley de Ajuste Cubano: cuánto está tardando USCIS, cuántos casos hay pendientes y cuántos está negando",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349220-residencia-ley-ajuste-cubano-cuanto-esta-tardando",
+      "destacada": true,
+      "tema": "residencia",
+      "fecha": "Sat, 26 Dec 2026 19:35:09 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Reportan movimiento inusual de boinas negras y motorizados en Santiago de Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349221-reportan-movimiento-inusual-boinas-negras",
+      "destacada": true,
+      "tema": "reportan",
+      "fecha": "Sat, 26 Dec 2026 19:27:42 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Condenan en Nicaragua amenazas de agresión militar contra la Cuba",
+      "resumen": "Managua, 26 dic (Prensa Latina) La Comunidad de Cubanos Residentes en Nicaragua condenó hoy las amenazas de una posible agresión militar de Estados Unidos contra Cuba y llamó a la comunidad internacional a defender la soberanía de la isla. The post Condenan en Nicaragua amenazas de agresión militar ",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/condenan-en-nicaragua-amenazas-de-agresion-militar-contra-la-cuba/",
+      "destacada": true,
+      "tema": "condenan",
+      "fecha": "Sat, 26 Dec 2026 19:19:50 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "NeuralCIM recibe registro sanitario definitivo para tratar el Alzheimer leve y moderado",
+      "resumen": "El medicamento, desarrollado por el Centro de Inmunología Molecular, obtuvo la aprobación del CECMED tras los resultados de un ensayo clínico de fase III realizado en Cuba La entrada NeuralCIM recibe registro sanitario definitivo para tratar el Alzheimer leve y moderado se publicó primero en Tribuna",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/neuralcim-recibe-registro-sanitario-definitivo-para-tratar-el-alzheimer-leve-y-moderado/",
+      "destacada": true,
+      "tema": "neuralcim",
+      "fecha": "Sat, 26 Dec 2026 19:04:51 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Díaz-Canel a nuestros bomberos: “Éxitos en su labor heroica, valiente y cotidiana”",
+      "resumen": "El Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez, recorrió este viernes instituciones de las Fuerzas Armadas Revolucionarias (FAR) y del Ministerio del Interior (Minint) La entrada Díaz-Canel a nuestros bomberos: “Éxitos e",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/diaz-canel-a-nuestros-bomberos-exitos-en-su-labor-heroica-valiente-y-cotidiana/",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Sat, 26 Dec 2026 18:51:19 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Juez federal niega la libertad bajo fianza a cubano que ingresó a EE.UU. con parole humanitario y solicitó la residencia",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349219-juez-federal-niega-libertad-bajo-fianza-cubano",
+      "destacada": false,
+      "tema": "federal",
+      "fecha": "Sat, 26 Dec 2026 18:48:45 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Senador electo Abdul El-Sayed relaciona posible ataque de EE.UU. a Cuba con el interés de Trump en el cobalto",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349218-senador-electo-abdul-sayed-relaciona-posible-ataque",
+      "destacada": false,
+      "tema": "senador",
+      "fecha": "Sat, 26 Dec 2026 18:41:34 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Califican en Italia de inaceptable las amenazas de Trump contra Cuba",
+      "resumen": "El eurodiputado italiano Sandro Ruotolo, del opositor Partido Democrático (PD), calificó de “gravísimas e inaceptables” las amenazas del presidente estadounidense, Donald Trump, contra Cuba, país que no representa una amenaza para el mundo. The post Califican en Italia de inaceptable las amenazas de",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/califican-en-italia-de-inaceptable-las-amenazas-de-trump-contra-cuba/",
+      "destacada": false,
+      "tema": "califican",
+      "fecha": "Sat, 26 Dec 2026 18:41:00 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Caja China: cómo una familia cubana de Miami convirtió en negocio con ventas mundiales una idea vista en el barrio chino de La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349216-caja-china-familia-cubana-miami-convirtio-negocio",
+      "destacada": false,
+      "tema": "china",
+      "fecha": "Sat, 26 Dec 2026 18:28:45 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El hombre que quería estar en la primera línea de combate",
+      "resumen": "Una anécdota de finales de los años 80 invita a reflexionar sobre el entusiasmo combativo del que presume Díaz-Canel",
+      "imagen_url": "https://static.14ymedio.com/clip/99df8799-d1b1-458c-b9fe-3b27e229f9af_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/blogs/desde-aqui/hombre-queria-primera-linea-combate_132_1135004.html",
+      "destacada": false,
+      "tema": "hombre",
+      "fecha": "Sat, 26 Dec 2026 18:23:25 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "A punto de cerrar Encuesta deportiva de Prensa Latina",
+      "resumen": "La Habana, 26 dic (Prensa Latina) La Encuesta deportiva de la agencia Prensa Latina está hoy a punto de cerrar su votación y parece todo definido para conocer a los mejores deportistas de la región en 2026. The post A punto de cerrar Encuesta deportiva de Prensa Latina first appeared on Noticias Pre",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/a-punto-de-cerrar-encuesta-deportiva-de-prensa-latina/",
+      "destacada": false,
+      "tema": "punto",
+      "fecha": "Sat, 26 Dec 2026 18:22:51 +0000",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "¿Quién se queda y quién se va? El dilema de Washington y Miami ante una transición en Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349211-quien-queda-quien-dilema-washington-miami-transicion",
+      "destacada": false,
+      "tema": "quién",
+      "fecha": "Sat, 26 Dec 2026 18:18:49 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Solidaridad con Cuba en Panamá condena amenazas de agresión de EEUU",
+      "resumen": "Ciudad de Panamá, 26 dic (Prensa Latina) La Coordinadora Nacional de Solidaridad con Cuba en Panamá rechazó hoy categóricamente una intervención militar de Estados Unidos contra la isla, bajo cualquier pretexto. The post Solidaridad con Cuba en Panamá condena amenazas de agresión de EEUU first appea",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/solidaridad-con-cuba-en-panama-condena-amenazas-de-agresion-de-eeuu/",
+      "destacada": false,
+      "tema": "solidaridad",
+      "fecha": "Sat, 26 Dec 2026 18:16:44 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Proyecto Mi Costa apuesta a la resiliencia del cambio climático en la zona costera de Cuba",
+      "resumen": "El proyecto Mi Costa no detuvo sus acciones este 2026 en contra del cambio climático en Pinar del Río, al lograr la siembra de 1.356 plantaciones de 13 especies nativas de bosques de ciénagas en un área total de dos hectáreas, de conjunto con los lugareños. The post Proyecto Mi Costa apuesta a la re",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/proyecto-mi-costa-apuesta-a-la-resiliencia-del-cambio-climatico-en-la-zona-costera-de-cuba/",
+      "destacada": false,
+      "tema": "proyecto",
+      "fecha": "Sat, 26 Dec 2026 18:03:02 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "«Por un periodismo que no sea cómplice de la agresión militar contra Cuba»",
+      "resumen": "Periodistas y trabajadores de distintos países del mundo han lanzado una carta abierta a los medios de comunicación para exigir un periodismo comprometido con la verdad, la denuncia de las injusticias y la defensa de la soberanía de Cuba, ante la escalada de amenazas y agresiones de Estados Unidos c",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261226/por-un-periodismo-que-no-sea-complice-de-la-agresion-militar-contra-cuba/",
+      "destacada": false,
+      "tema": "periodismo",
+      "fecha": "Sat, 26 Dec 2026 18:02:51 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "2026: un año que anuncia para Cuba una Olimpiada peor que la de París",
+      "resumen": "DIARIO DE CUBA resume un 2026 desastroso para el deporte cubano, que deja un mal pronóstico sobre la actuación de Cuba en los Juegos Olímpicos de Los Ángeles 2028.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/deportes/1798304497_70370.html",
+      "destacada": false,
+      "tema": "anuncia",
+      "fecha": "Sat, 26 Dec 2026 18:01:37 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Díaz-Canel aparece en Santa Clara mientras se incrementan rumores de una acción militar de EE.UU.",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349214-diaz-canel-aparece-santa-clara-mientras-incrementan",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Sat, 26 Dec 2026 18:01:18 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Arqueología de un fracaso",
+      "resumen": "Las ruinas del antiguo hotel Gran Vía, en La Habana Vieja, condensan casi siete décadas de deterioro y desidia gubernamental",
+      "imagen_url": "https://static.14ymedio.com/clip/41ddb287-3d5c-42d8-9435-de3846db85fb_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/arqueologia-de-un-fracaso_1_1135000.html",
+      "destacada": false,
+      "tema": "arqueología",
+      "fecha": "Sat, 26 Dec 2026 17:56:12 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Crece preocupación en Italia por amenazas de agresión EEUU a Cuba",
+      "resumen": "Roma, 26 dic (Prensa Latina) La posibilidad de una agresión militar de Estados Unidos contra Cuba genera hoy preocupación y llamados a la movilización en Italia, donde políticos, organizaciones juveniles y movimientos sociales reclaman respeto a la soberanía de la isla. The post Crece preocupación e",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/crece-preocupacion-en-italia-por-amenazas-de-agresion-eeuu-a-cuba/",
+      "destacada": false,
+      "tema": "crece",
+      "fecha": "Sat, 26 Dec 2026 17:56:09 +0000",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Una silla de ruedas para Jessica Milena, una niña cubana con graves discapacidades y sin recursos",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798303813_70405.html",
+      "destacada": false,
+      "tema": "silla",
+      "fecha": "Sat, 26 Dec 2026 17:50:13 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Los radares registran movimientos de aviones cisterna a Florida en plena tensión EEUU-Cuba",
+      "resumen": "Aviones cisterna de EEUU vuelan a Florida; Waltz afirma que el régimen está \"más aislado diplomáticamente que nunca\" y las FAR que no habrá \"capitulaciones ni concesiones'\". #Cuba #RelacionesCubaEEUU",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798303126_70429.html",
+      "destacada": false,
+      "tema": "radares",
+      "fecha": "Sat, 26 Dec 2026 17:38:46 +0100",
+      "id": 22
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ninguna amenaza de guerra nos amedrenta, afirma la Central de Trabajadores de Cuba",
+      "resumen": "El Secretariado Nacional de la Central de Trabajadores de Cuba (CTC) aseguró que, en las últimas semanas, la amenaza prepotente del gobierno de Estados Unidos sobre una posible intervención militar en Cuba ha crecido a niveles de guerra psicológica. The post Ninguna amenaza de guerra nos amedrenta, ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/ninguna-amenaza-de-guerra-nos-amedrenta-afirma-la-central-de-trabajadores-de-cuba/",
+      "destacada": false,
+      "tema": "ninguna",
+      "fecha": "Sat, 26 Dec 2026 17:12:00 +0000",
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Organización de masas en Cuba rechaza escalada de acciones y declaraciones agresivas de EE.UU",
+      "resumen": "El Secretariado Ejecutivo Nacional de los Comités de Defensa de la Revolución (CDR) emitió este sábado una declaración en defensa de la soberanía, la paz y la independencia de Cuba. The post Organización de masas en Cuba rechaza escalada de acciones y declaraciones agresivas de EE.UU first appeared ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/organizacion-de-masas-en-cuba-rechaza-escalada-de-acciones-y-declaraciones-agresivas-de-ee-uu/",
+      "destacada": false,
+      "tema": "organización",
+      "fecha": "Sat, 26 Dec 2026 16:30:21 +0000",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Embajada de Sudáfrica en Cuba expresa preocupación por uso de la fuerza de EE.UU contra la nación caribeña",
+      "resumen": "La Embajada de Sudáfrica en Cuba publicó este sábado un comunicado en el que expresa su grave preocupación por las amenazas de uso de la fuerza contra Cuba por parte de Estados Unidos. The post Embajada de Sudáfrica en Cuba expresa preocupación por uso de la fuerza de EE.UU contra la nación caribeña",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/embajada-de-sudafrica-en-cuba-expresa-preocupacion-por-uso-de-la-fuerza-de-ee-uu-contra-la-nacion-caribena/",
+      "destacada": false,
+      "tema": "embajada",
+      "fecha": "Sat, 26 Dec 2026 15:54:06 +0000",
+      "id": 25
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.tribuna.cu/",
@@ -11,10 +336,10 @@
       "resumen": "Una carta abierta dirigida a periodistas y medios de comunicación de todo el mundo exhorta a rechazar cualquier forma de complicidad ante una eventual agresión militar contra Cuba y denuncia el silencio de sectores de la prensa internacional frente a las amenazas de Estados Unidos La entrada Carta a",
       "imagen_url": "",
       "enlace_original": "https://www.tribuna.cu/carta-abierta-llama-a-periodistas-del-mundo-a-rechazar-una-agresion-militar-contra-cuba/",
-      "destacada": true,
+      "destacada": false,
       "tema": "carta",
       "fecha": "Sat, 26 Dec 2026 15:17:22 +0000",
-      "id": 1
+      "id": 26
     },
     {
       "categoria": "politica",
@@ -24,49 +349,10 @@
       "resumen": "Miembros de las Fuerzas Armadas Revolucionarias realizaron este jueves y viernes trabajos de higienización en municipios capitalinos, como parte de una jornada masiva convocada por el Consejo de Defensa Provincial, el Partido, el Gobierno y las organizaciones de masas de La Habana. The post Fuerzas ",
       "imagen_url": "",
       "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/fuerzas-armadas-realizaron-trabajos-de-higienizacion-en-la-habana/",
-      "destacada": true,
+      "destacada": false,
       "tema": "fuerzas",
       "fecha": "Sat, 26 Dec 2026 14:56:59 +0000",
-      "id": 2
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Diario dominicano destaca aprobación fármaco cubano contra Alzheimer",
-      "resumen": "Santo Domingo, 26 dic (Prensa Latina) El periódico dominicano Listín Diario destaca hoy que el medicamento cubano NeuralCIM, destinado al tratamiento del Alzheimer, obtuvo el registro sanitario definitivo de las autoridades reguladoras de la isla, tras resultados favorables en ensayos clínicos. The ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/diario-dominicano-destaca-aprobacion-farmaco-cubano-contra-alzheimer/",
-      "destacada": true,
-      "tema": "diario",
-      "fecha": "Sat, 26 Dec 2026 14:52:06 +0000",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Gerardo Hernández felicita a los militares cubanos que pasaron la Navidad lejos de sus familias",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349204-gerardo-hernandez-felicita-militares-cubanos-pasaron",
-      "destacada": true,
-      "tema": "gerardo",
-      "fecha": "Sat, 26 Dec 2026 14:39:55 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Expresidente del PT brasileño repudia amenazas de EEUU contra Cuba",
-      "resumen": "Brasilia, 26 dic (Prensa Latina) El expresidente del brasileño Partido de los Trabajadores José Dirceu advirtió hoy que el bloqueo y las amenazas militares de Estados Unidos contra Cuba trascienden la isla y representan un peligro para la soberanía de América Latina. The post Expresidente del PT bra",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/expresidente-del-pt-brasileno-repudia-amenazas-de-eeuu-contra-cuba/",
-      "destacada": true,
-      "tema": "expresidente",
-      "fecha": "Sat, 26 Dec 2026 14:31:53 +0000",
-      "id": 5
+      "id": 27
     },
     {
       "categoria": "politica",
@@ -79,46 +365,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sat, 26 Dec 2026 14:26:56 +0000",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Organizaciones cubanas rechazan amenazas de agresión militar de EEUU",
-      "resumen": "La Habana, 26 dic (Prensa Latina) Organizaciones cubanas emitieron declaraciones donde rechazan las amenazas de agresión militar de Estados Unidos contra su país al tiempo que ratificaron la vocación de paz y resistencia del pueblo de la isla, difunden hoy diversos medios. The post Organizaciones cu",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/organizaciones-cubanas-rechazan-amenazas-de-agresion-militar-de-eeuu/",
-      "destacada": false,
-      "tema": "organizaciones",
-      "fecha": "Sat, 26 Dec 2026 14:26:16 +0000",
-      "id": 7
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ferias de fin de año en Cuba: fechas, lugares y precios anunciados por provincias",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e43231-s27061-nid349195-ferias-fin-ano-cuba-fechas-lugares-precios-anunciados",
-      "destacada": false,
-      "tema": "ferias",
-      "fecha": "Sat, 26 Dec 2026 14:25:30 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cubano Álvarez suma voto en Encuesta de Prensa Latina",
-      "resumen": "La Habana, 26 dic (Prensa Latina) El pelotero cubano Yordán Álvarez sumó hoy otro voto en la Encuesta de la agencia Prensa Latina para escoger a los mejores deportistas de Latinoamérica y el Caribe en la temporada, aunque todo parece indicar que no podrá alzarse con el premio masculino. The post Cub",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/cubano-alvarez-suma-voto-en-encuesta-de-prensa-latina/",
-      "destacada": false,
-      "tema": "cubano",
-      "fecha": "Sat, 26 Dec 2026 14:22:50 +0000",
-      "id": 9
+      "id": 28
     },
     {
       "categoria": "politica",
@@ -131,20 +378,7 @@
       "destacada": false,
       "tema": "ninguna",
       "fecha": "Sat, 26 Dec 2026 14:17:02 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Preocupa a Sudáfrica amenazas de uso de la fuerza contra Cuba",
-      "resumen": "Pretoria, 26 dic (Prensa Latina) Sudáfrica, a través de su ministerio de Relaciones Internacionales y Cooperación, manifestó hoy aquí su suma preocupación por el deterioro de la situación económica, humanitaria y de seguridad en Cuba. The post Preocupa a Sudáfrica amenazas de uso de la fuerza contra",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/preocupa-a-sudafrica-amenazas-de-uso-de-la-fuerza-contra-cuba/",
-      "destacada": false,
-      "tema": "preocupa",
-      "fecha": "Sat, 26 Dec 2026 14:16:18 +0000",
-      "id": 11
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -157,85 +391,7 @@
       "destacada": false,
       "tema": "falleció",
       "fecha": "Sat, 26 Dec 2026 13:58:35 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Sesiona Asamblea Municipal del Poder Popular de Plaza de la Revolución",
-      "resumen": "Los delegados evalúan este sábado la propuesta del Plan de la Economia y el Presupuesto para el año 2027 La entrada Sesiona Asamblea Municipal del Poder Popular de Plaza de la Revolución se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/sesiona-asamblea-municipal-del-poder-popular-de-plaza-de-la-revolucion/",
-      "destacada": false,
-      "tema": "sesiona",
-      "fecha": "Sat, 26 Dec 2026 13:58:32 +0000",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Qué es el USS Hershel «Woody» Williams, la base flotante de EE.UU. vista frente a Cuba, y qué se sabe de su misión",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e43231-s27061-nid349197-uss-hershel-woody-williams-base-flotante-eeuu-vista",
-      "destacada": false,
-      "tema": "hershel",
-      "fecha": "Sat, 26 Dec 2026 13:49:32 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Detectan movimientos de aviones cisterna militares hacia Florida en plena escalada de tensión con Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349201-detectan-movimientos-aviones-cisterna-militares",
-      "destacada": false,
-      "tema": "detectan",
-      "fecha": "Sat, 26 Dec 2026 13:39:56 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubanos con trámites en USCIS: cómo seguir tu caso en línea y qué significa cada estado",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e43231-s27061-nid349192-cubanos-tramites-uscis-seguir-caso-linea-significa",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Sat, 26 Dec 2026 13:32:32 +0100",
-      "id": 16
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Profesor sobre el régimen cubano: «Lo que temen es que nos escuchemos entre nosotros»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349191-profesor-regimen-cubano-temen-nos-escuchemos",
-      "destacada": false,
-      "tema": "profesor",
-      "fecha": "Sat, 26 Dec 2026 13:28:04 +0100",
-      "id": 17
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Del búnker de Maduro al infierno de Díaz-Canel: las armas de distracción masiva",
-      "resumen": "Las bravuconadas que no sirvieron para mantener al dictador venezolano en el poder encuentran hoy un eco casi idéntico en La Habana",
-      "imagen_url": "https://static.14ymedio.com/clip/b982bbc1-de41-42da-8548-c8cb25c94420_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/opinion/bunker-maduro-infierno-diaz-canel_1_1134979.html",
-      "destacada": false,
-      "tema": "búnker",
-      "fecha": "Sat, 26 Dec 2026 13:18:29 +0000",
-      "id": 18
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -248,7 +404,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Sat, 26 Dec 2026 13:01:53 +0100",
-      "id": 19
+      "id": 31
     },
     {
       "categoria": "transporte",
@@ -261,7 +417,7 @@
       "destacada": false,
       "tema": "vuelos",
       "fecha": "Sat, 26 Dec 2026 12:54:26 +0000",
-      "id": 20
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -274,33 +430,33 @@
       "destacada": false,
       "tema": "derrumbe",
       "fecha": "Sat, 26 Dec 2026 12:46:36 +0100",
-      "id": 21
+      "id": 33
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "EE.UU. emite nuevos NOTAM al norte de La Habana por posibles operaciones militares",
+      "titulo": "Cuba para el 2027",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e207888-s27061-nid349196-eeuu-emite-nuevos-notam-al-norte-habana-posibles",
+      "enlace_original": "https://www.martinoticias.com/a/487918.html",
       "destacada": false,
-      "tema": "emite",
-      "fecha": "Sat, 26 Dec 2026 12:37:41 +0100",
-      "id": 22
+      "tema": "",
+      "fecha": "Sat, 26 Dec 2026 12:30:00 -0500",
+      "id": 34
     },
     {
       "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Qué trae la prensa cubana, sábado 26 de diciembre de 2026",
-      "resumen": "",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "De cara al sol",
+      "resumen": "“De cara al sol” es una tribuna martiana que da voz a quienes bajo el régimen dictatorial cubano. Para Cuba que sufre, nuestra primera palabra; para quienes dentro de Cuba son llevados a oscuras prisiones, el primer pensamiento.",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/que-trae-la-prensa-cubana-sabado-26-de-diciembre-de-2026/",
+      "enlace_original": "https://www.martinoticias.com/a/486667.html",
       "destacada": false,
-      "tema": "prensa",
-      "fecha": "Sat, 26 Dec 2026 12:30:00 +0000",
-      "id": 23
+      "tema": "",
+      "fecha": "Sat, 26 Dec 2026 12:30:00 -0500",
+      "id": 35
     },
     {
       "categoria": "politica",
@@ -313,7 +469,20 @@
       "destacada": false,
       "tema": "pedro",
       "fecha": "Sat, 26 Dec 2026 12:29:54 +0000",
-      "id": 24
+      "id": 36
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Declaración de los Comités de Defensa de la Revolución",
+      "resumen": "En defensa de la soberanía, la paz y la independencia de Cuba",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-26/declaracion-de-los-comites-de-defensa-de-la-revolucion-26-12-2026-12-12-21",
+      "destacada": false,
+      "tema": "declaración",
+      "fecha": "Sat, 26 Dec 2026 12:12:21 -0500",
+      "id": 37
     },
     {
       "categoria": "politica",
@@ -326,7 +495,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sat, 26 Dec 2026 12:09:13 +0000",
-      "id": 25
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -339,7 +508,7 @@
       "destacada": false,
       "tema": "palmas",
       "fecha": "Sat, 26 Dec 26 11:38:00 +0100",
-      "id": 26
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -352,7 +521,7 @@
       "destacada": false,
       "tema": "música",
       "fecha": "Sat, 26 Dec 26 11:21:00 +0100",
-      "id": 27
+      "id": 40
     },
     {
       "categoria": "politica",
@@ -365,7 +534,20 @@
       "destacada": false,
       "tema": "presidente",
       "fecha": "Sat, 26 Dec 26 11:14:00 +0100",
-      "id": 28
+      "id": 41
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Carta abierta a periodistas y medios del mundo: por un periodismo que no sea cómplice de la agresión militar contra Cuba",
+      "resumen": "El silencio de gran parte de la prensa internacional no solo contraviene los principios éticos del periodismo, sino que constituye una forma de complicidad con el crimen",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-26/carta-abierta-a-periodistas-y-medios-del-mundo-por-un-periodismo-que-no-sea-complice-de-la-agresion-militar-contra-cuba-26-12-2026-11-12-10",
+      "destacada": false,
+      "tema": "carta",
+      "fecha": "Sat, 26 Dec 2026 11:12:10 -0500",
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -378,7 +560,7 @@
       "destacada": false,
       "tema": "cossío",
       "fecha": "Sat, 26 Dec 26 11:11:00 +0100",
-      "id": 29
+      "id": 43
     },
     {
       "categoria": "transporte",
@@ -391,7 +573,7 @@
       "destacada": false,
       "tema": "aviación",
       "fecha": "Sat, 26 Dec 2026 11:05:40 +0100",
-      "id": 30
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -404,7 +586,7 @@
       "destacada": false,
       "tema": "periodistas",
       "fecha": "Sat, 26 Dec 26 11:04:00 +0100",
-      "id": 31
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -417,7 +599,7 @@
       "destacada": false,
       "tema": "agencia",
       "fecha": "Sat, 26 Dec 26 10:45:00 +0100",
-      "id": 32
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -430,7 +612,7 @@
       "destacada": false,
       "tema": "reloj",
       "fecha": "Sat, 26 Dec 26 10:44:00 +0100",
-      "id": 33
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -443,7 +625,7 @@
       "destacada": false,
       "tema": "rumor",
       "fecha": "Sat, 26 Dec 26 10:42:00 +0100",
-      "id": 34
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -456,7 +638,7 @@
       "destacada": false,
       "tema": "queremos",
       "fecha": "Sat, 26 Dec 26 10:40:00 +0100",
-      "id": 35
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -469,20 +651,7 @@
       "destacada": false,
       "tema": "borde",
       "fecha": "Sat, 26 Dec 26 10:39:00 +0100",
-      "id": 36
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Participa Díaz-Canel en sesión de la Asamblea Municipal de Santa Clara",
-      "resumen": "Miguel Díaz-Canel Bermúdez, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, participa hoy en la XXX sesión ordinaria de la Asamblea Municipal del Poder Popular de Santa Clara, que tiene por sede el teatro de la Universidad Central Marta Abreu de Las V",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-26/participa-diaz-canel-en-sesion-de-la-asamblea-municipal-de-santa-clara-26-12-2026-09-12-53",
-      "destacada": false,
-      "tema": "participa",
-      "fecha": "Sat, 26 Dec 2026 09:12:53 -0500",
-      "id": 37
+      "id": 50
     },
     {
       "categoria": "politica",
@@ -495,137 +664,20 @@
       "destacada": false,
       "tema": "representa",
       "fecha": "Sat, 26 Dec 2026 09:12:14 -0500",
-      "id": 38
+      "id": 51
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
+      "categoria": "transporte",
+      "fuente": "https://giron.cu/",
       "fuente_tipo": "alternativa",
-      "titulo": "Abriendo Espacios",
-      "resumen": "Un programa dedicado a conocer la realidad de la violencia de género en Cuba. Una espacio para dar voz a la mujer cubana.",
+      "titulo": "El Ojo y la Memoria: «Resistiré» viaja a La Habana: la piel como memoria en Fiart 2026",
+      "resumen": "La muestra personal del creador matancero Luis Octavio Hernández Rodríguez se inaugura en la Galería 23 y 12, en El Vedado, como parte de Fiart 2026",
       "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486657.html",
+      "enlace_original": "https://giron.cu/2026/12/26/resistire-la-piel-como-memoria-en-fiart-2026/",
       "destacada": false,
-      "tema": "abriendo",
-      "fecha": "Sat, 26 Dec 2026 09:00:00 -0500",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cómo la prensa occidental legitima una invasión a Cuba",
-      "resumen": "Un repaso a los medios cómplices de la agresión de Estados Unidos",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-26/como-la-prensa-occidental-legitima-una-invasion-a-cuba-26-12-2026-08-12-38",
-      "destacada": false,
-      "tema": "prensa",
-      "fecha": "Sat, 26 Dec 2026 08:12:38 -0500",
-      "id": 40
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Carta abierta a periodistas y medios del mundo contra la complicidad con una agresión militar a Cuba",
-      "resumen": "En esta situación existe un agresor y un agredido: una potencia nuclear que amenaza a un pequeño país, una potencia económica que impone de manera sistemática un castigo colectivo contra un pueblo pacífico .Ningún medio de comunicación ni ningún periodista honesto o decente puede considerar que info",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/26/carta-abierta-a-periodistas-y-medios-del-mundo-contra-la-complicidad-con-una-agresion-militar-a-cuba/",
-      "destacada": false,
-      "tema": "carta",
-      "fecha": "Sat, 26 Dec 2026 07:46:56 +0000",
-      "id": 41
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Recorrió Díaz-Canel instituciones de las FAR y el Minint",
-      "resumen": "Este viernes, el Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez, recorrió instituciones de las Fuerzas Armadas Revolucionarias (FAR) y del Ministerio del Interior (Minint). The post Recorrió Díaz-Canel instituciones de las ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/25/recorrio-diaz-canel-instituciones-de-las-far-y-el-minint/",
-      "destacada": false,
-      "tema": "recorrió",
-      "fecha": "Sat, 26 Dec 2026 03:12:20 +0000",
-      "id": 42
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Sucursales de Banco Metropolitano que prestarán servicio este 26 de diciembre de 2026",
-      "resumen": "En el horario de 9:00 a.m., a 1:00 p.m. Solo para operaciones de caja La entrada Sucursales de Banco Metropolitano que prestarán servicio este 26 de diciembre de 2026 se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/sucursales-de-banco-metropolitano-que-prestaran-servicio-este-26-de-diciembre-de-2026/",
-      "destacada": false,
-      "tema": "sucursales",
-      "fecha": "Fri, 25 Dec 2026 22:55:12 +0000",
-      "id": 43
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "UJC: “Los jóvenes cubanos estamos listos para defender la Patria”",
-      "resumen": "Cuba ha demostrado históricamente que su vocación es la promoción de la cooperación, la solidaridad y el respeto irrestricto a la soberanía de los pueblos, y a los propósitos y principios de la Carta de las Naciones Unidas y el Derecho Internacional. Somos un país de paz, que no amenaza a la segurid",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/25/ujc-los-jovenes-cubanos-estamos-listos-para-defender-la-patria/",
-      "destacada": false,
-      "tema": "jóvenes",
-      "fecha": "Fri, 25 Dec 2026 22:01:59 +0000",
-      "id": 44
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba rechaza la total sumisión del gobierno trinitario a la política imperialista de agresión y bloqueo",
-      "resumen": "En claro acto de subordinación a la política imperialista contra Cuba, el gobierno de Trinidad y Tobago ha decidido romper relaciones diplomáticas con Cuba",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261225/minrex-cuba-rechaza-la-total-sumision-del-gobierno-trinitario-a-la-politica-imperialista-de-agresion-y-bloqueo/",
-      "destacada": false,
-      "tema": "rechaza",
-      "fecha": "Fri, 25 Dec 2026 18:40:15 +0000",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "UJC: Los jóvenes cubanos estamos y estaremos listos para defender la Patria, el Socialismo y la Revolución",
-      "resumen": "Declaración de la Unión de Jóvenes Comunistas",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261225/ujc-los-jovenes-cubanos-estamos-y-estaremos-listos-para-defender-la-patria-el-socialismo-y-la-revolucion/",
-      "destacada": false,
-      "tema": "jóvenes",
-      "fecha": "Fri, 25 Dec 2026 18:15:13 +0000",
-      "id": 46
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel dice que sus militares están activados pese al Fin de Año para 'evitar sorpresas'",
-      "resumen": "Mientras los cubanos tratan de sobrevivir y de disfrutar las fiestas navideñas, la cúpula pierde el sueño ante los preparativos militares de Estados Unidos.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1798217143_70425.html",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Fri, 25 Dec 2026 17:45:43 +0100",
-      "id": 47
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Declaración de la CTC: ninguna amenaza de guerra nos amedrenta",
-      "resumen": "Los trabajadores cubanos seguimos siendo ese ejército dispuesto a salir de los centros laborales para vestirnos de verde olivo cuando la Patria está en peligro",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261225/declaracion-de-la-ctc-ninguna-amenaza-de-guerra-nos-amedrenta/",
-      "destacada": false,
-      "tema": "declaración",
-      "fecha": "Fri, 25 Dec 2026 16:11:29 +0000",
-      "id": 48
+      "tema": "memoria",
+      "fecha": "Sat, 26 Dec 2026 06:06:56 +0000",
+      "id": 52
     }
   ]
 }
