@@ -1,8 +1,86 @@
 {
   "fecha": "2026-12-26",
-  "hora": "01:56",
-  "total": 45,
+  "hora": "08:03",
+  "total": 44,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Carta abierta a periodistas y medios del mundo contra la complicidad con una agresión militar a Cuba",
+      "resumen": "En esta situación existe un agresor y un agredido: una potencia nuclear que amenaza a un pequeño país, una potencia económica que impone de manera sistemática un castigo colectivo contra un pueblo pacífico .Ningún medio de comunicación ni ningún periodista honesto o decente puede considerar que info",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/26/carta-abierta-a-periodistas-y-medios-del-mundo-contra-la-complicidad-con-una-agresion-militar-a-cuba/",
+      "destacada": true,
+      "tema": "carta",
+      "fecha": "Sat, 26 Dec 2026 07:46:56 +0000",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Padre pinareño: «Si algo sobrará esta navidad en Cuba serán las sillas vacías»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349190-padre-pinareno-algo-sobrara-esta-navidad-cuba-seran",
+      "destacada": true,
+      "tema": "padre",
+      "fecha": "Sat, 26 Dec 2026 07:06:53 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Directorio visibiliza iniciativas de emprendedoras a favor de las infancias",
+      "resumen": "El directorio “Mujeres que emprenden por las infancias 2026” reúne 57 iniciativas lideradas por cuba...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126862-directorio-visibiliza-iniciativas-de-emprendedoras-a-favor-de-las-infancias.jpg?t=1797977845",
+      "enlace_original": "https://www.cubainformacion.tv/genero/20261226/126862/126862-directorio-visibiliza-iniciativas-de-emprendedoras-a-favor-de-las-infancias",
+      "destacada": true,
+      "tema": "directorio",
+      "fecha": "Sat, 26 Dec 26 07:00:00 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Laos y Cuba refuerzan lazos históricos con memorando hasta 2031",
+      "resumen": "Vientián, 26 dic (Prensa Latina) Los Comités de Defensa de la Revolución (CDR) y el Frente Lao para el Desarrollo Nacional trazaron su hoja de ruta hasta 2031, con la solidaridad como eje y la cooperación concreta como fortaleza, destacaron hoy fuentes diplomáticas. The post Laos y Cuba refuerzan la",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/laos-y-cuba-refuerzan-lazos-historicos-con-memorando-hasta-2031/",
+      "destacada": true,
+      "tema": "refuerzan",
+      "fecha": "Sat, 26 Dec 2026 06:19:25 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba no representa una amenaza para EEUU, afirma congresista",
+      "resumen": "Washington, 26 dic (Prensa Latina) “Cuba no representa una amenaza inminente para Estados Unidos”, afirmó la congresista demócrata Pramila Jayapal en nuevo llamado a la cordura ante los crecientes peligros de agresión militar por parte del Gobierno de Donald Trump a la isla. The post Cuba no represe",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/cuba-no-representa-una-amenaza-para-eeuu-afirma-congresista/",
+      "destacada": true,
+      "tema": "representa",
+      "fecha": "Sat, 26 Dec 2026 05:30:57 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "CubaXCuba: «En la espera estamos perdiendo lo que queda de nuestra nación»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349179-cubaxcuba-espera-estamos-perdiendo-queda-nuestra",
+      "destacada": false,
+      "tema": "cubaxcuba",
+      "fecha": "Sat, 26 Dec 2026 04:03:56 +0100",
+      "id": 6
+    },
     {
       "categoria": "economia",
       "fuente": "https://www.cibercuba.com",
@@ -11,10 +89,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27061-nid349187-sobresaltos-asi-cierran-dolar-euro-cuba",
-      "destacada": true,
+      "destacada": false,
       "tema": "tipo_cambio",
       "fecha": "Sat, 26 Dec 2026 01:21:22 +0100",
-      "id": 1
+      "id": 7
     },
     {
       "categoria": "sociedad",
@@ -24,10 +102,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199291-s27061-nid349181-ujc-responde-posible-intervencion-militar-cuba",
-      "destacada": true,
+      "destacada": false,
       "tema": "responde",
       "fecha": "Sat, 26 Dec 2026 00:35:39 +0100",
-      "id": 2
+      "id": 8
     },
     {
       "categoria": "politica",
@@ -37,75 +115,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349185-diaz-canel-visita-bomberos-heridos-incendio-habana",
-      "destacada": true,
+      "destacada": false,
       "tema": "canel",
       "fecha": "Sat, 26 Dec 2026 00:26:09 +0100",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Fuertes marejadas e inundaciones costeras en el Malecón de La Habana en plena Navidad",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199291-s27061-nid349175-fuertes-marejadas-inundaciones-costeras-malecon",
-      "destacada": true,
-      "tema": "fuertes",
-      "fecha": "Sat, 26 Dec 2026 00:13:13 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Un Santa Claus a la cubana: la última ocurrencia de Chequera",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209395-s27065-nid349173-santa-claus-cubana-ultima-ocurrencia-chequera",
-      "destacada": true,
-      "tema": "santa",
-      "fecha": "Sat, 26 Dec 2026 00:06:53 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EE.UU. recuerda a los presos políticos de Cuba y Nicaragua en Navidad: «Las sillas vacías en la mesa festiva»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199291-s27061-nid349177-eeuu-recuerda-presos-politicos-cuba-nicaragua",
-      "destacada": false,
-      "tema": "recuerda",
-      "fecha": "Sat, 26 Dec 2026 00:02:20 +0100",
-      "id": 6
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Dos cubanos más con parole humanitario, liberados de Glades en 24 horas: el Gobierno admite ante la jueza que su detención contradice al 11.º Circuito",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-25-u1-e199894-s27061-nid349183-dos-cubanos-parole-humanitario-liberados-glades-24",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Fri, 25 Dec 2026 23:59:30 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cebrapaz de Brasil ratifica apoyo y solidaridad con Cuba",
-      "resumen": "Brasilia, 25 dic (Prensa Latina) El Centro Brasileño de Solidaridad con los Pueblos y Lucha por la Paz (Cebrapaz) ratificó hoy su respaldo a Cuba y su compromiso de defender la soberanía, independencia y continuidad de su proyecto socialista. The post Cebrapaz de Brasil ratifica apoyo y solidaridad ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/25/cebrapaz-de-brasil-ratifica-apoyo-y-solidaridad-con-cuba/",
-      "destacada": false,
-      "tema": "cebrapaz",
-      "fecha": "Fri, 25 Dec 2026 23:14:44 +0000",
-      "id": 8
+      "id": 9
     },
     {
       "categoria": "economia",
@@ -118,7 +131,7 @@
       "destacada": false,
       "tema": "sucursales",
       "fecha": "Fri, 25 Dec 2026 22:55:12 +0000",
-      "id": 9
+      "id": 10
     },
     {
       "categoria": "sociedad",
@@ -131,7 +144,7 @@
       "destacada": false,
       "tema": "invadirá",
       "fecha": "Fri, 25 Dec 26 22:30:00 +0100",
-      "id": 10
+      "id": 11
     },
     {
       "categoria": "sociedad",
@@ -144,7 +157,7 @@
       "destacada": false,
       "tema": "estados",
       "fecha": "Fri, 25 Dec 26 22:10:00 +0100",
-      "id": 11
+      "id": 12
     },
     {
       "categoria": "sociedad",
@@ -157,7 +170,7 @@
       "destacada": false,
       "tema": "paradójico",
       "fecha": "Fri, 25 Dec 26 22:05:00 +0100",
-      "id": 12
+      "id": 13
     },
     {
       "categoria": "energia",
@@ -170,7 +183,7 @@
       "destacada": false,
       "tema": "calendario",
       "fecha": "Fri, 25 Dec 2026 22:04:30 +0000",
-      "id": 13
+      "id": 14
     },
     {
       "categoria": "sociedad",
@@ -183,7 +196,7 @@
       "destacada": false,
       "tema": "jóvenes",
       "fecha": "Fri, 25 Dec 2026 22:01:59 +0000",
-      "id": 14
+      "id": 15
     },
     {
       "categoria": "transporte",
@@ -196,7 +209,20 @@
       "destacada": false,
       "tema": "redes",
       "fecha": "Fri, 25 Dec 2026 21:53:00 +0000",
-      "id": 15
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Barbacoa de Pepe",
+      "resumen": "La Barbacoa de Pepe es un muestrario de la nostalgia cubana con datos y curiosidades de los temas más variados, para la audiencia cubana. También trataremos temas internacionales y locales, siempre con el fin de educar al Cubano de la Isla. Con la elocuencia de Pepe Forte.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/486542.html",
+      "destacada": false,
+      "tema": "barbacoa",
+      "fecha": "Fri, 25 Dec 2026 21:00:00 -0500",
+      "id": 17
     },
     {
       "categoria": "politica",
@@ -209,46 +235,7 @@
       "destacada": false,
       "tema": "disminuye",
       "fecha": "Fri, 25 Dec 2026 20:41:57 +0000",
-      "id": 16
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Mujeres peruanas rechazan amenazas de agresión militar de EEUU a Cuba",
-      "resumen": "Lima, 25 dic (Prensa Latina) El Movimiento de Mujeres Todas Somos Micaelas de Perú denunció hoy los planes de agresión que intensifica Estados Unidos contra Cuba. The post Mujeres peruanas rechazan amenazas de agresión militar de EEUU a Cuba first appeared on Noticias Prensa Latina.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/25/mujeres-peruanas-rechazan-amenazas-de-agresion-militar-de-eeuu-a-cuba/",
-      "destacada": false,
-      "tema": "mujeres",
-      "fecha": "Fri, 25 Dec 2026 20:29:27 +0000",
-      "id": 17
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cines cubanos cierran sus proyecciones de este 2026 en La Habana",
-      "resumen": "La Habana, 25 dic (Prensa Latina) Varias salas de esta capital cerrarán su programación de 2026 hoy y este fin de semana, con la proyección de exitosos filmes del séptimo arte nacional. The post Cines cubanos cierran sus proyecciones de este 2026 en La Habana first appeared on Noticias Prensa Latina",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/25/cines-cubanos-cierran-sus-proyecciones-de-este-2026-en-la-habana/",
-      "destacada": false,
-      "tema": "cines",
-      "fecha": "Fri, 25 Dec 2026 20:13:33 +0000",
       "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 8:00 PM",
-      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486541.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Fri, 25 Dec 2026 20:00:00 -0500",
-      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -261,7 +248,7 @@
       "destacada": false,
       "tema": "falleció",
       "fecha": "Fri, 25 Dec 2026 18:41:59 +0000",
-      "id": 20
+      "id": 19
     },
     {
       "categoria": "politica",
@@ -274,7 +261,7 @@
       "destacada": false,
       "tema": "rechaza",
       "fecha": "Fri, 25 Dec 2026 18:40:15 +0000",
-      "id": 21
+      "id": 20
     },
     {
       "categoria": "sociedad",
@@ -287,7 +274,7 @@
       "destacada": false,
       "tema": "jóvenes",
       "fecha": "Fri, 25 Dec 2026 18:15:13 +0000",
-      "id": 22
+      "id": 21
     },
     {
       "categoria": "politica",
@@ -300,7 +287,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Fri, 25 Dec 2026 17:45:43 +0100",
-      "id": 23
+      "id": 22
     },
     {
       "categoria": "economia",
@@ -313,7 +300,7 @@
       "destacada": false,
       "tema": "cossío",
       "fecha": "Fri, 25 Dec 2026 17:21:38 +0000",
-      "id": 24
+      "id": 23
     },
     {
       "categoria": "politica",
@@ -326,20 +313,7 @@
       "destacada": false,
       "tema": "académicos",
       "fecha": "Fri, 25 Dec 2026 17:11:45 +0000",
-      "id": 25
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 5:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486535.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Fri, 25 Dec 2026 17:00:30 -0500",
-      "id": 26
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -352,20 +326,7 @@
       "destacada": false,
       "tema": "declaración",
       "fecha": "Fri, 25 Dec 2026 16:11:29 +0000",
-      "id": 27
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Las Noticias Como Son",
-      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486521.html",
-      "destacada": false,
-      "tema": "noticias",
-      "fecha": "Fri, 25 Dec 2026 16:00:30 -0500",
-      "id": 28
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -378,7 +339,20 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Fri, 25 Dec 2026 15:16:35 +0100",
-      "id": 29
+      "id": 26
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ninguna amenaza de guerra nos amedrenta",
+      "resumen": "Declaración de la Central de Trabajadores de Cuba&nbsp;",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-25/ninguna-amenaza-de-guerra-nos-amedrenta",
+      "destacada": false,
+      "tema": "ninguna",
+      "fecha": "Fri, 25 Dec 2026 15:12:42 -0500",
+      "id": 27
     },
     {
       "categoria": "politica",
@@ -391,7 +365,7 @@
       "destacada": false,
       "tema": "defensa",
       "fecha": "Fri, 25 Dec 2026 15:11:46 +0000",
-      "id": 30
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -404,7 +378,7 @@
       "destacada": false,
       "tema": "turrón",
       "fecha": "Fri, 25 Dec 2026 14:59:17 +0000",
-      "id": 31
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -417,7 +391,7 @@
       "destacada": false,
       "tema": "selección",
       "fecha": "Fri, 25 Dec 2026 14:27:17 +0100",
-      "id": 32
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -430,7 +404,20 @@
       "destacada": false,
       "tema": "buques",
       "fecha": "Fri, 25 Dec 2026 13:15:46 +0100",
-      "id": 33
+      "id": 31
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "«Quien se levanta hoy con Cuba se levanta para todos los tiempos»",
+      "resumen": "Declaración de la Unión de Jóvenes Comunistas&nbsp;",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-25/quien-se-levanta-hoy-con-cuba-se-levanta-para-todos-los-tiempos",
+      "destacada": false,
+      "tema": "quien",
+      "fecha": "Fri, 25 Dec 2026 13:12:20 -0500",
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -443,7 +430,7 @@
       "destacada": false,
       "tema": "dicen",
       "fecha": "Fri, 25 Dec 2026 13:07:38 +0000",
-      "id": 34
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -456,7 +443,7 @@
       "destacada": false,
       "tema": "antes",
       "fecha": "Fri, 25 Dec 2026 13:00:58 +0100",
-      "id": 35
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -469,7 +456,7 @@
       "destacada": false,
       "tema": "bensi",
       "fecha": "Fri, 25 Dec 2026 12:05:19 +0000",
-      "id": 36
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -482,7 +469,7 @@
       "destacada": false,
       "tema": "granel",
       "fecha": "Fri, 25 Dec 2026 12:05:09 +0000",
-      "id": 37
+      "id": 36
     },
     {
       "categoria": "politica",
@@ -495,7 +482,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Fri, 25 Dec 2026 11:53:03 +0000",
-      "id": 38
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -508,7 +495,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Fri, 25 Dec 2026 11:43:31 +0100",
-      "id": 39
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -521,7 +508,7 @@
       "destacada": false,
       "tema": "cierre",
       "fecha": "Fri, 25 Dec 2026 11:40:59 +0000",
-      "id": 40
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -534,7 +521,7 @@
       "destacada": false,
       "tema": "carta",
       "fecha": "Fri, 25 Dec 2026 11:30:00 GMT",
-      "id": 41
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -547,7 +534,7 @@
       "destacada": false,
       "tema": "pueblo",
       "fecha": "Fri, 25 Dec 26 08:31:00 +0100",
-      "id": 42
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -560,7 +547,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 25 Dec 26 08:30:00 +0100",
-      "id": 43
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -573,7 +560,7 @@
       "destacada": false,
       "tema": "abasto",
       "fecha": "Fri, 25 Dec 26 08:28:00 +0100",
-      "id": 44
+      "id": 43
     },
     {
       "categoria": "politica",
@@ -586,7 +573,7 @@
       "destacada": false,
       "tema": "gobierno",
       "fecha": "Fri, 25 Dec 26 08:21:00 +0100",
-      "id": 45
+      "id": 44
     }
   ]
 }
