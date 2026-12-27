@@ -1,8 +1,255 @@
 {
-  "fecha": "2026-12-26",
-  "hora": "23:14",
-  "total": 53,
+  "fecha": "2026-12-27",
+  "hora": "03:38",
+  "total": 55,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cubanos en Venezuela condenan amenazas de agresión de EEUU",
+      "resumen": "Caracas, 26 dic (Prensa Latina) La Asociación de Cubanos Residentes en Venezuela condenó hoy las amenazas de una posible agresión militar y la escalada intervencionista de Estados Unidos contra la isla. The post Cubanos en Venezuela condenan amenazas de agresión de EEUU first appeared on Noticias Pr",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/cubanos-en-venezuela-condenan-amenazas-de-agresion-de-eeuu/",
+      "destacada": true,
+      "tema": "cubanos",
+      "fecha": "Sun, 27 Dec 2026 03:17:50 +0000",
+      "id": 1
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Con la misma convicción de David",
+      "resumen": "Por ejemplo, ahora mismo en Cuba estamos preparados para enfrentar una posible invasión a nuestro país por parte de las tropas norteamericanas del Comando Sur. Parece que ante la negativa de la administración del presidente Trump de sostener un diálogo serio y profundo con el gobierno cubano, para t",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/26/con-la-misma-conviccion-de-david/",
+      "destacada": true,
+      "tema": "misma",
+      "fecha": "Sun, 27 Dec 2026 03:10:39 +0000",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Legisladores de México rechazan amenaza de intervención en Cuba",
+      "resumen": "Ciudad de México, 26 dic (Prensa Latina) Diputados, senadores, diplomáticos y disímiles voces de México reafirmaron hoy su solidaridad con Cuba y rechazaron las amenazas de intervención militar de Estados Unidos en la isla. The post Legisladores de México rechazan amenaza de intervención en Cuba fir",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/legisladores-de-mexico-rechazan-amenaza-de-intervencion-en-cuba/",
+      "destacada": true,
+      "tema": "legisladores",
+      "fecha": "Sun, 27 Dec 2026 03:03:05 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "Canciller iraní: Irán apoya al Gobierno y al pueblo de Cuba",
+      "resumen": "En una llamada a su homólogo cubano, el jefe de la diplomacia de Teherán manifestó el apoyo de Irán a Cuba ante las amenazas de agresión estadounidenses.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b303525e9ff715e073be200.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644774-canciller-irani-iran-apoya-gobierno-pueblo-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": true,
+      "tema": "canciller",
+      "fecha": "Sun, 27 Dec 2026 02:58:31 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Partido Morena expresa solidaridad con Cuba y condena bloqueo y amenazas militares",
+      "resumen": "El Comité Ejecutivo Nacional del Movimiento de Regeneración Nacional Morena expresó este sábado 26 de diciembre su solidaridad y respaldo al pueblo de Cuba mediante un posicionamiento oficial. The post Partido Morena expresa solidaridad con Cuba y condena bloqueo y amenazas militares first appeared ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/partido-morena-expresa-solidaridad-con-cuba-y-condena-bloqueo-y-amenazas-militares/",
+      "destacada": true,
+      "tema": "partido",
+      "fecha": "Sun, 27 Dec 2026 02:36:33 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Rechaza expresidente boliviano amenazas de EEUU contra Cuba",
+      "resumen": "La Paz, 26 dic (Prensa Latina) El expresidente de Bolivia Evo Morales (2006-2019) rechazó hoy las amenazas del gobierno de Estados Unidos de llevar a cabo una agresión militar contra Cuba, país latinoamericano soberano. The post Rechaza expresidente boliviano amenazas de EEUU contra Cuba first appea",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/rechaza-expresidente-boliviano-amenazas-de-eeuu-contra-cuba/",
+      "destacada": false,
+      "tema": "rechaza",
+      "fecha": "Sun, 27 Dec 2026 02:24:25 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "salud",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Santiago de Cuba: Renovación de Urgencias del Hospital Saturnino Lora prevista concluir en saludo al 1 de enero de 2027",
+      "resumen": "La renovación de la Unidad Provincial de Urgencias y Emergencias Médicas del Hospital Clínico Quirúrgico Docente Saturnino Lora Torres, constituye una de las principales inversiones del sector de la Salud que se prevé concluir en saludo al primero de enero de 2027. The post Santiago de Cuba: Renovac",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/santiago-de-cuba-renovacion-de-urgencias-del-hospital-saturnino-lora-prevista-concluir-en-saludo-al-1-de-enero-de-2027/",
+      "destacada": false,
+      "tema": "santiago",
+      "fecha": "Sun, 27 Dec 2026 02:15:52 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Belice expresa preocupación por aumento de tensiones en torno a Cuba",
+      "resumen": "Belmopán, 26 dic (Prensa Latina) El Gobierno de Belice expresó hoy su preocupación por el aumento de las tensiones en torno a Cuba y llamó a privilegiar el diálogo y evitar el uso de la fuerza. The post Belice expresa preocupación por aumento de tensiones en torno a Cuba first appeared on Noticias P",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/belice-expresa-preocupacion-por-aumento-de-tensiones-en-torno-a-cuba/",
+      "destacada": false,
+      "tema": "belice",
+      "fecha": "Sun, 27 Dec 2026 02:07:55 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Temporal en Ecuador deja 101 muertos, 3 desaparecidos y 90 heridos",
+      "resumen": "El reporte oficial acumulado desde el pasado 29 de agosto hasta el pasado viernes 25 de diciembre contabiliza 101 personas fallecidas, 3 desaparecidos y 90 heridos en medio de la temporada invernal. The post Temporal en Ecuador deja 101 muertos, 3 desaparecidos y 90 heridos first appeared on Cubadeb",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/temporal-en-ecuador-deja-101-muertos-3-desaparecidos-y-90-heridos/",
+      "destacada": false,
+      "tema": "temporal",
+      "fecha": "Sun, 27 Dec 2026 02:04:59 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "\"Se intensificarán y resultarán muy dolorosos\": Hutíes advierten a Arabia Saudita sobre sus ataques",
+      "resumen": "El grupo instó a Riad a detener su agresión y levantar el bloqueo sobre Yemen.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b305a6c59bf5b5c62362ca2.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644787-intensificaran-resultaran-dolorosas-huties-advierten?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "intensificarán",
+      "fecha": "Sun, 27 Dec 2026 01:58:04 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El cheque del SSI llega este 31 de diciembre con el aumento del 3,6%: cuánto cobrarán los cubanos mayores y discapacitados en Florida",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349242-cheque-ssi-llega-este-31-diciembre-aumento-36-cuanto",
+      "destacada": false,
+      "tema": "cheque",
+      "fecha": "Sun, 27 Dec 2026 01:55:42 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Calma en el mercado informal de divisas en Cuba: el dólar cierra en 968 pesos y el euro en 1.010",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e199894-s27061-nid349248-calma-mercado-informal-divisas-cuba-dolar-cierra-968",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Sun, 27 Dec 2026 01:52:20 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Dejen a Cuba en paz, exige el músico Roger Waters",
+      "resumen": "El músico y compositor británico Roger Waters publicó este sábado un mensaje, en el cual denunció que Estados Unidos planea invadir Cuba y cambiar su gobierno \"en contra de la voluntad expresa y manifiesta de todo el pueblo cubano que realmente vive allí\". The post Dejen a Cuba en paz, exige el músi",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/dejen-a-cuba-en-paz-exige-el-musico-roger-waters/",
+      "destacada": false,
+      "tema": "dejen",
+      "fecha": "Sun, 27 Dec 2026 01:18:08 +0000",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Conmigo no, con los americanos»: la conga de los Hoyos arrolla en Santiago de Cuba entre fuerte presencia policial",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349246-conmigo-americanos-conga-hoyos-arrolla-santiago-cuba",
+      "destacada": false,
+      "tema": "conmigo",
+      "fecha": "Sun, 27 Dec 2026 01:06:21 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Organizaciones de México defienden soberanía de Cuba ante amenazas",
+      "resumen": "Ciudad de México, 26 dic (Prensa Latina) Organizaciones sociales, movimientos, colectivos y agrupaciones solidarias de México defendieron hoy la soberanía de Cuba y rechazaron el bloqueo impuesto por Estados Unidos, así como las amenazas de intervención militar. The post Organizaciones de México def",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/organizaciones-de-mexico-defienden-soberania-de-cuba-ante-amenazas/",
+      "destacada": false,
+      "tema": "organizaciones",
+      "fecha": "Sun, 27 Dec 2026 01:01:06 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Campaña de firmas contra bloqueo a Cuba en marcha en Perú",
+      "resumen": "Lima, 26 dic (Prensa Latina) La Campaña “Desde Perú, mi firma contra el bloqueo” avanza hoy como expresión de rechazo a la política genocida de Estados Unidos, en el contexto de aprestos militares norteamericanos para un posible ataque a la isla. The post Campaña de firmas contra bloqueo a Cuba en m",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/campana-de-firmas-contra-bloqueo-a-cuba-en-marcha-en-peru/",
+      "destacada": false,
+      "tema": "campaña",
+      "fecha": "Sun, 27 Dec 2026 00:58:03 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Díaz-Canel asegura que no habrá «rendición, ni sorpresas» ante la escalada de tensión con Washington",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349244-diaz-canel-asegura-habra-rendicion-ni-sorpresas",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Sun, 27 Dec 2026 00:33:40 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Es un privilegio trabajar para un espacio tan gustado, aseguró director general de Tras la huella",
+      "resumen": "Roly Peña, el director general de la popular serie policíaca Tras la huella, que trasmite la televisión cubana los domingos por el canal Cubavisión, afirmó que trabajar en un espacio tan gustado, tan popular, tan aceptado y tan esperado hoy es un privilegio. The post Es un privilegio trabajar para u",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/es-un-privilegio-trabajar-para-un-espacio-tan-gustado-aseguro-director-general-de-tras-la-huella/",
+      "destacada": false,
+      "tema": "privilegio",
+      "fecha": "Sun, 27 Dec 2026 00:27:01 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "\"No más guerras eternas\": más voces en EE.UU. rechazan un ataque contra Cuba",
+      "resumen": "La posibilidad de una acción militar contra Cuba ha desatado una ola de rechazo en el Congreso de Estados Unidos. Cerca de 50 legisladores, tanto senadores como representantes, se han manifestado en contra, en una cifra que va creciendo según publicó este sábado The Washington Post. Otras personalid",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/no-mas-guerras-eternas-mas-voces-en-ee-uu-rechazan-un-ataque-contra-cuba/",
+      "destacada": false,
+      "tema": "guerras",
+      "fecha": "Sun, 27 Dec 2026 00:21:11 +0000",
+      "id": 19
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cubainformacion.tv",
@@ -11,36 +258,23 @@
       "resumen": "Iván Alvarado, Universidad Autónoma de Madrid; Alejandro Pedregal, Universidad Aalto (Finlandia); y ...",
       "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126943-cuba-y-la-fabricacion-del-pretexto.jpg?t=1798326369",
       "enlace_original": "https://www.cubainformacion.tv/opinion/20261227/126943/126943-cuba-y-la-fabricacion-del-pretexto",
-      "destacada": true,
+      "destacada": false,
       "tema": "fabricación",
       "fecha": "Sun, 27 Dec 26 00:01:00 +0100",
-      "id": 1
+      "id": 20
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Administración Trump tendría interés en llevar a Raúl Castro ante la justicia de EE.UU. en medio de la presión sobre el régimen",
-      "resumen": "",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Apuntes del Cartulario: Recordando a Buesa",
+      "resumen": "Aunque duela mucho a poetas vivos y muertos, ningún poeta cubano del siglo xx gozó de la popularidad de José Ángel Buesa, nadie vendió tantos libros como él ni nadie tuvo las entradas que logró. No son pocos los que se lo reprochan como si vender y poder vivir de sus libros fuera delito para un escr",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e209363-s27061-nid349239-administracion-trump-tendria-interes-llevar-raul",
-      "destacada": true,
-      "tema": "administración",
-      "fecha": "Sat, 26 Dec 2026 23:47:45 +0100",
-      "id": 2
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Se venden menos casas en Florida pero los precios en el sur del estado siguen subiendo: lo que significa para los cubanos que quieren comprar en Miami",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349240-venden-menos-casas-florida-precios-sur-estado-siguen",
-      "destacada": true,
-      "tema": "venden",
-      "fecha": "Sat, 26 Dec 2026 23:26:44 +0100",
-      "id": 3
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/26/apuntes-del-cartulario-recordando-a-buesa/",
+      "destacada": false,
+      "tema": "apuntes",
+      "fecha": "Sat, 26 Dec 2026 23:31:59 +0000",
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -50,23 +284,10 @@
       "resumen": "En una operación con participación de EEUU, República Dominicana decomisa 70.200 galones de diésel con destino a Cuba, con sellos alterados y documentos que no coinciden. #Combustible",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1798323898_70433.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "república",
       "fecha": "Sat, 26 Dec 2026 23:24:58 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Nuevas voces en Panamá rechazan amenazas de EEUU contra Cuba",
-      "resumen": "Ciudad de Panamá, 26 dic (Prensa Latina) La Asociación de Familiares y Amigos de los Caídos del 20 de Diciembre de 1989 de Panamá expresó hoy su solidaridad con Cuba y rechazó las amenazas de Estados Unidos de emprender una invasión militar. The post Nuevas voces en Panamá rechazan amenazas de EEUU ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/nuevas-voces-en-panama-rechazan-amenazas-de-eeuu-contra-cuba/",
-      "destacada": true,
-      "tema": "nuevas",
-      "fecha": "Sat, 26 Dec 2026 23:04:36 +0000",
-      "id": 5
+      "id": 22
     },
     {
       "categoria": "sociedad",
@@ -79,46 +300,7 @@
       "destacada": false,
       "tema": "",
       "fecha": "Sat, 26 Dec 26 22:51:00 +0100",
-      "id": 6
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "México: El partido de Sheinbaum rechaza una intervención militar en Cuba y exige a EE.UU. levantar el embargo",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349232-mexico-partido-sheinbaum-rechaza-intervencion",
-      "destacada": false,
-      "tema": "méxico",
-      "fecha": "Sat, 26 Dec 2026 22:48:48 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Chile: diputados comunistas e independientes rechazan amenazas a Cuba",
-      "resumen": "Santiago de Chile, 26 dic (Prensa Latina) Diputados de la bancada del Partido Comunista de Chile, e independientes afines a esa agrupación, declararon hoy su absoluto rechazo a las amenazas bélicas del gobierno de Estados Unidos contra el pueblo de Cuba. The post Chile: diputados comunistas e indepe",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/chile-diputados-comunistas-e-independientes-rechazan-amenazas-a-cuba/",
-      "destacada": false,
-      "tema": "chile",
-      "fecha": "Sat, 26 Dec 2026 22:39:17 +0000",
-      "id": 8
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel agradece a Morena rechazo al bloqueo y cerco energético",
-      "resumen": "La Habana, 26 dic (Prensa Latina) El presidente de Cuba, Miguel Díaz-Canel, agradeció hoy al Comité Ejecutivo del Movimiento de Regeneración Nacional (Morena), de México, su firme rechazo al bloqueo y cerco energético impuestos por Estados Unidos a la isla. The post Díaz-Canel agradece a Morena rech",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/diaz-canel-agradece-a-morena-rechazo-al-bloqueo-y-cerco-energetico/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Sat, 26 Dec 2026 22:33:02 +0000",
-      "id": 9
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -131,59 +313,7 @@
       "destacada": false,
       "tema": "peligro",
       "fecha": "Sat, 26 Dec 2026 22:31:18 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "República Dominicana decomisa con apoyo de EE.UU. embarcación que trasladaba 70.200 galones de diésel a Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u1-e208512-s27061-nid349236-republica-dominicana-decomisa-apoyo-eeuu-embarcacion",
-      "destacada": false,
-      "tema": "república",
-      "fecha": "Sat, 26 Dec 2026 22:12:56 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Diputado electo brasileño alerta sobre amenazas contra Cuba",
-      "resumen": "Brasilia, 26 dic (Prensa Latina) El diputado federal electo brasileño Jones Manoel llamó hoy a denunciar las amenazas de agresión militar de Estados Unidos contra Cuba y advirtió sobre los riesgos de una eventual invasión de la isla caribeña. The post Diputado electo brasileño alerta sobre amenazas ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/diputado-electo-brasileno-alerta-sobre-amenazas-contra-cuba/",
-      "destacada": false,
-      "tema": "diputado",
-      "fecha": "Sat, 26 Dec 2026 22:11:49 +0000",
-      "id": 12
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Embajador en México reafirma voluntad de Cuba de defender soberanía",
-      "resumen": "Ciudad de México, 26 dic (Prensa Latina) El embajador de Cuba en México, Eugenio Martínez, agradeció hoy la solidaridad con la isla y reafirmó la voluntad de su pueblo de resistir y defender su soberanía, frente a las amenazas de Estados Unidos. The post Embajador en México reafirma voluntad de Cuba",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/embajador-en-mexico-reafirma-voluntad-de-cuba-de-defender-soberania/",
-      "destacada": false,
-      "tema": "embajador",
-      "fecha": "Sat, 26 Dec 2026 22:09:49 +0000",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Paso inocente o una de las últimas advertencias de Washington a La Habana?",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-26-u209447-e192519-s27068-nid349235-paso-inocente-ultimas-advertencias-washington",
-      "destacada": false,
-      "tema": "inocente",
-      "fecha": "Sat, 26 Dec 2026 22:09:13 +0100",
-      "id": 14
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -196,20 +326,7 @@
       "destacada": false,
       "tema": "portugalete",
       "fecha": "Sat, 26 Dec 26 21:57:00 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Dirigente política de Ecuador respalda soberanía de Cuba",
-      "resumen": "Quito, 26 dic (Prensa Latina) La presidenta del movimiento Revolución Ciudadana (RC), Gabriela Rivadeneira, expresó hoy su respaldo a Cuba frente a las amenazas de intervención y defendió el derecho de los pueblos latinoamericanos a decidir su propio destino. The post Dirigente política de Ecuador r",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/dirigente-politica-de-ecuador-respalda-soberania-de-cuba/",
-      "destacada": false,
-      "tema": "dirigente",
-      "fecha": "Sat, 26 Dec 2026 21:45:27 +0000",
-      "id": 16
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -222,7 +339,7 @@
       "destacada": false,
       "tema": "presentan",
       "fecha": "Sat, 26 Dec 2026 21:43:36 +0000",
-      "id": 17
+      "id": 26
     },
     {
       "categoria": "sociedad",
@@ -235,33 +352,7 @@
       "destacada": false,
       "tema": "amenaza",
       "fecha": "Sat, 26 Dec 26 21:30:00 +0100",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Jóvenes de diversas latitudes defienden a Cuba ante amenazas de EEUU",
-      "resumen": "La Habana, 26 dic (Prensa Latina) Jóvenes de diversas organizaciones y latitudes del mundo expresan apoyo a Cuba y rechazan las amenazas de Estados Unidos, publica hoy en sus redes sociales la Unión de Jóvenes Comunistas (UJC) en la nación caribeña. The post Jóvenes de diversas latitudes defienden a",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/jovenes-de-diversas-latitudes-defienden-a-cuba-ante-amenazas-de-eeuu/",
-      "destacada": false,
-      "tema": "jóvenes",
-      "fecha": "Sat, 26 Dec 2026 21:28:11 +0000",
-      "id": 19
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Comunicador ecuatoriano llama a defender a Cuba ante amenazas de EEUU",
-      "resumen": "Quito, 26 dic (Prensa Latina) El comunicador ecuatoriano Dax Toscano alertó hoy sobre las amenazas de Estados Unidos contra Cuba y cuestionó la indiferencia internacional ante las acciones de Washington, que busca someter a la isla mediante el bloqueo y la asfixia económica. The post Comunicador ecu",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/26/comunicador-ecuatoriano-llama-a-defender-a-cuba-ante-amenazas-de-eeuu/",
-      "destacada": false,
-      "tema": "comunicador",
-      "fecha": "Sat, 26 Dec 2026 21:24:26 +0000",
-      "id": 20
+      "id": 27
     },
     {
       "categoria": "politica",
@@ -274,7 +365,7 @@
       "destacada": false,
       "tema": "pentágono",
       "fecha": "Sat, 26 Dec 2026 21:22:20 +0100",
-      "id": 21
+      "id": 28
     },
     {
       "categoria": "politica",
@@ -287,7 +378,20 @@
       "destacada": false,
       "tema": "república",
       "fecha": "Sat, 26 Dec 2026 21:08:38 +0000",
-      "id": 22
+      "id": 29
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Postmoderno",
+      "resumen": "El cineasta cubanoamericano Joe Cardona y sus invitados rompen los muros culturales que han aislado a Cuba por mucho tiempo y tienden un puente musical para conocer la música que una vez fue censurada, prohibida y descartada.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/486691.html",
+      "destacada": false,
+      "tema": "postmoderno",
+      "fecha": "Sat, 26 Dec 2026 20:00:00 -0500",
+      "id": 30
     },
     {
       "categoria": "salud",
@@ -300,7 +404,7 @@
       "destacada": false,
       "tema": "neuralcim",
       "fecha": "Sat, 26 Dec 2026 19:04:51 +0000",
-      "id": 23
+      "id": 31
     },
     {
       "categoria": "politica",
@@ -313,20 +417,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Sat, 26 Dec 2026 18:51:19 +0000",
-      "id": 24
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Califican en Italia de inaceptable las amenazas de Trump contra Cuba",
-      "resumen": "El eurodiputado italiano Sandro Ruotolo, del opositor Partido Democrático (PD), calificó de “gravísimas e inaceptables” las amenazas del presidente estadounidense, Donald Trump, contra Cuba, país que no representa una amenaza para el mundo. The post Califican en Italia de inaceptable las amenazas de",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/califican-en-italia-de-inaceptable-las-amenazas-de-trump-contra-cuba/",
-      "destacada": false,
-      "tema": "califican",
-      "fecha": "Sat, 26 Dec 2026 18:41:00 +0000",
-      "id": 25
+      "id": 32
     },
     {
       "categoria": "politica",
@@ -339,20 +430,20 @@
       "destacada": false,
       "tema": "hombre",
       "fecha": "Sat, 26 Dec 2026 18:23:25 +0000",
-      "id": 26
+      "id": 33
     },
     {
       "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
+      "fuente": "https://www.trabajadores.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Proyecto Mi Costa apuesta a la resiliencia del cambio climático en la zona costera de Cuba",
-      "resumen": "El proyecto Mi Costa no detuvo sus acciones este 2026 en contra del cambio climático en Pinar del Río, al lograr la siembra de 1.356 plantaciones de 13 especies nativas de bosques de ciénagas en un área total de dos hectáreas, de conjunto con los lugareños. The post Proyecto Mi Costa apuesta a la re",
+      "titulo": "«Por un periodismo que no sea cómplice de la agresión militar contra Cuba»",
+      "resumen": "Periodistas y trabajadores de distintos países del mundo han lanzado una carta abierta a los medios de comunicación para exigir un periodismo comprometido con la verdad, la denuncia de las injusticias y la defensa de la soberanía de Cuba, ante la escalada de amenazas y agresiones de Estados Unidos c",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/proyecto-mi-costa-apuesta-a-la-resiliencia-del-cambio-climatico-en-la-zona-costera-de-cuba/",
+      "enlace_original": "https://www.trabajadores.cu/20261226/por-un-periodismo-que-no-sea-complice-de-la-agresion-militar-contra-cuba/",
       "destacada": false,
-      "tema": "proyecto",
-      "fecha": "Sat, 26 Dec 2026 18:03:02 +0000",
-      "id": 27
+      "tema": "periodismo",
+      "fecha": "Sat, 26 Dec 2026 18:02:51 +0000",
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -365,7 +456,7 @@
       "destacada": false,
       "tema": "anuncia",
       "fecha": "Sat, 26 Dec 2026 18:01:37 +0100",
-      "id": 28
+      "id": 35
     },
     {
       "categoria": "transporte",
@@ -378,7 +469,7 @@
       "destacada": false,
       "tema": "arqueología",
       "fecha": "Sat, 26 Dec 2026 17:56:12 +0000",
-      "id": 29
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -391,7 +482,7 @@
       "destacada": false,
       "tema": "silla",
       "fecha": "Sat, 26 Dec 2026 17:50:13 +0100",
-      "id": 30
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -404,20 +495,7 @@
       "destacada": false,
       "tema": "radares",
       "fecha": "Sat, 26 Dec 2026 17:38:46 +0100",
-      "id": 31
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Ninguna amenaza de guerra nos amedrenta, afirma la Central de Trabajadores de Cuba",
-      "resumen": "El Secretariado Nacional de la Central de Trabajadores de Cuba (CTC) aseguró que, en las últimas semanas, la amenaza prepotente del gobierno de Estados Unidos sobre una posible intervención militar en Cuba ha crecido a niveles de guerra psicológica. The post Ninguna amenaza de guerra nos amedrenta, ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/ninguna-amenaza-de-guerra-nos-amedrenta-afirma-la-central-de-trabajadores-de-cuba/",
-      "destacada": false,
-      "tema": "ninguna",
-      "fecha": "Sat, 26 Dec 2026 17:12:00 +0000",
-      "id": 32
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -430,33 +508,7 @@
       "destacada": false,
       "tema": "oposición",
       "fecha": "Sat, 26 Dec 2026 17:00:00 -0500",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Organización de masas en Cuba rechaza escalada de acciones y declaraciones agresivas de EE.UU",
-      "resumen": "El Secretariado Ejecutivo Nacional de los Comités de Defensa de la Revolución (CDR) emitió este sábado una declaración en defensa de la soberanía, la paz y la independencia de Cuba. The post Organización de masas en Cuba rechaza escalada de acciones y declaraciones agresivas de EE.UU first appeared ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/organizacion-de-masas-en-cuba-rechaza-escalada-de-acciones-y-declaraciones-agresivas-de-ee-uu/",
-      "destacada": false,
-      "tema": "organización",
-      "fecha": "Sat, 26 Dec 2026 16:30:21 +0000",
-      "id": 34
-    },
-    {
-      "categoria": "energia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Gobierno de Sudáfrica expresa preocupación por uso de la fuerza de EE.UU contra Cuba",
-      "resumen": "La portavoz del departamento de Relaciones Internacionales y Cooperación (Dirco) de Sudáfrica, Phindile Kunene, expresó su preocupación por las amenazas del uso de la fuerza contra Cuba por parte de Estados Unidos. The post Gobierno de Sudáfrica expresa preocupación por uso de la fuerza de EE.UU con",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/embajada-de-sudafrica-en-cuba-expresa-preocupacion-por-uso-de-la-fuerza-de-ee-uu-contra-la-nacion-caribena/",
-      "destacada": false,
-      "tema": "gobierno",
-      "fecha": "Sat, 26 Dec 2026 15:54:06 +0000",
-      "id": 35
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -469,33 +521,20 @@
       "destacada": false,
       "tema": "carta",
       "fecha": "Sat, 26 Dec 2026 15:17:22 +0000",
-      "id": 36
+      "id": 40
     },
     {
       "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
+      "fuente": "https://www.radiocubana.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Fuerzas Armadas realizaron trabajos de higienización en La Habana",
-      "resumen": "Miembros de las Fuerzas Armadas Revolucionarias realizaron este jueves y viernes trabajos de higienización en municipios capitalinos, como parte de una jornada masiva convocada por el Consejo de Defensa Provincial, el Partido, el Gobierno y las organizaciones de masas de La Habana. The post Fuerzas ",
+      "titulo": "Ninguna amenaza de guerra nos amedrenta",
+      "resumen": "En las últimas semanas, la amenaza prepotente del gobierno de Estados Unidos sobre una posible intervención militar en #Cuba ha crecido a niveles de guerra psicológica, al sumar ejercicios militares en la ilegal Base Naval de Guantánamo, declaraciones constantes del Gobierno de los Estados Unidos, y",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/fuerzas-armadas-realizaron-trabajos-de-higienizacion-en-la-habana/",
+      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/ninguna-amenaza-de-guerra-nos-amedrenta/",
       "destacada": false,
-      "tema": "fuerzas",
-      "fecha": "Sat, 26 Dec 2026 14:56:59 +0000",
-      "id": 37
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel: 2027 debe marcar el despegue de la autonomía de los municipios en Cuba",
-      "resumen": "El presidente de Cuba, Miguel Díaz-Canel Bermúdez, aseguró este sábado que el año 2027 debe marcar el despegue de la situación en los municipios del país a partir de nuestros propios esfuerzos, talentos y trabajando. The post Díaz-Canel: 2027 debe marcar el despegue de la autonomía de los municipios",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/26/diaz-canel-participa-en-sesion-de-la-asamblea-municipal-del-poder-popular-de-santa-clara/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Sat, 26 Dec 2026 14:26:56 +0000",
-      "id": 38
+      "tema": "ninguna",
+      "fecha": "Sat, 26 Dec 2026 14:17:02 +0000",
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -508,7 +547,7 @@
       "destacada": false,
       "tema": "falleció",
       "fecha": "Sat, 26 Dec 2026 13:58:35 +0100",
-      "id": 39
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -521,7 +560,7 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Sat, 26 Dec 2026 13:01:53 +0100",
-      "id": 40
+      "id": 43
     },
     {
       "categoria": "transporte",
@@ -534,7 +573,7 @@
       "destacada": false,
       "tema": "vuelos",
       "fecha": "Sat, 26 Dec 2026 12:54:26 +0000",
-      "id": 41
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -547,20 +586,7 @@
       "destacada": false,
       "tema": "derrumbe",
       "fecha": "Sat, 26 Dec 2026 12:46:36 +0100",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "De cara al sol",
-      "resumen": "“De cara al sol” es una tribuna martiana que da voz a quienes bajo el régimen dictatorial cubano. Para Cuba que sufre, nuestra primera palabra; para quienes dentro de Cuba son llevados a oscuras prisiones, el primer pensamiento.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486667.html",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Sat, 26 Dec 2026 12:30:00 -0500",
-      "id": 43
+      "id": 45
     },
     {
       "categoria": "politica",
@@ -573,7 +599,7 @@
       "destacada": false,
       "tema": "pedro",
       "fecha": "Sat, 26 Dec 2026 12:29:54 +0000",
-      "id": 44
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -586,7 +612,20 @@
       "destacada": false,
       "tema": "declaración",
       "fecha": "Sat, 26 Dec 2026 12:12:21 -0500",
-      "id": 45
+      "id": 47
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Díaz-Canel a nuestros bomberos: «Éxitos en su labor heroica, valiente y cotidiana»",
+      "resumen": "El Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, Miguel Díaz-Canel Bermúdez, recorrió en la mañana de este viernes instituciones de las Fuerzas Armadas Revolucionarias (FAR) y del Ministerio del Interior (Minint)",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261226/diaz-canel-a-nuestros-bomberos-exitos-en-su-labor-heroica-valiente-y-cotidiana/",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Sat, 26 Dec 2026 12:09:13 +0000",
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -599,7 +638,7 @@
       "destacada": false,
       "tema": "palmas",
       "fecha": "Sat, 26 Dec 26 11:38:00 +0100",
-      "id": 46
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -612,7 +651,7 @@
       "destacada": false,
       "tema": "música",
       "fecha": "Sat, 26 Dec 26 11:21:00 +0100",
-      "id": 47
+      "id": 50
     },
     {
       "categoria": "politica",
@@ -625,7 +664,7 @@
       "destacada": false,
       "tema": "presidente",
       "fecha": "Sat, 26 Dec 26 11:14:00 +0100",
-      "id": 48
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -638,7 +677,7 @@
       "destacada": false,
       "tema": "cossío",
       "fecha": "Sat, 26 Dec 26 11:11:00 +0100",
-      "id": 49
+      "id": 52
     },
     {
       "categoria": "transporte",
@@ -651,7 +690,7 @@
       "destacada": false,
       "tema": "aviación",
       "fecha": "Sat, 26 Dec 2026 11:05:40 +0100",
-      "id": 50
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -664,7 +703,7 @@
       "destacada": false,
       "tema": "periodistas",
       "fecha": "Sat, 26 Dec 26 11:04:00 +0100",
-      "id": 51
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -677,20 +716,7 @@
       "destacada": false,
       "tema": "agencia",
       "fecha": "Sat, 26 Dec 26 10:45:00 +0100",
-      "id": 52
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Ojo y la Memoria: «Resistiré» viaja a La Habana: la piel como memoria en Fiart 2026",
-      "resumen": "La muestra personal del creador matancero Luis Octavio Hernández Rodríguez se inaugura en la Galería 23 y 12, en El Vedado, como parte de Fiart 2026",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/26/resistire-la-piel-como-memoria-en-fiart-2026/",
-      "destacada": false,
-      "tema": "memoria",
-      "fecha": "Sat, 26 Dec 2026 06:06:56 +0000",
-      "id": 53
+      "id": 55
     }
   ]
 }
