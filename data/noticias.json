@@ -1,33 +1,514 @@
 {
   "fecha": "2026-12-28",
-  "hora": "01:50",
-  "total": 68,
+  "hora": "09:04",
+  "total": 79,
   "noticias": [
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El año en que esperamos demasiado",
+      "resumen": "'Mucho habíamos esperado y desesperado los cubanos hasta que el 2026 nos trajo la esperanza aún palpable del milagro. ¿Entrarán finalmente los americanos? ¿Se irán los que tienen que irse?' #RelaciónCubaEEUU #Castrismo #Revolución",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798447858_70440.html",
+      "destacada": true,
+      "tema": "esperamos",
+      "fecha": "Mon, 28 Dec 2026 09:50:58 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El 'infierno' prometido por Díaz-Canel: ni sirenas en La Habana tras el ataque de EEUU",
+      "resumen": "Cuatro días después de que Miguel Díaz-Canel advirtiera que, \"si alguien se equivoca con Cuba, va a entrar en un verdadero infierno\", un corresponsal extranjero en La Habana describió una aparente normalidad tras el ataque militar anu",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798447802_70447.html",
+      "destacada": true,
+      "tema": "infierno",
+      "fecha": "Mon, 28 Dec 2026 09:50:02 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Nuestro ataque contra Cuba fue un éxito completo, afirma Trump",
+      "resumen": "Esta es la declaración íntegra del presidente de EEUU tras el ataque en Cuba.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798445722_70446.html",
+      "destacada": true,
+      "tema": "nuestro",
+      "fecha": "Mon, 28 Dec 2026 09:15:22 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "\"Se trata de una agresión no provocada\": Moscú sobre el ataque de EE.UU. contra Cuba",
+      "resumen": "",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/static.es/thumbnail/rt-ultimo4.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644953-trata-agresion-provocada-moscu-ataque?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": true,
+      "tema": "trata",
+      "fecha": "Mon, 28 Dec 2026 09:06:28 +0000",
+      "id": 4
+    },
     {
       "categoria": "sociedad",
       "fuente": "https://www.prensa-latina.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Frente Amplio de Uruguay condena amenazas de ataque a Cuba",
-      "resumen": "Montevideo, 27 dic (Prensa Latina) La presidencia del Frente Amplio (FA) expresó hoy enérgica condena a las recientes amenazas de intervención militar y las acciones hostiles de Estados Unidos contra Cuba. The post Frente Amplio de Uruguay condena amenazas de ataque a Cuba first appeared on Noticias",
+      "titulo": "Rusia espera declaraciones de UE por ataque de EEUU contra Cuba",
+      "resumen": "Moscú, 28 dic (Prensa Latina) El jefe del Comité de Legislación Constitucional y Construcción del Consejo de la Federación (senado ruso), Andrei Klishas, dijo hoy que esperaba duras reacciones de la Unión Europea (UE) por el ataque de Estados Unidos contra Cuba. The post Rusia espera declaraciones d",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/frente-amplio-de-uruguay-condena-amenazas-de-ataque-a-cuba/",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/rusia-espera-declaraciones-de-ue-por-ataque-de-eeuu-contra-cuba/",
       "destacada": true,
-      "tema": "frente",
-      "fecha": "Mon, 28 Dec 2026 01:50:10 +0000",
-      "id": 1
+      "tema": "rusia",
+      "fecha": "Mon, 28 Dec 2026 09:01:41 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump anuncia un ataque de EE.UU. contra Cuba y afirma que destruyó instalaciones militares en La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e74-s27061-nid349314-trump-anuncia-ataque-eeuu-contra-cuba-afirma-destruyo",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Mon, 28 Dec 2026 08:57:55 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Irán condena ataque de EEUU contra Cuba",
+      "resumen": "Teherán, 28 dic (Prensa Latina) El portavoz del Ministerio de Relaciones Exteriores iraní, Esmail Baghaei, condenó el ataque ordenado hoy por el presidente de Estados Unidos, Donald Trump, contra Cuba. The post Irán condena ataque de EEUU contra Cuba first appeared on Noticias Prensa Latina.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/iran-condena-ataque-de-eeuu-contra-cuba/",
+      "destacada": false,
+      "tema": "condena",
+      "fecha": "Mon, 28 Dec 2026 08:56:39 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "Vicecanciller cubano tras ataque de EE.UU.: \"¡PATRIA O MUERTE, VENCEREMOS!\"",
+      "resumen": "",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/static.es/thumbnail/rt-ultimo4.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644951-vicecanciller-cubano-ataque-eeuu-patria?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "vicecanciller",
+      "fecha": "Mon, 28 Dec 2026 08:55:06 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Irán condena agresión militar de EEUU contra Cuba",
+      "resumen": "Teherán, 28 dic (Prensa Latina) El ministro de Asuntos Exteriores de Irán, Esmail Baqaí, condenó hoy en los términos más enérgicos la agresión militar de Estados Unidos contra Cuba y denunció que Washington viola los principios de la Carta de las Naciones Unidas y el derecho internacional. The post ",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/iran-condena-agresion-militar-de-eeuu-contra-cuba/",
+      "destacada": false,
+      "tema": "condena",
+      "fecha": "Mon, 28 Dec 2026 08:53:43 +0000",
+      "id": 9
     },
     {
       "categoria": "politica",
       "fuente": "https://actualidad.rt.com",
       "fuente_tipo": "internacional",
-      "titulo": "Canciller cubano: \"Esgrimir pretextos forma parte de la sucia política del Gobierno de EE.UU.\"",
-      "resumen": "Bruno Rodríguez Parrilla señaló que Washington amenaza permanentemente a Cuba con agredirla, pero intenta presentar a La Habana como \"una amenaza militar\" para EE.UU.",
-      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b31bd88e9ff717b9212c784.jpg",
-      "enlace_original": "https://actualidad-rt.com/actualidad/644913-canciller-cubano-esgrimir-pretextos-parte-politica-eeuu?utm_source=rss&utm_medium=rss&utm_campaign=all",
-      "destacada": true,
-      "tema": "canciller",
-      "fecha": "Mon, 28 Dec 2026 01:44:20 +0000",
-      "id": 2
+      "titulo": "WSJ: Trump afirma que no planea más ataques contra Cuba",
+      "resumen": "El presidente de EE.UU. advirtió que su postura \"podría cambiar si Cuba intentara tomar represalias\".",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b32246ae9ff71253a5fe6f7.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644950-trump-planea-ataques-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Mon, 28 Dec 2026 08:51:07 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Trump anuncia que EE. UU. ha bombardeado y destruido una instalación militar y un astillero naval en el puerto de La Habana: una nueva violación del Derecho Internacional",
+      "resumen": "El presidente estadounidense anuncia la destrucción de instalaciones militares y un astillero naval ...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126965-trump-anuncia-que-ee-uu-ha-bombardeado-y-destruido-una-instalacion-militar-y-un-astillero-naval-en-el-puerto-de-la-habana-una-nueva-violacion-del-derecho-internacional.jpg?t=1798444441",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261228/126965/126965-trump-anuncia-que-ee-uu-ha-bombardeado-y-destruido-una-instalacion-militar-y-un-astillero-naval-en-el-puerto-de-la-habana-una-nueva-violacion-del-derecho-internacional",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Mon, 28 Dec 26 08:51:00 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE UU interviene en Cuba",
+      "resumen": "Siga la cobertura sobre el \"ataque de precisión\" este lunes en La Habana",
+      "imagen_url": "https://static.14ymedio.com/clip/fe811b2a-3c49-4e50-89a2-36fab94e3c5a_source-aspect-ratio_default_0.png",
+      "enlace_original": "https://www.14ymedio.com/cuba/ee-uu-interviene-cuba_6_1135038.html",
+      "destacada": false,
+      "tema": "interviene",
+      "fecha": "Mon, 28 Dec 2026 08:50:16 +0000",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EEUU lanza un 'ataque de precisión' en La Habana, donde se reportan explosiones",
+      "resumen": "Donald Trump afirma que las fuerzas estadounidenses atacaron instalaciones militares en La Habana. Residentes y colaboradores de DIARIO DE CUBA reportan fuertes explosiones durante la madrugada. #Cuba #EEUU",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798443602_70445.html",
+      "destacada": false,
+      "tema": "lanza",
+      "fecha": "Mon, 28 Dec 2026 08:40:02 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Estados Unidos ataca instalaciones en el puerto de La Habana",
+      "resumen": "El presidente de Estados Unidos, Donald Trump, informó este lunes que bajo su dirección las fuerzas militares estadounidenses y el Comando Sur lanzaron un “ataque de precisión” contra Cuba, con el objetivo de eliminar su supuesto programa de drones ofensivos y misiles",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261228/estados-unidos-ataca-instalaciones-en-el-puerto-de-la-habana/",
+      "destacada": false,
+      "tema": "estados",
+      "fecha": "Mon, 28 Dec 2026 08:39:55 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Senado ruso condena ataque de EEUU contra Cuba",
+      "resumen": "Moscú, 28 dic (Prensa Latina) El primer vicepresidente del Comité de Asuntos Internacionales del Consejo de la Federación (senado ruso), Grigory Karasin, declaró hoy que el ataque estadounidense contra Cuba, es una flagrante violación del derecho internacional. The post Senado ruso condena ataque de",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/senado-ruso-condena-ataque-de-eeuu-contra-cuba/",
+      "destacada": false,
+      "tema": "senado",
+      "fecha": "Mon, 28 Dec 2026 08:39:11 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ataque de EEUU a Cuba cruzó «la línea roja», denuncian desde China",
+      "resumen": "Beijing, 28 dic (Prensa Latina) El ataque de Estados Unidos contra Cuba cruzó \"la línea roja\" de las amenazas y sanciones y exige una postura \"unida y firme\" de rechazo, denunció hoy el experto en relaciones internacionales y derecho internacional Pan Deng. The post Ataque de EEUU a Cuba cruzó «la l",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/ataque-de-eeuu-a-cuba-cruzo-la-linea-roja-denuncian-desde-china/",
+      "destacada": false,
+      "tema": "ataque",
+      "fecha": "Mon, 28 Dec 2026 08:37:59 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Desde China exigen respeto a soberanía de Cuba tras ataque de EEUU",
+      "resumen": "Beijing, 28 dic (Prensa Latina) El ataque militar de Estados Unidos contra Cuba es \"una escalada peligrosa\" que rompe décadas de statu quo y amenaza con desatar una crisis, advirtió hoy en exclusiva a Prensa Latina el profesor Wang Yiwei, de la Universidad de Renmin. The post Desde China exigen resp",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/desde-china-exigen-respeto-a-soberania-de-cuba-tras-ataque-de-eeuu/",
+      "destacada": false,
+      "tema": "china",
+      "fecha": "Mon, 28 Dec 2026 08:27:32 +0000",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Activo aviso aéreo en Guantánamo en plena tensión entre EEUU y Cuba: ¿qué se sabe?",
+      "resumen": "Un aviso aeronáutico de la Región de Información de Vuelo de La Habana reserva espacio aéreo en Maqueicito, Guantánamo. La medida se activa tras el despliegue militar cerca de la Isla. #Cuba #EEUU",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798441858_70444.html",
+      "destacada": false,
+      "tema": "activo",
+      "fecha": "Mon, 28 Dec 2026 08:10:58 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "EEUU atacó Cuba, afirmó Trump",
+      "resumen": "Washington, 28 dic (Prensa Latina) El presidente Donald Trump aseguró que bajo su dirección, las Fuerzas Armadas de los Estados Unidos y el Comando Sur realizaron “un ataque de precisión” contra Cuba para eliminar un supuesto programa ofensivo de drones y misiles. The post EEUU atacó Cuba, afirmó Tr",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/28/eeuu-ataco-cuba-afirmo-trump/",
+      "destacada": false,
+      "tema": "atacó",
+      "fecha": "Mon, 28 Dec 2026 08:05:49 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://eltoque.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Estados Unidos ataca el puerto de La Habana",
+      "resumen": "Estados Unidos lanzó en la madrugada del lunes un ataque en territorio cubano",
+      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/Ham7_Xpxb_YA_Etlq_N_345996f0df.jpg",
+      "enlace_original": "https://eltoque.com/estados-unidos-ataca-el-puerto-de-la-habana",
+      "destacada": false,
+      "tema": "estados",
+      "fecha": "Mon, 28 Dec 2026 07:58:09 GMT",
+      "id": 20
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE UU bombardea una instalación militar y un astillero en el puerto de La Habana",
+      "resumen": "La operación destruyó las instalaciones militares cubanas en el puerto habanero",
+      "imagen_url": "https://static.14ymedio.com/clip/9f3a5591-aa4b-4f58-bd70-f62c9612b2ef_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/internacional/trump-anuncia-estados-unidos-lanzado_1_1135036.html",
+      "destacada": false,
+      "tema": "bombardea",
+      "fecha": "Mon, 28 Dec 2026 07:33:14 +0000",
+      "id": 21
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "Irán condena la agresión militar de EE.UU. contra Cuba",
+      "resumen": "El ataque fue anunciado esta jornada por el presidente del país, Donald Trump, quien aseguró que Washington había destruido \"instalaciones militares\" y \"el astillero naval\" del puerto de La Habana.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b32123b59bf5b70b8544036.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644942-iran-condena-agresion-militar-eeuu?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "condena",
+      "fecha": "Mon, 28 Dec 2026 07:30:24 +0000",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "Trump publica supuestas imágenes de objetivos atacados en Cuba",
+      "resumen": "Hasta el momento, ni el origen, ni la fecha, ni el lugar en que fueron tomadas las capturas difundidas por el mandatario estadounidense han podido ser verificados de forma independiente.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b321137e9ff7156be46ba59.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644941-fotos-trump-difunde-imagenes-ataque-eeuu-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Mon, 28 Dec 2026 07:29:07 +0000",
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "Trump anuncia que EE.UU. realizó un ataque contra Cuba",
+      "resumen": "Según Trump, Washington ha destruido \"instalaciones militares\" y \"el astillero naval\" del puerto de La Habana.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b320f9e59bf5b56533e752c.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/644939-trump-anuncia-eeuu-ataque-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Mon, 28 Dec 2026 07:12:31 +0000",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "No puede seguir siendo el lugar",
+      "resumen": "La deteriorada situación ambiental que existe en la zanja de ventó se ha agravado gradualmente, incrementando el riesgo epidemiológico para la población del lugar y de los consumidores del agua que circula por esa conectora centenaria antes de llegar a varios municipios de La Habana La entrada No pu",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/no-puede-seguir-siendo-el-lugar/",
+      "destacada": false,
+      "tema": "seguir",
+      "fecha": "Mon, 28 Dec 2026 04:42:49 +0000",
+      "id": 25
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba apuesta en el 2027 a su desarrollo con paz y sin intervención foránea",
+      "resumen": "Resulta típico del pueblo cubano arribar a un nuevo aniversario de la Revolución, en esta ocasión, al 68, con alegría y confianza en el futuro, a pesar de los grandes desafíos impuestos por el gobierno de Estados Unidos La entrada Cuba apuesta en el 2027 a su desarrollo con paz y sin intervención fo",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/cuba-apuesta-en-el-2027-a-su-desarrollo-con-paz-y-sin-intervencion-foranea/",
+      "destacada": false,
+      "tema": "apuesta",
+      "fecha": "Mon, 28 Dec 2026 04:41:23 +0000",
+      "id": 26
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Actitud deplorable del gobierno de Trinidad Tobago con la Cuba solidaria y hospitalaria",
+      "resumen": "Nada justifica la ruptura de relaciones con la Isla, nación que solo le ha ofrecido ayuda y colaboración a ese hermano pueblo latinoamericano La entrada Actitud deplorable del gobierno de Trinidad Tobago con la Cuba solidaria y hospitalaria se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/actitud-deplorable-del-gobierno-de-trinidad-tobago-con-la-cuba-solidaria-y-hospitalaria/",
+      "destacada": false,
+      "tema": "actitud",
+      "fecha": "Mon, 28 Dec 2026 04:41:19 +0000",
+      "id": 27
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Honduras pide «apertura democrática» al régimen cubano y apuesta por salida diplomática con EE.UU.",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349313-honduras-pide-apertura-democratica-al-regimen-cubano",
+      "destacada": false,
+      "tema": "honduras",
+      "fecha": "Mon, 28 Dec 2026 04:25:45 +0100",
+      "id": 28
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "CARICOM llama a la paz en el Caribe y se ofrece a mediar entre Cuba y EE.UU.",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349312-caricom-llama-paz-caribe-ofrece-mediar-cuba-eeuu",
+      "destacada": false,
+      "tema": "caricom",
+      "fecha": "Mon, 28 Dec 2026 04:12:14 +0100",
+      "id": 29
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Las razones del asedio a Cuba no obedecen a su sistema político",
+      "resumen": "En cuanto al sistema político cubano, guste más o menos, es llamativo que con todos los medios se haya intentado buscar represiones gigantes y lo encontrado quede años luz por debajo de lo que hace el país agresor. Ninguna tropelía de un país justificaría otras, lo que sí hace es aclarar los argumen",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/27/las-razones-del-asedio-a-cuba-no-obedecen-a-su-sistema-politico/",
+      "destacada": false,
+      "tema": "razones",
+      "fecha": "Mon, 28 Dec 2026 03:50:57 +0000",
+      "id": 30
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Minuto a minuto. Operación Especial en Cuba",
+      "resumen": "El presidente Donald Trump informó que, bajo sus órdenes, las Fuerzas Armadas estadounidenses y el Comando Sur ejecutaron un ataque de precisión contra instalaciones militares en el puerto de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/operaci%c3%b3n-especial-en-cuba/488649.html",
+      "destacada": false,
+      "tema": "minuto",
+      "fecha": "Mon, 28 Dec 2026 03:22:42 -0500",
+      "id": 31
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Activistas despliegan pancarta en el Pentágono contra el bloqueo y las amenazas de guerra a Cuba",
+      "resumen": "Un grupo de activistas desplegó este domingo una pancarta frente al Pentágono, sede del Departamento de Defensa de Estados Unidos, para denunciar el bloqueo económico impuesto a Cuba y las amenazas de guerra contra la isla. Durante la acción de protesta, los manifestantes expresaron su rechazo a la ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/activistas-despliegan-pancarta-en-el-pentagono-contra-el-bloqueo-y-las-amenazas-de-guerra-a-cuba/",
+      "destacada": false,
+      "tema": "activistas",
+      "fecha": "Mon, 28 Dec 2026 03:18:27 +0000",
+      "id": 32
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Estados Unidos ataca objetivos militares en Cuba",
+      "resumen": "El presidente Donald Trump anunció en la madrugada del lunes que Estados Unidos lanzó un ataque de precisión contra objetivos militares en Cuba, en el que afirmó haber destruido una instalación militar y un astillero naval en La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/estados-unidos-ataca-objetivos-militares-en-cuba/488648.html",
+      "destacada": false,
+      "tema": "estados",
+      "fecha": "Mon, 28 Dec 2026 03:09:59 -0500",
+      "id": 33
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Expresidente mexicano López Obrador pide a Trump que «no cometa el error de ordenar la invasión a Cuba»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349310-expresidente-mexicano-lopez-obrador-pide-trump",
+      "destacada": false,
+      "tema": "expresidente",
+      "fecha": "Mon, 28 Dec 2026 03:08:29 +0100",
+      "id": 34
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "AMLO envía mensaje a Trump: “No cometa el error de ordenar la invasión a Cuba”",
+      "resumen": "Andrés Manuel López Obrador, expresidente de México, rompió su habitual silencio en redes sociales para pronunciarse sobre la situación en la mayor de las Antillas, dirigiendo su mensaje al mandatario estadounidense Donald Trump. “Aunque ustedes se impusieran, sería un triunfo pírrico; una tragedia ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/amlo-envia-mensaje-a-trump-no-cometa-el-error-de-ordenar-la-invasion-a-cuba/",
+      "destacada": false,
+      "tema": "envía",
+      "fecha": "Mon, 28 Dec 2026 02:56:17 +0000",
+      "id": 35
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Casa de las Américas:“Una invasión a Cuba encontrará la resistencia decidida de quienes no conocen la cobardía”",
+      "resumen": "Tras el atropello a la soberanía de Venezuela, el secuestro de su presidente y el asesinato allí de 32 cubanos, tras la criminal guerra contra Irán, y tras un año en que ha hecho todos los esfuerzos a su alcance para dejar a nuestro pueblo sin energía, alimentos y medicinas, la impotente cleptocraci",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/casa-de-las-americasuna-invasion-a-cuba-encontrara-la-resistencia-decidida-de-quienes-no-conocen-la-cobardia/",
+      "destacada": false,
+      "tema": "américas",
+      "fecha": "Mon, 28 Dec 2026 02:37:59 +0000",
+      "id": 36
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Te queremos siempre, Chávez",
+      "resumen": "El béisbol cubano despide a Pedro Chávez, leyenda de Industriales, cuyo legado de entrega, humildad y amor por el deporte perdurará por siempre.",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261227/te-queremos-siempre-chavez/",
+      "destacada": false,
+      "tema": "queremos",
+      "fecha": "Mon, 28 Dec 2026 02:30:51 +0000",
+      "id": 37
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Son días de Patria o Muerte",
+      "resumen": "Ante las amenazas de agresión militar de Estados Unidos y la guerra mediática, Cuba reafirma su unidad, firmeza y determinación de defender la Revolución y preservar la paz",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261227/entereza/",
+      "destacada": false,
+      "tema": "patria",
+      "fecha": "Mon, 28 Dec 2026 01:42:46 +0000",
+      "id": 38
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Así cierra el mercado informal en Cuba: dólar finaliza el día estable y el euro retrocede",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349309-asi-cierra-mercado-informal-cuba-dolar-finaliza-dia",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Mon, 28 Dec 2026 01:37:04 +0100",
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -37,10 +518,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349304-bernie-sanders-teme-intervencion-eeuu-cuba-conduzca",
-      "destacada": true,
+      "destacada": false,
       "tema": "bernie",
       "fecha": "Mon, 28 Dec 2026 01:10:01 +0100",
-      "id": 3
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -50,23 +531,10 @@
       "resumen": "",
       "imagen_url": "",
       "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e135253-s27061-nid349308-alternativas-parecen-ser-otras-ulises-toirac",
-      "destacada": true,
+      "destacada": false,
       "tema": "alternativas",
       "fecha": "Mon, 28 Dec 2026 01:07:11 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "López Obrador pide a Trump no cometer error de invadir a Cuba",
-      "resumen": "Ciudad de México, 27 dic (Prensa Latina) El expresidente de México Andrés Manuel López Obrador pidió hoy al mandatario estadounidense, Donald Trump, no hacer caso a “resentidos e insensatos” y no cometer el error de ordenar la invasión a Cuba. The post López Obrador pide a Trump no cometer error de ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/lopez-obrador-pide-a-trump-no-cometer-error-de-invadir-a-cuba/",
-      "destacada": true,
-      "tema": "lópez",
-      "fecha": "Mon, 28 Dec 2026 00:58:23 +0000",
-      "id": 5
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -79,98 +547,7 @@
       "destacada": false,
       "tema": "guyana",
       "fecha": "Mon, 28 Dec 2026 00:45:10 +0100",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Más voces en Brasil expresan solidaridad a Cuba",
-      "resumen": "Brasilia, 27 dic (Prensa Latina) Las muestras de solidaridad con Cuba continúan hoy en Brasil, donde parlamentarios federales y dirigentes estudiantiles rechazaron las amenazas de Estados Unidos y defendieron el derecho de la isla a preservar su soberanía. The post Más voces en Brasil expresan solid",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/mas-voces-en-brasil-expresan-solidaridad-a-cuba/",
-      "destacada": false,
-      "tema": "voces",
-      "fecha": "Mon, 28 Dec 2026 00:43:34 +0000",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Sheinbaum reafirma rechazo de México a cualquier intervención en Cuba",
-      "resumen": "Ciudad de México, 27 dic (Prensa Latina) La presidenta Claudia Sheinbaum reafirmó hoy la postura de México en defensa de la autodeterminación de los pueblos y contra cualquier intervención, en medio de las crecientes amenazas de Estados Unidos contra Cuba. The post Sheinbaum reafirma rechazo de Méxi",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/sheinbaum-reafirma-rechazo-de-mexico-a-cualquier-intervencion-en-cuba/",
-      "destacada": false,
-      "tema": "sheinbaum",
-      "fecha": "Mon, 28 Dec 2026 00:41:06 +0000",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Bruno Rodríguez afirma que Cuba no representa una amenaza militar para EE.UU. tras declaraciones de Trump",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-28-u1-e208512-s27061-nid349305-bruno-rodriguez-afirma-cuba-representa-amenaza",
-      "destacada": false,
-      "tema": "bruno",
-      "fecha": "Mon, 28 Dec 2026 00:13:09 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Foro de Política Exterior de Chile rechaza amenazas de Trump a Cuba",
-      "resumen": "Santiago de Chile, 27 dic (Prensa Latina) El Foro Permanente de Política Exterior rechazó hoy categóricamente las amenazas de agresión contra Cuba formuladas por Estados Unidos y llamó al gobierno de Chile a denunciar estos intentos por su alto peligro para la paz. The post Foro de Política Exterior",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/foro-de-politica-exterior-de-chile-rechaza-amenazas-de-trump-a-cuba/",
-      "destacada": false,
-      "tema": "política",
-      "fecha": "Mon, 28 Dec 2026 00:11:46 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Marchan en México en apoyo a Cuba y contra amenazas de EEUU",
-      "resumen": "Ciudad de México, 27 dic (Prensa Latina) Organizaciones sociales, sindicales y solidarias de México condenaron hoy en esta capital el bloqueo de Estados Unidos contra Cuba, recrudecido con el cerco energético, y rechazaron las amenazas de intervención en la isla. The post Marchan en México en apoyo ",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/marchan-en-mexico-en-apoyo-a-cuba-y-contra-amenazas-de-eeuu/",
-      "destacada": false,
-      "tema": "marchan",
-      "fecha": "Mon, 28 Dec 2026 00:01:07 +0000",
-      "id": 11
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "EEUU en Cuba promovería un nuevo Vietnam, dice ministro brasileño",
-      "resumen": "Brasilia, 27 dic (Prensa Latina) El ministro de la Secretaría General de la Presidencia brasileña, Guilherme Boulos, advirtió hoy que una invasión militar de Estados Unidos a Cuba desencadenaría un nuevo Vietnam y llamó a la solidaridad latinoamericana con la isla. The post EEUU en Cuba promovería u",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/eeuu-en-cuba-promoveria-un-nuevo-vietnam-dice-ministro-brasileno/",
-      "destacada": false,
-      "tema": "promovería",
-      "fecha": "Sun, 27 Dec 2026 23:53:07 +0000",
-      "id": 12
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Ocasio-Cortez sobre planes de EEUU contra Cuba: Detengan la escalada",
-      "resumen": "Washington, 27 dic (Prensa Latina) De ilegal e injustificada calificó hoy la congresista estadounidense Alexandria Ocasio-Cortez una posible operación militar de la administración de Donald Trump en Cuba, sumando más de 50 miembros del Capitolio en oponerse a esos planes. The post Ocasio-Cortez sobr",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/27/ocasio-cortez-sobre-planes-de-eeuu-contra-cuba-detengan-la-escalada/",
-      "destacada": false,
-      "tema": "ocasio",
-      "fecha": "Sun, 27 Dec 2026 23:52:23 +0000",
-      "id": 13
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -183,46 +560,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Sun, 27 Dec 2026 23:52:05 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Milei dice que «el pueblo cubano merece vivir en libertad» y que Argentina está dispuesta a ayudarlo",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349302-milei-dice-pueblo-cubano-merece-vivir-libertad",
-      "destacada": false,
-      "tema": "milei",
-      "fecha": "Sun, 27 Dec 2026 23:47:16 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Actriz Jamie Lee Curtis rechaza una posible intervención militar en Cuba: «Que los invadamos es una atrocidad»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e135253-s27061-nid349303-actriz-jamie-lee-curtis-rechaza-posible-intervencion",
-      "destacada": false,
-      "tema": "actriz",
-      "fecha": "Sun, 27 Dec 2026 23:42:24 +0100",
-      "id": 16
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Gustavo Petro pide a México establecer un «puente aéreo humanitario» para mandar alimentos y paneles solares a Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349301-gustavo-petro-pide-mexico-establecer-puente-aereo",
-      "destacada": false,
-      "tema": "gustavo",
-      "fecha": "Sun, 27 Dec 2026 23:41:51 +0100",
-      "id": 17
+      "id": 43
     },
     {
       "categoria": "transporte",
@@ -235,20 +573,7 @@
       "destacada": false,
       "tema": "jamie",
       "fecha": "Sun, 27 Dec 2026 23:40:46 +0000",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Canadá pide «una solución diplomática» en Cuba y llama al régimen a «implementar reformas para construir una sociedad más abierta»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349299-canada-pide-solucion-diplomatica-cuba-llama-al",
-      "destacada": false,
-      "tema": "canadá",
-      "fecha": "Sun, 27 Dec 2026 23:27:23 +0100",
-      "id": 19
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -261,7 +586,33 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Sun, 27 Dec 2026 23:16:19 +0000",
-      "id": 20
+      "id": 45
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Heroína de la vía y de la vida",
+      "resumen": "Por 44 años Mirtha Arozarena Valido estuvo manejando un taxi al servicio de la salud pública, lo cual resume la disciplina y el compromiso de una artemiseña Heroína del Trabajo de la República de Cuba",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261227/heroina-de-la-via-y-de-la-vida/",
+      "destacada": false,
+      "tema": "heroína",
+      "fecha": "Sun, 27 Dec 2026 21:14:51 +0000",
+      "id": 46
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Museo Primer Frente José Martí: homenaje y legado",
+      "resumen": "El pasado 3 de diciembre, en presencia del Presidente de la República, Miguel Mario Díaz-Canel Bermúdez, quedó inaugurado el museo Primer Frente José Martí, justo ese día, la directora del centro, Mailín Santos Suárez, ofrecía pormenores del proceso de gestación y su materialización",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261227/museo-primer-frente-jose-marti-homenaje-y-legado/",
+      "destacada": false,
+      "tema": "museo",
+      "fecha": "Sun, 27 Dec 2026 20:53:00 +0000",
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -274,7 +625,7 @@
       "destacada": false,
       "tema": "embajador",
       "fecha": "Sun, 27 Dec 2026 20:43:17 +0000",
-      "id": 21
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -287,7 +638,7 @@
       "destacada": false,
       "tema": "jamaica",
       "fecha": "Sun, 27 Dec 2026 20:23:43 +0100",
-      "id": 22
+      "id": 49
     },
     {
       "categoria": "energia",
@@ -300,7 +651,7 @@
       "destacada": false,
       "tema": "información",
       "fecha": "Sun, 27 Dec 2026 20:10:25 +0000",
-      "id": 23
+      "id": 50
     },
     {
       "categoria": "politica",
@@ -313,7 +664,7 @@
       "destacada": false,
       "tema": "presidente",
       "fecha": "Sun, 27 Dec 2026 19:47:56 +0000",
-      "id": 24
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -326,20 +677,7 @@
       "destacada": false,
       "tema": "fallece",
       "fecha": "Sun, 27 Dec 2026 18:51:23 +0000",
-      "id": 25
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Miles de ceses de delegados evidencian el desgaste del Poder Popular en Cuba",
-      "resumen": "Los balances provinciales de fin de año revelan nuevas bajas en las estructuras municipales, sin que las autoridades esclarezcan las causas de las sustituciones",
-      "imagen_url": "https://static.14ymedio.com/clip/52460805-86a7-4865-bb14-062a7bdfff0a_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/miles-ceses-delegados-evidencian-desgaste_1_1135025.html",
-      "destacada": false,
-      "tema": "miles",
-      "fecha": "Sun, 27 Dec 2026 18:43:07 +0000",
-      "id": 26
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -352,7 +690,7 @@
       "destacada": false,
       "tema": "caricom",
       "fecha": "Sun, 27 Dec 2026 18:39:56 -0500",
-      "id": 27
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -365,33 +703,7 @@
       "destacada": false,
       "tema": "pasando",
       "fecha": "Sun, 27 Dec 26 18:36:00 +0100",
-      "id": 28
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "José Manuel Cortina, 76 años contra molinos",
-      "resumen": "Cortina creció respirando béisbol, en una familia donde los domingos tenían aroma a tierra, cuero y batazos, y con un estadio tan próximo a su casa que parecía una prolongación del patio familiar. Sin embargo, el destino le tenía reservado un camino diferente. The post José Manuel Cortina, 76 años c",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/jose-manuel-cortina-76-anos-contra-molinos/",
-      "destacada": false,
-      "tema": "manuel",
-      "fecha": "Sun, 27 Dec 2026 18:33:17 +0000",
-      "id": 29
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Palmar de Junco: el primer latido de la pelota cubana",
-      "resumen": "El béisbol cubano regresó este 27 de diciembre a uno de sus escenarios más queridos para celebrar el aniversario de su primer juego oficial",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/27/palmar-de-junco-primer-latido-de-la-pelota/",
-      "destacada": false,
-      "tema": "palmar",
-      "fecha": "Sun, 27 Dec 2026 18:28:39 +0000",
-      "id": 30
+      "id": 54
     },
     {
       "categoria": "politica",
@@ -404,7 +716,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Sun, 27 Dec 2026 18:19:54 -0500",
-      "id": 31
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -417,7 +729,7 @@
       "destacada": false,
       "tema": "conmigo",
       "fecha": "Sun, 27 Dec 2026 18:13:41 +0000",
-      "id": 32
+      "id": 56
     },
     {
       "categoria": "sociedad",
@@ -430,7 +742,7 @@
       "destacada": false,
       "tema": "invasión",
       "fecha": "Sun, 27 Dec 2026 18:11:06 +0100",
-      "id": 33
+      "id": 57
     },
     {
       "categoria": "sociedad",
@@ -443,7 +755,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Sun, 27 Dec 2026 17:47:03 +0000",
-      "id": 34
+      "id": 58
     },
     {
       "categoria": "sociedad",
@@ -456,7 +768,7 @@
       "destacada": false,
       "tema": "caricom",
       "fecha": "Sun, 27 Dec 2026 17:42:16 +0100",
-      "id": 35
+      "id": 59
     },
     {
       "categoria": "sociedad",
@@ -469,33 +781,7 @@
       "destacada": false,
       "tema": "república",
       "fecha": "Sun, 27 Dec 2026 16:09:06 -0500",
-      "id": 36
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "CARICOM rechaza el uso de la fuerza y las sanciones contra Cuba",
-      "resumen": "Los Jefes de Gobierno reafirman sus principios rectores de no injerencia y no intervención en los asuntos de los Estados, respeto a la soberanía y respeto al Estado de derecho y al respeto de los derechos humanos y la democracia. Reafirmando su compromiso con los principios de la Carta de las Nacion",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/caricom-rechaza-el-uso-de-la-fuerza-y-las-sanciones-contra-cuba/",
-      "destacada": false,
-      "tema": "caricom",
-      "fecha": "Sun, 27 Dec 2026 15:54:10 +0000",
-      "id": 37
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EE UU despliega en Florida los Night Stalkers, que participaron en la captura de Maduro",
-      "resumen": "Crece la amenaza militar contra el régimen cubano, aunque no hay señal de una acción inminente",
-      "imagen_url": "https://static.14ymedio.com/clip/efc73be5-f91c-4eee-a23f-067fc236ee79_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/ee-uu-despliega-florida-night_1_1135019.html",
-      "destacada": false,
-      "tema": "despliega",
-      "fecha": "Sun, 27 Dec 2026 15:47:45 +0000",
-      "id": 38
+      "id": 60
     },
     {
       "categoria": "sociedad",
@@ -508,7 +794,7 @@
       "destacada": false,
       "tema": "china",
       "fecha": "Sun, 27 Dec 26 15:47:00 +0100",
-      "id": 39
+      "id": 61
     },
     {
       "categoria": "sociedad",
@@ -521,7 +807,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Sun, 27 Dec 26 15:42:00 +0100",
-      "id": 40
+      "id": 62
     },
     {
       "categoria": "sociedad",
@@ -534,7 +820,7 @@
       "destacada": false,
       "tema": "congresista",
       "fecha": "Sun, 27 Dec 26 15:39:00 +0100",
-      "id": 41
+      "id": 63
     },
     {
       "categoria": "salud",
@@ -547,7 +833,7 @@
       "destacada": false,
       "tema": "viceprimer",
       "fecha": "Sun, 27 Dec 2026 15:34:33 +0000",
-      "id": 42
+      "id": 64
     },
     {
       "categoria": "salud",
@@ -560,20 +846,20 @@
       "destacada": false,
       "tema": "actores",
       "fecha": "Sun, 27 Dec 2026 15:23:06 +0000",
-      "id": 43
+      "id": 65
     },
     {
       "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
+      "fuente": "https://www.cubainformacion.tv",
       "fuente_tipo": "oficial",
-      "titulo": "Ni rendición ni sorpresa",
-      "resumen": "Cuba es terreno de paz,//con una alegría innata,//pero si el imperio trata//de tocarlo nada más,//todo su pueblo es capaz//frente al enemigo externo,//-por muy preciso y moderno//que su armamento se halle-//de convertir cada calle//en un verdadero infierno. The post Ni rendición ni sorpresa first ap",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/ni-rendicion-ni-sorpresa/",
+      "titulo": "Líder en Congreso de EEUU: No a una acción militar contra Cuba",
+      "resumen": "Prensa Latina - “Estados Unidos NO debe emprender acciones militares contra Cuba”, advirtió el presi...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126960-lider-en-congreso-de-eeuu-no-a-una-accion-militar-contra-cuba.jpg?t=1798380695",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261227/126960/126960-lider-en-congreso-de-eeuu-no-a-una-accion-militar-contra-cuba",
       "destacada": false,
-      "tema": "rendición",
-      "fecha": "Sun, 27 Dec 2026 15:10:17 +0000",
-      "id": 44
+      "tema": "líder",
+      "fecha": "Sun, 27 Dec 26 15:09:00 +0100",
+      "id": 66
     },
     {
       "categoria": "salud",
@@ -586,33 +872,7 @@
       "destacada": false,
       "tema": "recibe",
       "fecha": "Sun, 27 Dec 2026 15:07:32 +0000",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Aislado en Kilo 7: el castigo a Henry Constantin no cesa",
-      "resumen": "Kilo 7 sigue privando al periodista independiente cubano Henry Constantin de las visitas reglamentarias. Otro contacto negado en medio de la incertidumbre judicial. #Represión #DerechosHumanos #Cuba",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/derechos-humanos/1798380389_70436.html",
-      "destacada": false,
-      "tema": "aislado",
-      "fecha": "Sun, 27 Dec 2026 15:06:29 +0100",
-      "id": 46
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Belice muestra preocupación por las amenazas contra Cuba y pide mantener al Caribe como Zona de Paz",
-      "resumen": "Belice reafirma su compromiso con el Caribe como Zona de Paz, con la Carta de las Naciones Unidas y con la solución pacífica de controversias. Instamos a todas las partes a actuar con moderación, a abstenerse de la amenaza o el uso de la fuerza y a continuar el diálogo. The post Belice muestra preoc",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/27/belice-muestra-preocupacion-por-las-amenazas-contra-cuba-y-pide-mantener-al-caribe-como-zona-de-paz/",
-      "destacada": false,
-      "tema": "belice",
-      "fecha": "Sun, 27 Dec 2026 14:31:35 +0000",
-      "id": 47
+      "id": 67
     },
     {
       "categoria": "sociedad",
@@ -625,7 +885,7 @@
       "destacada": false,
       "tema": "congresistas",
       "fecha": "Sun, 27 Dec 2026 14:25:53 -0500",
-      "id": 48
+      "id": 68
     },
     {
       "categoria": "sociedad",
@@ -638,7 +898,7 @@
       "destacada": false,
       "tema": "arbolito",
       "fecha": "Sun, 27 Dec 2026 14:00:00 -0500",
-      "id": 49
+      "id": 69
     },
     {
       "categoria": "politica",
@@ -651,7 +911,7 @@
       "destacada": false,
       "tema": "gobierno",
       "fecha": "Sun, 27 Dec 26 13:53:00 +0100",
-      "id": 50
+      "id": 70
     },
     {
       "categoria": "sociedad",
@@ -664,7 +924,7 @@
       "destacada": false,
       "tema": "asociación",
       "fecha": "Sun, 27 Dec 26 13:08:00 +0100",
-      "id": 51
+      "id": 71
     },
     {
       "categoria": "politica",
@@ -677,20 +937,7 @@
       "destacada": false,
       "tema": "mantiene",
       "fecha": "Sun, 27 Dec 26 13:06:00 +0100",
-      "id": 52
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Miedo en los ojos frente a mí",
-      "resumen": "'Que el pundoroso Departamento 21 me intercepte y arreste en la vía pública dice mucho más de ellos que de mí': el periodista Jorge Enrique Rodríguez escribe su bitácora desde La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1798373037_70435.html",
-      "destacada": false,
-      "tema": "miedo",
-      "fecha": "Sun, 27 Dec 2026 13:03:57 +0100",
-      "id": 53
+      "id": 72
     },
     {
       "categoria": "sociedad",
@@ -703,46 +950,7 @@
       "destacada": false,
       "tema": "diálogo",
       "fecha": "Sun, 27 Dec 26 13:01:00 +0100",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El oficio de sacar muelas: una historia cubana de cinco siglos",
-      "resumen": "Un repaso de la historia de la odontología en Cuba desde la Colonia hasta la crisis actual. #Odontología #Cuba",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cultura/1798372846_70431.html",
-      "destacada": false,
-      "tema": "oficio",
-      "fecha": "Sun, 27 Dec 2026 13:00:46 +0100",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "2026 en Cuba: un año de castigo colectivo, cerco energético y resistencia",
-      "resumen": "",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126955-2026-en-cuba-un-ano-de-castigo-colectivo-cerco-energetico-y-resistencia.jpg?t=1798372779",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261227/126955/126955-2026-en-cuba-un-ano-de-castigo-colectivo-cerco-energetico-y-resistencia",
-      "destacada": false,
-      "tema": "castigo",
-      "fecha": "Sun, 27 Dec 26 12:58:00 +0100",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;Desde cada cuadra y cada barrio de esta isla rebelde, hacemos un llamado a la defensa de la Patria&quot;: declaración de los CDR de Cuba",
-      "resumen": "Organización de masas en Cuba rechaza escalada de acciones y declaraciones agresivas de EE.UU Cubad...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/126954-desde-cada-cuadra-y-cada-barrio-de-esta-isla-rebelde-hacemos-un-llamado-a-la-defensa-de-la-patria-declaracion-de-los-cdr-de-cuba.jpg?t=1798372681",
-      "enlace_original": "https://www.cubainformacion.tv/cuba/20261227/126954/126954-desde-cada-cuadra-y-cada-barrio-de-esta-isla-rebelde-hacemos-un-llamado-a-la-defensa-de-la-patria-declaracion-de-los-cdr-de-cuba",
-      "destacada": false,
-      "tema": "cuadra",
-      "fecha": "Sun, 27 Dec 26 12:56:00 +0100",
-      "id": 57
+      "id": 73
     },
     {
       "categoria": "transporte",
@@ -755,7 +963,7 @@
       "destacada": false,
       "tema": "católicos",
       "fecha": "Sun, 27 Dec 2026 12:30:31 -0500",
-      "id": 58
+      "id": 74
     },
     {
       "categoria": "sociedad",
@@ -768,7 +976,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Sun, 27 Dec 2026 12:00:00 -0500",
-      "id": 59
+      "id": 75
     },
     {
       "categoria": "sociedad",
@@ -781,7 +989,7 @@
       "destacada": false,
       "tema": "realidad",
       "fecha": "Sun, 27 Dec 2026 12:00:00 GMT",
-      "id": 60
+      "id": 76
     },
     {
       "categoria": "sociedad",
@@ -794,33 +1002,7 @@
       "destacada": false,
       "tema": "legisladores",
       "fecha": "Sun, 27 Dec 2026 11:49:42 -0500",
-      "id": 61
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El régimen cubano exhibe apoyos y delata su nerviosismo ante movimientos militares de EEUU",
-      "resumen": "Los CDR hablan de \"baño de sangre\" y la CTC promete un \"avispero de resistencia\" ante EEUU y el aumento de movimientos militares cerca de la Isla. #Cuba #RelacionesCubaEEUU",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1798368428_70434.html",
-      "destacada": false,
-      "tema": "régimen",
-      "fecha": "Sun, 27 Dec 2026 11:47:08 +0100",
-      "id": 62
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EEUU intensifica su actividad militar cerca de Cuba",
-      "resumen": "Estados Unidos ha incrementado su actividad militar cerca de Cuba, con un buque de guerra frente a la isla y el traslado de aviones cisterna a Florida, en medio de crecientes tensiones con La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/eeuu-intensifica-su-actividad-militar-cerca-de-cuba/488599.html",
-      "destacada": false,
-      "tema": "intensifica",
-      "fecha": "Sun, 27 Dec 2026 11:42:42 -0500",
-      "id": 63
+      "id": 77
     },
     {
       "categoria": "transporte",
@@ -833,7 +1015,7 @@
       "destacada": false,
       "tema": "yasmany",
       "fecha": "Sun, 27 Dec 2026 11:28:53 +0000",
-      "id": 64
+      "id": 78
     },
     {
       "categoria": "sociedad",
@@ -846,46 +1028,7 @@
       "destacada": false,
       "tema": "cubanos",
       "fecha": "Sun, 27 Dec 2026 11:26:22 +0000",
-      "id": 65
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Líder en Congreso de EEUU: No a una acción militar contra Cuba",
-      "resumen": "«Estados Unidos NO debe emprender acciones militares contra Cuba», advirtió el presidente electo de la Cámara de Representantes de Estados Unidos, Hakeem Jeffries, mientras suenan hoy los tambores de guerra de la administración de Donald Trump",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-27/lider-en-congreso-de-eeuu-no-a-una-accion-militar-contra-cuba",
-      "destacada": false,
-      "tema": "líder",
-      "fecha": "Sun, 27 Dec 2026 08:12:46 -0500",
-      "id": 66
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Foro Académico del Sur Global en China condena amenazas contra Cuba",
-      "resumen": "El secretario general del Foro Académico del Sur Global (FASG), Xiong Jie, con sede en esta ciudad china, condenó hoy las amenazas militares de Estados Unidos contra Cuba y exigió el cese inmediato del bloqueo",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2026-12-27/foro-academico-del-sur-global-en-china-condena-amenazas-contra-cuba",
-      "destacada": false,
-      "tema": "académico",
-      "fecha": "Sun, 27 Dec 2026 08:12:02 -0500",
-      "id": 67
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Cubano y su Fe",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486712.html",
-      "destacada": false,
-      "tema": "cubano",
-      "fecha": "Sun, 27 Dec 2026 08:00:00 -0500",
-      "id": 68
+      "id": 79
     }
   ]
 }
