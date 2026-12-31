@@ -1,59 +1,306 @@
 {
-  "fecha": "2026-12-30",
-  "hora": "22:35",
-  "total": 86,
+  "fecha": "2026-12-31",
+  "hora": "03:16",
+  "total": 65,
   "noticias": [
     {
       "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Comité dominicano condena agresión y amenazas de EEUU contra Cuba",
-      "resumen": "Santo Domingo, 30 dic (Prensa Latina) El Comité de Solidaridad con Cuba y los Pueblos, de República Dominicana, condenó hoy la agresión militar estadounidense contra la isla y llamó a una movilización internacional en defensa de su soberanía y de la paz regional. The post Comité dominicano condena a",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Casa Blanca difunde un nuevo argumento sobre Cuba: el 94 % del gas licuado que exporta EE.UU. pasa cerca de la isla",
+      "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/30/comite-dominicano-condena-agresion-y-amenazas-de-eeuu-contra-cuba/",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349742-casa-blanca-difunde-nuevo-argumento-cuba-94-gas",
       "destacada": true,
-      "tema": "comité",
-      "fecha": "Wed, 30 Dec 2026 22:23:49 +0000",
+      "tema": "blanca",
+      "fecha": "Thu, 31 Dec 2026 03:25:00 +0100",
       "id": 1
     },
     {
-      "categoria": "transporte",
-      "fuente": "https://www.prensa-latina.cu",
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Grupos solidarios recogen donaciones para damnificados por lluvias",
-      "resumen": "Quito, 30 dic (Prensa Latina) Organizaciones sociales y colectivos solidarios de Ecuador recolectan hoy y distribuyen donaciones para las familias afectadas por las inundaciones en la provincia de Esmeraldas, tras una jornada cultural dedicada a Cuba y a ese territorio costero. The post Grupos solid",
+      "titulo": "De la OEA al Escudo de las Américas: Viejas complicidades contra Cuba",
+      "resumen": "Los representantes de varios países latinoamericanos que forman parte de la iniciativa Escudo de las Américas se reunieron en Florida para justificar y apoyar la agresión de Estados Unidos contra Cuba. Además de celebrar y legitimar lo que la administración ha hecho y hace contra el pueblo cubano, a",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/30/grupos-solidarios-recogen-donaciones-para-damnificados-por-lluvias/",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/30/de-la-oea-al-escudo-de-las-americas-viejas-complicidades-contra-cuba/",
       "destacada": true,
-      "tema": "grupos",
-      "fecha": "Wed, 30 Dec 2026 22:20:16 +0000",
+      "tema": "escudo",
+      "fecha": "Thu, 31 Dec 2026 03:11:04 +0000",
       "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.telesurtv.net",
+      "fuente_tipo": "internacional",
+      "titulo": "Lula da Silva condena ataque de Trump a Cuba y denuncia engaño estadounidense",
+      "resumen": "\"La capacidad de Estados Unidos para inventar la historia y tratar de engañar al mundo es impresionante\", afirmó Lula al reiterar su condena a la agresión militar a Cuba.",
+      "imagen_url": "",
+      "enlace_original": "https://www.telesurtv.net/lula-condena-ataque-cuba-engano-eeuu/",
+      "destacada": true,
+      "tema": "silva",
+      "fecha": "Thu, 31 Dec 2026 03:03:05 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El Gobierno de Delcy Rodríguez sigue sin condenar el ataque a Cuba, pese a la vieja alianza entre Caracas y La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349741-gobierno-delcy-rodriguez-sigue-condenar-ataque-cuba",
+      "destacada": true,
+      "tema": "gobierno",
+      "fecha": "Thu, 31 Dec 2026 03:02:06 +0100",
+      "id": 4
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "\"¡Manos fuera de Cuba!\": el grito que llega hasta la residencia de Trump (VIDEO)",
+      "resumen": "Un grupo de manifestantes se concentró este 30 de diciembre frente a Mar-a-Lago, la residencia del presidente estadounidense, Donald Trump, en Florida, para protestar contra su ofensiva militar contra Cuba del 28 de diciembre. Durante la movilización, los activistas gritaron \"¡Manos fuera de Cuba!\" ",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b35bd2459bf5b1caf3343d1.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/645547-manos-fuera-cuba-grito-llega?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": true,
+      "tema": "manos",
+      "fecha": "Thu, 31 Dec 2026 02:56:43 +0000",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Fake News contra Cuba: Siga las fuentes oficiales, no deje que lo engañen",
+      "resumen": "Una investigación del Observatorio de Medios de Cubadebate identifica 36 casos de desinformación relacionados con la agresión estadounidense contra Cuba. Vídeos generados con inteligencia artificial, imágenes fuera de contexto y declaraciones falsas buscan magnificar el alcance de los bombardeos, si",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/30/fake-news-contra-cuba-siga-las-fuentes-oficiales-no-deje-que-lo-enganen/",
+      "destacada": false,
+      "tema": "contra",
+      "fecha": "Thu, 31 Dec 2026 02:51:03 +0000",
+      "id": 6
     },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Departamento de Estado advierte tras el caso Rocha: «La subversión cubana sigue siendo una amenaza»",
+      "titulo": "Cobalto, golf y hoteles: los intereses del entorno de Trump en Cuba que repasa CBS tras el ataque",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e199291-s27061-nid349715-departamento-estado-advierte-tras-caso-rocha",
-      "destacada": true,
-      "tema": "departamento",
-      "fecha": "Wed, 30 Dec 2026 22:18:42 +0100",
-      "id": 3
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349740-cobalto-golf-hoteles-intereses-entorno-trump-cuba",
+      "destacada": false,
+      "tema": "cobalto",
+      "fecha": "Thu, 31 Dec 2026 02:49:17 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "CIA concluye que drones cubanos no representaban una amenaza directa para Estados Unidos",
+      "resumen": "Una evaluación reciente de la CIA concluyó que los drones fabricados en Cuba no tenían capacidad para llegar al territorio continental de Estados Unidos, según revelaron a CNN tres fuentes conocedoras de los informes de inteligencia. Los datos, recopilados durante los últimos dos meses, contradicen ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/30/cia-concluye-que-drones-cubanos-no-representaban-una-amenaza-directa-para-estados-unidos/",
+      "destacada": false,
+      "tema": "concluye",
+      "fecha": "Thu, 31 Dec 2026 02:46:32 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Sale de La Habana un vuelo especial de Aeroméxico con mexicanos afectados por las cancelaciones tras el ataque estadounidense",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349739-sale-habana-vuelo-especial-aeromexico-mexicanos",
+      "destacada": false,
+      "tema": "habana",
+      "fecha": "Thu, 31 Dec 2026 02:40:57 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "\"La gente lo deja claro\": protestas 'inundan' ciudades de EE.UU. en solidaridad con Cuba tras el ataque",
+      "resumen": "La Cancillería de Cuba difundió un video de manifestaciones de apoyo a la isla en varias ciudades de EE.UU., tras el ataque lanzado por Washington el 28 de diciembre. \"En varias ciudades de Estados Unidos, las voces se alzan en solidaridad con Cuba tras la agresión estadounidense injustificada e ile",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b35b8c4e9ff71038d57b986.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/645545-protestas-ciudades-eeuu-solidaridad-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "destacada": false,
+      "tema": "gente",
+      "fecha": "Thu, 31 Dec 2026 02:26:35 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.telesurtv.net",
+      "fuente_tipo": "internacional",
+      "titulo": "Jefa de Gobierno de Ciudad de México ratifica solidaridad con Cuba ante agresión de EE.UU.",
+      "resumen": "La jefa de Gobierno de la Ciudad de México, Clara Brugada, expresó su solidaridad con Cuba y confirmó acciones de apoyo como la recolección de insumos para la isla.",
+      "imagen_url": "",
+      "enlace_original": "https://www.telesurtv.net/brugada-mexico-solidaridad-cuba-agresion-eeuu/",
+      "destacada": false,
+      "tema": "gobierno",
+      "fecha": "Thu, 31 Dec 2026 02:15:21 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Así cierra el mercado informal de divisas en Cuba a pocas horas de finalizar el año",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349737-asi-cierra-mercado-informal-divisas-cuba-pocas-horas",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Thu, 31 Dec 2026 01:50:03 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Casa Blanca mantiene la presión sobre Cuba con un nuevo mensaje del jefe de gabinete de Trump",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349738-casa-blanca-mantiene-presion-cuba-nuevo-mensaje-jefe",
+      "destacada": false,
+      "tema": "blanca",
+      "fecha": "Thu, 31 Dec 2026 01:38:02 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Southwest prevé reanudar este sábado sus vuelos a Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349736-southwest-preve-reanudar-este-sabado-sus-vuelos-cuba",
+      "destacada": false,
+      "tema": "southwest",
+      "fecha": "Thu, 31 Dec 2026 01:28:45 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Al Green presentará un nuevo «impeachment» contra Trump antes de dejar el Congreso y cita el ataque a Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349734-al-green-presentara-nuevo-impeachment-contra-trump",
+      "destacada": false,
+      "tema": "green",
+      "fecha": "Thu, 31 Dec 2026 01:25:08 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Hijo de Manuel Cuesta Morúa denuncia la desaparición forzada de su padre tras el ataque de EE.UU. a Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199291-s27061-nid349735-hijo-manuel-cuesta-morua-denuncia-desaparicion",
+      "destacada": false,
+      "tema": "manuel",
+      "fecha": "Thu, 31 Dec 2026 01:23:05 +0100",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "No hubo contactos con EEUU 'antes, durante ni después del ataque', dice La Habana",
+      "resumen": "El régimen de Cuba vuelve a negar negociaciones con EEUU, mientras apela a las concentraciones oficialistas para afirmar que el pueblo de la Isla repudia la acción militar de Washington.",
+      "imagen_url": "",
+      "enlace_original": "https://diariodecuba.com/cuba/1798676575_70524.html",
+      "destacada": false,
+      "tema": "contactos",
+      "fecha": "Thu, 31 Dec 2026 01:22:55 +0100",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Un chamán peruano pronostica en su ritual de Año Nuevo que EE.UU. «va a invadir Cuba» en 2027",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349733-chaman-peruano-pronostica-ritual-ano-nuevo-eeuu",
+      "destacada": false,
+      "tema": "chamán",
+      "fecha": "Thu, 31 Dec 2026 01:18:24 +0100",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Calderos Trump SA, desde Cuba",
+      "resumen": "En Casablanca se habla ahora de la EMI “Calderos Trump”. Para más inri, el impresentable embajador de Estados Unidos en la ONU y próximo jefe de prensa de la Casa Blanca, Mike Waltz, intervino ayer en el Consejo de Seguridad y llamó a los habitantes de la isla “hutíes del Caribe”. Los memes de cuban",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2026/12/30/calderos-trump-sa-desde-cuba/",
+      "destacada": false,
+      "tema": "calderos",
+      "fecha": "Thu, 31 Dec 2026 01:07:40 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.telesurtv.net",
+      "fuente_tipo": "internacional",
+      "titulo": "Milei y otros callaron mientras funcionario de EE.UU. llamaba «patio trasero» a América Latina",
+      "resumen": "\"Este es nuestro vecindario. Este es nuestro patio trasero. Esta es nuestra región. Aquí es donde vivimos\", dijo Stephen Miller mientras Milei y otros presidentes de la región callaban y condonaban la agresión a Cuba.",
+      "imagen_url": "",
+      "enlace_original": "https://www.telesurtv.net/milei-miller-america-latina-patio-trasero/",
+      "destacada": false,
+      "tema": "milei",
+      "fecha": "Thu, 31 Dec 2026 00:16:11 +0000",
+      "id": 20
     },
     {
       "categoria": "energia",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Madrid visibiliza más a Cuba por agresión de EEUU",
-      "resumen": "Madrid, 30 dic (Prensa Latina) Cuba tuvo hoy mucha visibilidad en Madrid con dos manifestaciones, en rechazo al ataque militar de Estados Unidos de este lunes y la reafirmación de la solidaridad en España con la Isla. The post Madrid visibiliza más a Cuba por agresión de EEUU first appeared on Notic",
+      "fuente": "https://www.diariodecuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Se reanudan algunos vuelos a Cuba, pero EEUU extiende el veto sobre varias zonas de la Isla",
+      "resumen": "El tráfico aéreo civil comienza a regresar a La Habana y otros aeropuertos de Cuba tras su paralización el lunes último. Pero nuevas zonas se suman a la advertencia de EEUU.",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/30/madrid-visibiliza-mas-a-cuba-por-agresion-de-eeuu/",
-      "destacada": true,
-      "tema": "madrid",
-      "fecha": "Wed, 30 Dec 2026 22:11:19 +0000",
-      "id": 4
+      "enlace_original": "https://diariodecuba.com/cuba/1798672202_70523.html",
+      "destacada": false,
+      "tema": "reanudan",
+      "fecha": "Thu, 31 Dec 2026 00:10:02 +0100",
+      "id": 21
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.telesurtv.net",
+      "fuente_tipo": "internacional",
+      "titulo": "Greta Thunberg denuncia hostilidad de EE.UU. contra Cuba y promueve brigadas solidarias",
+      "resumen": "La activista Greta Thunberg dijo que mientras Trump libra guerras ilegítimas por todo el mundo, también asfixia al pueblo de Cuba de forma deliberada metódica y abierta. \"Cuba no guardó silencio cuando el mundo la necesitó\", dijo.",
+      "imagen_url": "",
+      "enlace_original": "https://www.telesurtv.net/greta-thunberg-hostilidad-cuba-solidaridad/",
+      "destacada": false,
+      "tema": "greta",
+      "fecha": "Wed, 30 Dec 2026 22:48:08 +0000",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ben Rhodes: EEUU tuvo la oportunidad de dejar atrás el conflicto con Cuba y eligió revivirlo",
+      "resumen": "Estados Unidos tuvo la oportunidad de dejar atrás décadas de confrontación con Cuba, pero decidió revivir el conflicto, intensificarlo y llevarlo hasta una nueva agresión militar. Así lo considera Ben Rhodes, exasesor adjunto de Seguridad Nacional durante la administración de Barack Obama y uno de l",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/30/ben-rhodes-eeuu-tuvo-la-oportunidad-de-dejar-atras-el-conflicto-con-cuba-y-eligio-revivirlo/",
+      "destacada": false,
+      "tema": "rhodes",
+      "fecha": "Wed, 30 Dec 2026 22:20:56 +0000",
+      "id": 23
     },
     {
       "categoria": "transporte",
@@ -63,62 +310,10 @@
       "resumen": "Los residentes en Cuba que entren ilegalmente a EEUU por mar serán detenidos y deportados, incluso a terceros países, anticipa Tom Homan, director interino del Servicio de Control de Inmigración y Aduanas.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1798664976_70514.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "emite",
       "fecha": "Wed, 30 Dec 2026 22:09:36 +0100",
-      "id": 5
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.telesurtv.net",
-      "fuente_tipo": "internacional",
-      "titulo": "Gobierno de Trump amenaza con expulsar a migrantes cubanos hacia otros continentes",
-      "resumen": "«Si eres un extranjero ilegal de Cuba y se ordena tu deportación de este país, no vamos a esperar a que Cuba cambie su postura diplomática hacia nosotros. Simplemente los pondremos en un avión rumbo a África o Suramérica», afirmó Tom Homan",
-      "imagen_url": "",
-      "enlace_original": "https://www.telesurtv.net/gobierno-trump-expulsara-migrantes-cubanos/",
-      "destacada": false,
-      "tema": "gobierno",
-      "fecha": "Wed, 30 Dec 2026 22:09:05 +0000",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Manuel Marrero insiste en la preparación para la defensa en Cuba: «Tenemos que seguir con la guardia en alto»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e199291-s27061-nid349710-manuel-marrero-insiste-preparacion-defensa-cuba",
-      "destacada": false,
-      "tema": "manuel",
-      "fecha": "Wed, 30 Dec 2026 22:07:28 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Vicegobernador electo de Florida arremete contra los socialistas que defienden al régimen cubano: «Solo hay miseria»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349709-vicegobernador-electo-florida-arremete-contra",
-      "destacada": false,
-      "tema": "vicegobernador",
-      "fecha": "Wed, 30 Dec 2026 22:05:01 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El Escudo de las Américas y la hora de la libertad de Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u208253-e192519-s27068-nid349713-escudo-americas-hora-libertad-cuba",
-      "destacada": false,
-      "tema": "escudo",
-      "fecha": "Wed, 30 Dec 2026 22:00:20 +0100",
-      "id": 9
+      "id": 24
     },
     {
       "categoria": "politica",
@@ -131,33 +326,7 @@
       "destacada": false,
       "tema": "visita",
       "fecha": "Wed, 30 Dec 2026 22:00:09 +0000",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Exembajador de Obama pide a los cubanoamericanos que miren a Venezuela: «Temo que veamos el mismo plan en Cuba»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e43231-s27061-nid349707-exembajador-obama-pide-cubanoamericanos-miren",
-      "destacada": false,
-      "tema": "exembajador",
-      "fecha": "Wed, 30 Dec 2026 21:56:37 +0100",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Inteligencia de EE.UU. ve al régimen cubano muy atrincherado y sin señales de colapso, según CNN",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e135253-s27061-nid349711-inteligencia-eeuu-ve-al-regimen-cubano-muy",
-      "destacada": false,
-      "tema": "inteligencia",
-      "fecha": "Wed, 30 Dec 2026 21:53:38 +0100",
-      "id": 12
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -170,137 +339,7 @@
       "destacada": false,
       "tema": "españa",
       "fecha": "Wed, 30 Dec 2026 21:51:01 +0000",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Sheinbaum pide «que decida el pueblo cubano hacia dónde quiere marchar» y reclama el fin del bloqueo",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e13-s27061-nid349705-sheinbaum-pide-decida-pueblo-cubano-hacia-donde-quiere",
-      "destacada": false,
-      "tema": "sheinbaum",
-      "fecha": "Wed, 30 Dec 2026 21:50:09 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://actualidad.rt.com",
-      "fuente_tipo": "internacional",
-      "titulo": "El hijo de Maduro se pronuncia sobre la agresión estadounidense contra Cuba",
-      "resumen": "\"Quienes apuestan por la violencia, poco conocen del temple y la determinación que nos identifican\", expresó el político socialista.",
-      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2026.12/thumbnail/6b357a6559bf5b2ab33822f6.jpg",
-      "enlace_original": "https://actualidad-rt.com/actualidad/645509-nicolas-maduro-guerra-pronunciar-agresion-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
-      "destacada": false,
-      "tema": "maduro",
-      "fecha": "Wed, 30 Dec 2026 21:45:26 +0000",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Expertos de ONU acusan a EEUU de violar soberanía de Cuba",
-      "resumen": "Ginebra, 30 dic (Prensa Latina) Expertos independientes de la Organización de las Naciones Unidas (ONU) aseveraron hoy que el reciente ataque militar de Estados Unidos constituye una agresión a la soberanía de Cuba y una flagrante violación de la Carta del organismo multilateral. The post Expertos d",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/30/expertos-de-onu-acusan-a-eeuu-de-violar-soberania-de-cuba/",
-      "destacada": false,
-      "tema": "expertos",
-      "fecha": "Wed, 30 Dec 2026 21:41:10 +0000",
-      "id": 16
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.telesurtv.net",
-      "fuente_tipo": "internacional",
-      "titulo": "Vicecanciller Fernández de Cossío: no hay negociación ni diálogo estructurado entre Cuba y EE.UU.",
-      "resumen": "A dos días del bombardeo contra el puerto de La Habana, y desmintiendo declaraciones de Trump sobre \"conversaciones buenas\", el vicecanciller de Cuba dijo que solo existe una comunicación \"como siempre ha habido y como es natural\".",
-      "imagen_url": "",
-      "enlace_original": "https://www.telesurtv.net/fndez-cossio-no-dialogo-negociacion-cuba-eeuu/",
-      "destacada": false,
-      "tema": "vicecanciller",
-      "fecha": "Wed, 30 Dec 2026 21:35:47 +0000",
-      "id": 17
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.telesurtv.net",
-      "fuente_tipo": "internacional",
-      "titulo": "Congreso estadounidense cuestiona bombardeo en Cuba y exige pruebas de supuesta amenaza",
-      "resumen": "Legisladores demócratas y republicanos pusieron en duda la versión oficial de la Casa Blanca tras la incursión militar del 28 de diciembre.",
-      "imagen_url": "",
-      "enlace_original": "https://www.telesurtv.net/congreso-eeuu-cuestiona-bombardeo-a-cuba/",
-      "destacada": false,
-      "tema": "congreso",
-      "fecha": "Wed, 30 Dec 2026 21:28:03 +0000",
-      "id": 18
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel desafía a EE.UU. tras el ataque militar contra Cuba: «¿Rendirse? Nunca»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e199291-s27061-nid349708-diaz-canel-desafia-eeuu-tras-ataque-militar-contra",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Wed, 30 Dec 2026 21:27:05 +0100",
-      "id": 19
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.telesurtv.net",
-      "fuente_tipo": "internacional",
-      "titulo": "Análisis: ataque de EE.UU. contra Cuba expone crisis de ONU e intento de mantener hegemonía regional",
-      "resumen": "Liu Baocheng, de la Universidad de Economía y Negocios Internacionales, explicó a teleSUR el papel de China en el apoyo a Cuba.",
-      "imagen_url": "",
-      "enlace_original": "https://www.telesurtv.net/ataque-eeuu-cuba-crisis-onu-hegemonia/",
-      "destacada": false,
-      "tema": "análisis",
-      "fecha": "Wed, 30 Dec 2026 21:23:28 +0000",
-      "id": 20
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ministra de Justicia intercambia con trabajadores del sector en La Habana",
-      "resumen": "La ministra de Justicia, Rosabel Gamón Verde, realizó este miércoles una visita a la Unidad Notarial ubicada en las calles J y 23, en el municipio capitalino de Plaza de la Revolución, donde sostuvo un intercambio con los trabajadores del lugar como parte del seguimiento a los servicios que se brind",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/ministra-de-justicia-intercambia-con-trabajadores-del-sector-en-la-habana/",
-      "destacada": false,
-      "tema": "ministra",
-      "fecha": "Wed, 30 Dec 2026 21:17:26 +0000",
-      "id": 21
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Embajador del régimen cubano revela por qué La Habana decidió no responder militarmente a EE.UU.",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349700-embajador-regimen-cubano-revela-habana-decidio",
-      "destacada": false,
-      "tema": "embajador",
-      "fecha": "Wed, 30 Dec 2026 21:13:03 +0100",
-      "id": 22
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "SKYhigh Dominicana retoma los vuelos Santo Domingo-La Habana y traslada a 18 dominicanos desde Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-30-u1-e43231-s27061-nid349706-skyhigh-dominicana-retoma-vuelos-santo-domingo-habana",
-      "destacada": false,
-      "tema": "skyhigh",
-      "fecha": "Wed, 30 Dec 2026 21:08:43 +0100",
-      "id": 23
+      "id": 26
     },
     {
       "categoria": "politica",
@@ -313,7 +352,7 @@
       "destacada": false,
       "tema": "corazones",
       "fecha": "Wed, 30 Dec 2026 21:06:39 +0000",
-      "id": 24
+      "id": 27
     },
     {
       "categoria": "politica",
@@ -326,7 +365,7 @@
       "destacada": false,
       "tema": "putin",
       "fecha": "Wed, 30 Dec 2026 21:05:58 +0100",
-      "id": 25
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -339,33 +378,46 @@
       "destacada": false,
       "tema": "dictadura",
       "fecha": "Wed, 30 Dec 2026 21:04:48 +0000",
-      "id": 26
+      "id": 29
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.telesurtv.net",
-      "fuente_tipo": "internacional",
-      "titulo": "EE.UU. quedó aislado en la ONU por ataque a Cuba, sostiene embajador",
-      "resumen": "Ernesto Soberón, embajador cubano, resaltó que la sesión de emergencia del Consejo de Seguridad reunió posturas de distintas regiones geográficas, que catalogaron la agresión armada de Washington contra la isla como contraria al derecho internacional.",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Barbacoa de Pepe",
+      "resumen": "La Barbacoa de Pepe es un muestrario de la nostalgia cubana con datos y curiosidades de los temas más variados, para la audiencia cubana. También trataremos temas internacionales y locales, siempre con el fin de educar al Cubano de la Isla. Con la elocuencia de Pepe Forte.",
       "imagen_url": "",
-      "enlace_original": "https://www.telesurtv.net/eeuu-quedo-aislado-en-onu-ataque-a-cuba/",
+      "enlace_original": "https://www.martinoticias.com/a/486893.html",
       "destacada": false,
-      "tema": "quedó",
-      "fecha": "Wed, 30 Dec 2026 21:01:37 +0000",
-      "id": 27
+      "tema": "barbacoa",
+      "fecha": "Wed, 30 Dec 2026 21:00:00 -0500",
+      "id": 30
     },
     {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "ILWU condena agresión militar contra Cuba y exige ayuda humanitaria",
-      "resumen": "El sindicato estadounidense de estibadores y trabajadores de almacenes expresó su solidaridad con los trabajadores cubanos, defendió el derecho de la Isla a la autodeterminación y reclamó el diálogo entre ambos gobiernos para impedir nuevas acciones militares",
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La embajada de EEUU en la Habana",
+      "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/ilwu-condena-agresion-militar-contra-cuba-y-exige-ayuda-humanitaria/",
+      "enlace_original": "https://www.martinoticias.com/a/488804.html",
       "destacada": false,
-      "tema": "condena",
-      "fecha": "Wed, 30 Dec 2026 20:48:17 +0000",
-      "id": 28
+      "tema": "embajada",
+      "fecha": "Wed, 30 Dec 2026 21:00:00 -0500",
+      "id": 31
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Tensión y vigilancia en el oriente de Cuba tras la operación militar de EEUU",
+      "resumen": "Mientras la Administración de Aviación de Estados Unidos extiende las restricciones aéreas sobre Santiago de Cuba, Guantánamo y parte de Holguín, vecinos en el oriente del país reportan despliegues policiales y un clima dividido entre el temor y la expectativa de cambio.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/tensi%c3%b3n-y-vigilancia-en-el-oriente-de-cuba-tras-la-operaci%c3%b3n-militar-de-eeuu/488819.html",
+      "destacada": false,
+      "tema": "tensión",
+      "fecha": "Wed, 30 Dec 2026 20:57:17 -0500",
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -378,20 +430,20 @@
       "destacada": false,
       "tema": "socialistas",
       "fecha": "Wed, 30 Dec 2026 20:47:13 +0000",
-      "id": 29
+      "id": 33
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "CTC en Santiago de Cuba reafirma compromisos para 2027",
-      "resumen": "Así lo comentó a Trabajadores el secretario general de la organización proletaria aquí, Orlando Beltrán Minier",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cuba en 2026: las cifras de otro año de represión, protestas y violencia",
+      "resumen": "Cuba llega al cierre de 2026 con cifras récord de presos políticos y de protestas públicas mensuales, miles de acciones represivas documentadas y centenares de víctimas de homicidio.",
       "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/ctc-en-santiago-de-cuba-reafirma-compromisos-para-2027/",
+      "enlace_original": "https://www.martinoticias.com/a/cuba-en-2026-las-cifras-de-otro-a%c3%b1o-de-represi%c3%b3n-protestas-y-violencia/488871.html",
       "destacada": false,
-      "tema": "santiago",
-      "fecha": "Wed, 30 Dec 2026 20:37:31 +0000",
-      "id": 30
+      "tema": "cifras",
+      "fecha": "Wed, 30 Dec 2026 20:19:48 -0500",
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -404,7 +456,7 @@
       "destacada": false,
       "tema": "defiendan",
       "fecha": "Wed, 30 Dec 2026 20:17:17 +0000",
-      "id": 31
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -417,20 +469,20 @@
       "destacada": false,
       "tema": "managua",
       "fecha": "Wed, 30 Dec 2026 20:01:19 +0100",
-      "id": 32
+      "id": 36
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.telesurtv.net",
-      "fuente_tipo": "internacional",
-      "titulo": "Expertos de la ONU condenan ataques militares ordenados por Trump contra Cuba",
-      "resumen": "Fueron contundentes al afirmar: «la posesión de armamento no equivale a un ataque armado ni habilita para intervenciones unilaterales de ninguna índole».",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Noticiero de Radio Martí 8:00 PM",
+      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
       "imagen_url": "",
-      "enlace_original": "https://www.telesurtv.net/expertos-onu-ataques-militares-trump-cuba/",
+      "enlace_original": "https://www.martinoticias.com/a/486892.html",
       "destacada": false,
-      "tema": "expertos",
-      "fecha": "Wed, 30 Dec 2026 19:47:35 +0000",
-      "id": 33
+      "tema": "noticiero",
+      "fecha": "Wed, 30 Dec 2026 20:00:00 -0500",
+      "id": 37
     },
     {
       "categoria": "economia",
@@ -443,20 +495,7 @@
       "destacada": false,
       "tema": "precio",
       "fecha": "Wed, 30 Dec 2026 19:43:50 +0100",
-      "id": 34
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "De Cuba, “Criterio compartido”: espacio que se construye entre todos",
-      "resumen": "Al evaluar los resultados del programa “Criterio compartido”, el primer secretario del Comité Central del Partido y presidente de la República de Cuba, Miguel Díaz-Canel Bermúdez, llamó la atención sobre la acogida que ha tenido en el pueblo como lo evidenciaron las 372 llamadas recibidas en solo 7 ",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/de-cuba-criterio-compartido-espacio-que-se-construye-entre-todos/",
-      "destacada": false,
-      "tema": "criterio",
-      "fecha": "Wed, 30 Dec 2026 19:38:11 +0000",
-      "id": 35
+      "id": 38
     },
     {
       "categoria": "transporte",
@@ -469,7 +508,7 @@
       "destacada": false,
       "tema": "transporte",
       "fecha": "Wed, 30 Dec 2026 19:16:13 +0100",
-      "id": 36
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -482,20 +521,7 @@
       "destacada": false,
       "tema": "policías",
       "fecha": "Wed, 30 Dec 2026 19:02:15 +0100",
-      "id": 37
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Hoy en la Mesa Redonda: Mayoritario rechazo en EEUU y el mundo a la agresión contra Cuba",
-      "resumen": "Especialistas del MINREX y periodistas analizarán este miércoles en la Mesa Redonda los elementos que explican el amplio rechazo internacional y en los propios Estados Unidos a la agresión militar estadounidense contra Cuba. The post Hoy en la Mesa Redonda: Mayoritario rechazo en EEUU y el mundo a l",
-      "imagen_url": "",
-      "enlace_original": "http://mesaredonda.cubadebate.cu/noticias/2026/12/30/hoy-en-la-mesa-redonda-mayoritario-rechazo-en-eeuu-y-el-mundo-a-la-agresion-contra-cuba/",
-      "destacada": false,
-      "tema": "redonda",
-      "fecha": "Wed, 30 Dec 2026 18:48:39 +0000",
-      "id": 38
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -508,12 +534,12 @@
       "destacada": false,
       "tema": "waltz",
       "fecha": "Wed, 30 Dec 2026 18:45:31 +0100",
-      "id": 39
+      "id": 41
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu/",
-      "fuente_tipo": "alternativa",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
       "titulo": "Venezolanos respaldan a Cuba frente a agresión de EEUU",
       "resumen": "Caracas, 30 dic (Prensa Latina) Movimientos sociales, parlamentarios y activistas de la solidaridad de Venezuela, junto a colaboradores y personal diplomático de Cuba expresaron hoy aquí el respaldo a la nación antillana frente a las agresiones de Estados Unidos. The post Venezolanos respaldan a Cub",
       "imagen_url": "",
@@ -521,7 +547,7 @@
       "destacada": false,
       "tema": "venezolanos",
       "fecha": "Wed, 30 Dec 2026 18:45:19 +0000",
-      "id": 40
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -534,38 +560,12 @@
       "destacada": false,
       "tema": "méxico",
       "fecha": "Wed, 30 Dec 2026 18:33:34 +0000",
-      "id": 41
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cerdo para fin de año en Cuba: 'Para nosotros eso es inasumible'",
-      "resumen": "Jacinta tiene cerdo porque se lo compraron sus hijas emigradas. Marlon comerá los pollos de su patio. Así llegan las familias cubanas a la cena de fin de año. #Alimentación #Precios #CarneDeCerdo",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1798651832_70482.html",
-      "destacada": false,
-      "tema": "cerdo",
-      "fecha": "Wed, 30 Dec 2026 18:30:32 +0100",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Voces sindicales y movimientos sociales rechazan intervención militar a Cuba",
-      "resumen": "Diversas centrales obreras internacionales y nacionales señalan que la acción de EE. UU. vulnera la soberanía cubana, el derecho internacional y la estabilidad regional",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/voces-sindicales-y-movimientos-sociales-rechazan-intervencion-militar-a-cuba/",
-      "destacada": false,
-      "tema": "voces",
-      "fecha": "Wed, 30 Dec 2026 18:23:16 +0000",
       "id": 43
     },
     {
       "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu/",
-      "fuente_tipo": "alternativa",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
       "titulo": "Organización internacional CIPOML expresa solidaridad con Cuba",
       "resumen": "Santo Domingo, 30 dic (Prensa Latina) La Conferencia Internacional de Partidos y Organizaciones Marxista-Leninistas (CIPOML) condenó hoy la reciente agresión militar de Estados Unidos contra Cuba y expresó su plena solidaridad con el pueblo de la nación caribeña. The post Organización internacional ",
       "imagen_url": "",
@@ -576,48 +576,9 @@
       "id": 44
     },
     {
-      "categoria": "transporte",
-      "fuente": "http://www.cubadebate.cu",
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Sheinbaum: \"México continuará enviando ayuda material a Cuba\"",
-      "resumen": "La presidenta Claudia Sheinbaum reafirmó que México continuará apoyando con ayuda a Cuba, en medio del bloqueo económico, comercial, financiero y energético impuesto por Estados Unidos. “Se ha estado apoyando y se va a seguir apoyando con ayuda humanitaria a la isla, al pueblo de Cuba. Se envían ins",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/30/sheinbaum-mexico-continuara-enviando-ayuda-material-a-cuba/",
-      "destacada": false,
-      "tema": "sheinbaum",
-      "fecha": "Wed, 30 Dec 2026 18:10:25 +0000",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Reafirma China respaldo a soberanía de Cuba y advierte sobre escalada",
-      "resumen": "La portavoz del Ministerio de Relaciones Exteriores de China, Mao Ning, advirtió que el abuso de la fuerza solo abre la caja de Pandora y reafirmó el apoyo de su país a la independencia y el desarrollo de Cuba. Mao Ning respondió así un día después de la reunión de emergencia del Consejo de Segurida",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/30/reafirma-china-respaldo-a-soberania-de-cuba-y-advierte-sobre-escalada/",
-      "destacada": false,
-      "tema": "reafirma",
-      "fecha": "Wed, 30 Dec 2026 18:00:08 +0000",
-      "id": 46
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba y Rusia realizan cancelación de sello postal en homenaje a Fidel",
-      "resumen": "Durante la cancelación se reconoció la extraordinaria personalidad del líder histórico de la Revolución cubana, la importancia del estudio de su pensamiento y obra por las nuevas generaciones, así como la trascendencia de sus virtudes, su valentía, su sentido de la justicia y su amor por la Patria L",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/cuba-y-rusia-realizan-cancelacion-de-sello-postal-en-homenaje-a-fidel/",
-      "destacada": false,
-      "tema": "rusia",
-      "fecha": "Wed, 30 Dec 2026 17:55:27 +0000",
-      "id": 47
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu/",
-      "fuente_tipo": "alternativa",
       "titulo": "Dirigente dominicana rechaza agresión de EEUU conta Cuba",
       "resumen": "Santo Domingo, 30 dic (Prensa Latina) La dirigente dominicana Isabel Tejada rechazó hoy la agresión militar de Estados Unidos contra Cuba y afirmó que la nación caribeña no representa una amenaza para ningún país, algo que, aseguró, Washington conoce perfectamente. The post Dirigente dominicana rech",
       "imagen_url": "",
@@ -625,7 +586,7 @@
       "destacada": false,
       "tema": "dirigente",
       "fecha": "Wed, 30 Dec 2026 17:55:23 +0000",
-      "id": 48
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -638,33 +599,7 @@
       "destacada": false,
       "tema": "alicante",
       "fecha": "Wed, 30 Dec 26 17:48:00 +0100",
-      "id": 49
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Colectivos laborales realizan actos de reafirmación revolucionaria en La Habana y repudian agresión de Estados Unidos contra Cuba",
-      "resumen": "En los colectivos laborales, hombres y mujeres han alzado sus voces para condenar el ataque realizado por aviones militares de los Estados Unidos, este 28 de diciembre La entrada Colectivos laborales realizan actos de reafirmación revolucionaria en La Habana y repudian agresión de Estados Unidos con",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/colectivos-laborales-realizan-actos-de-reafirmacion-revolucionaria-en-la-habana-y-repudian-agresion-de-estados-unidos-contra-cuba/",
-      "destacada": false,
-      "tema": "colectivos",
-      "fecha": "Wed, 30 Dec 2026 17:44:33 +0000",
-      "id": 50
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Un 2027 de mayor unidad porque la Patria se construye sumando",
-      "resumen": "El Primer Secretario del Comité Central del Partido y Presidente de la República, Miguel Díaz-Canel Bermúdez, ratificó la determinación del pueblo cubano de defender la soberanía y la independencia nacionales ante las agresiones de Estados Unidos, y destacó las numerosas expresiones de solidaridad i",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/30/un-2027-de-mayor-unidad-porque-la-patria-se-construye-sumando/",
-      "destacada": false,
-      "tema": "mayor",
-      "fecha": "Wed, 30 Dec 2026 17:38:19 +0000",
-      "id": 51
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -677,25 +612,12 @@
       "destacada": false,
       "tema": "valencia",
       "fecha": "Wed, 30 Dec 26 17:38:00 +0100",
-      "id": 52
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.diariodecuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Un Díaz-Canel sonriente desafía a Trump: 'No estamos dispuestos a que se nos tilde de cobardes'",
-      "resumen": "Díaz-Canel reaparece sonriente y desafía a Trump con la retórica de la resistencia: \"No vamos a plegarnos ni a rendirnos\". Evita hablar de las conversaciones con Washington y del papel de Raúl Castro.",
-      "imagen_url": "",
-      "enlace_original": "https://diariodecuba.com/cuba/1798648494_70506.html",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Wed, 30 Dec 2026 17:34:54 +0100",
-      "id": 53
+      "id": 47
     },
     {
       "categoria": "energia",
-      "fuente": "https://www.prensa-latina.cu/",
-      "fuente_tipo": "alternativa",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
       "titulo": "Etiopía y el mundo convocados a solidaridad con Cuba tras ataque EEUU",
       "resumen": "Addis Abeba, 30 dic (Prensa Latina) La Asociación de Amistad entre los Pueblos de Etiopía y Cuba hizo hoy un llamado urgente de solidaridad tras el ataque militar de Estados Unidos contra un astillero en el puerto de La Habana el lunes pasado. The post Etiopía y el mundo convocados a solidaridad con",
       "imagen_url": "",
@@ -703,20 +625,7 @@
       "destacada": false,
       "tema": "etiopía",
       "fecha": "Wed, 30 Dec 2026 17:25:26 +0000",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cineastas, productores y gestores culturales de 26 países han firmado por Cuba",
-      "resumen": "Más de mil cineastas, productores y gestores culturales de 26 países han firmado en apenas veinticuatro horas la Declaración de los Cineastas del mundo que circulan en el Festival de Cine de La Habana y Cubacine ICAIC. The post Cineastas, productores y gestores culturales de 26 países han firmado po",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/30/cineastas-productores-y-gestores-culturales-de-26-paises-han-firmado-por-cuba/",
-      "destacada": false,
-      "tema": "cineastas",
-      "fecha": "Wed, 30 Dec 2026 17:24:21 +0000",
-      "id": 55
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -729,46 +638,7 @@
       "destacada": false,
       "tema": "democracia",
       "fecha": "Wed, 30 Dec 26 17:24:00 +0100",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Condena la FEU agresión de Estados Unidos contra Cuba",
-      "resumen": "La Federación Estudiantil Universitaria, en una declaración hecha pública en La Habana, condenó la agresión militar perpetrada por Estados Unidos contra instalaciones militares del puerto capitalino, en la madrugada del 28 de diciembre La entrada Condena la FEU agresión de Estados Unidos contra Cuba",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/condena-la-feu-agresion-de-estados-unidos-contra-cuba/",
-      "destacada": false,
-      "tema": "condena",
-      "fecha": "Wed, 30 Dec 2026 17:23:34 +0000",
-      "id": 57
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El deporte mundial condena hostilidad de EE.UU.",
-      "resumen": "Las muestras de solidaridad con Cuba continúan desde el ámbito deportivo internacional, en el que reconocidas figuras cuestionan las acciones militares de Estados Unidos contra la isla",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/voces-del-deporte-mundial-condenan-hostilidad-de-ee-uu-contra-cuba/",
-      "destacada": false,
-      "tema": "deporte",
-      "fecha": "Wed, 30 Dec 2026 17:21:35 +0000",
-      "id": 58
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 5:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486886.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Wed, 30 Dec 2026 17:00:30 -0500",
-      "id": 59
+      "id": 49
     },
     {
       "categoria": "politica",
@@ -781,20 +651,7 @@
       "destacada": false,
       "tema": "partidos",
       "fecha": "Wed, 30 Dec 26 16:46:00 +0100",
-      "id": 60
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel: «Que este sea un año de más unidad, porque la patria se construye sumando»",
-      "resumen": "El mandatario destacó que la agresión estadounidense ha reforzado la unidad nacional y el sentimiento antiimperialista del pueblo cubano",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/diaz-canel-que-este-sea-un-ano-de-mas-unidad-porque-la-patria-se-construye-sumando/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Wed, 30 Dec 2026 16:45:04 +0000",
-      "id": 61
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -807,7 +664,7 @@
       "destacada": false,
       "tema": "washington",
       "fecha": "Wed, 30 Dec 26 16:38:00 +0100",
-      "id": 62
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -820,7 +677,7 @@
       "destacada": false,
       "tema": "quiere",
       "fecha": "Wed, 30 Dec 26 16:37:00 +0100",
-      "id": 63
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -833,7 +690,7 @@
       "destacada": false,
       "tema": "pesar",
       "fecha": "Wed, 30 Dec 26 16:36:00 +0100",
-      "id": 64
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -846,7 +703,7 @@
       "destacada": false,
       "tema": "agredida",
       "fecha": "Wed, 30 Dec 26 16:35:00 +0100",
-      "id": 65
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -859,7 +716,7 @@
       "destacada": false,
       "tema": "agresión",
       "fecha": "Wed, 30 Dec 26 16:34:00 +0100",
-      "id": 66
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -872,85 +729,7 @@
       "destacada": false,
       "tema": "tortilla",
       "fecha": "Wed, 30 Dec 26 16:33:00 +0100",
-      "id": 67
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Fiscal de Florida asegura que el estado está preparado para enjuiciar a Raúl Castro si es trasladado a EEUU",
-      "resumen": "La fiscalía del estado de Florida alista el caso contra el ex dictador cubano Raúl Castro, adelantándose a la posibilidad de que sea extraditado a Estados Unidos.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/fiscal-de-florida-asegura-que-el-estado-est%c3%a1-preparado-para-enjuiciar-a-ra%c3%bal-castro-si-es-trasladado-a-eeuu/488813.html",
-      "destacada": false,
-      "tema": "fiscal",
-      "fecha": "Wed, 30 Dec 2026 16:28:36 -0500",
-      "id": 68
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Papa León XIV llama al diálogo entre EE.UU. y Cuba para vencer la violencia",
-      "resumen": "El pontífice expresó su preocupación por la situación en la isla tras la ofensiva militar estadounidense y reclamó que el bienestar de la población cubana sea la prioridad en las decisiones de ambos gobiernos",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/papa-leon-xiv-llama-al-dialogo-entre-ee-uu-y-cuba-para-vencer-la-violencia/",
-      "destacada": false,
-      "tema": "llama",
-      "fecha": "Wed, 30 Dec 2026 16:21:36 +0000",
-      "id": 69
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubanos le rezan a la Virgen de la Caridad del Cobre en Miami por un cambio en Cuba",
-      "resumen": "Exiliados cubanos en la Ermita de la Caridad en Miami expresan su esperanza en un cambio político en la isla",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/cubanos-le-rezan-a-la-virgen-de-la-caridad-del-cobre-en-miami-por-un-cambio-en-cuba/488815.html",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Wed, 30 Dec 2026 16:14:39 -0500",
-      "id": 70
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Las Noticias Como Son",
-      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/486880.html",
-      "destacada": false,
-      "tema": "noticias",
-      "fecha": "Wed, 30 Dec 2026 16:05:30 -0500",
-      "id": 71
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "EEUU y Canadá abordan situación de Cuba",
-      "resumen": "Estados Unidos y Canadá abordaron la situación en Cuba en una llamada entre los cancilleres Marco Rubio y Anita Anand.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/eeuu-y-canad%c3%a1-abordan-situaci%c3%b3n-de-cuba/488814.html",
-      "destacada": false,
-      "tema": "canadá",
-      "fecha": "Wed, 30 Dec 2026 15:59:11 -0500",
-      "id": 72
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Liberan al rapero cubano Yasmani González y recibe advertencia policial",
-      "resumen": "El rapero cubano Yasmani González sale de la cárcel y denuncia amenazas de volver a prisión por sus publicaciones.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/liberan-al-rapero-cubano-yasmani-gonzalez-y-recibe-advertencia-policial/488812.html",
-      "destacada": false,
-      "tema": "liberan",
-      "fecha": "Wed, 30 Dec 2026 15:41:30 -0500",
-      "id": 73
+      "id": 56
     },
     {
       "categoria": "sociedad",
@@ -963,7 +742,7 @@
       "destacada": false,
       "tema": "voces",
       "fecha": "Wed, 30 Dec 2026 15:12:19 -0500",
-      "id": 74
+      "id": 57
     },
     {
       "categoria": "politica",
@@ -976,7 +755,7 @@
       "destacada": false,
       "tema": "problema",
       "fecha": "Wed, 30 Dec 2026 14:12:35 -0500",
-      "id": 75
+      "id": 58
     },
     {
       "categoria": "sociedad",
@@ -989,7 +768,7 @@
       "destacada": false,
       "tema": "pueblo",
       "fecha": "Wed, 30 Dec 2026 14:12:34 -0500",
-      "id": 76
+      "id": 59
     },
     {
       "categoria": "transporte",
@@ -1002,7 +781,7 @@
       "destacada": false,
       "tema": "méxico",
       "fecha": "Wed, 30 Dec 2026 14:12:23 -0500",
-      "id": 77
+      "id": 60
     },
     {
       "categoria": "sociedad",
@@ -1015,7 +794,7 @@
       "destacada": false,
       "tema": "mayor",
       "fecha": "Wed, 30 Dec 2026 12:12:31 -0500",
-      "id": 78
+      "id": 61
     },
     {
       "categoria": "sociedad",
@@ -1028,7 +807,7 @@
       "destacada": false,
       "tema": "intervención",
       "fecha": "Wed, 30 Dec 2026 11:20:50 GMT",
-      "id": 79
+      "id": 62
     },
     {
       "categoria": "sociedad",
@@ -1041,7 +820,7 @@
       "destacada": false,
       "tema": "osvaldo",
       "fecha": "Wed, 30 Dec 2026 09:29:02 +0000",
-      "id": 80
+      "id": 63
     },
     {
       "categoria": "politica",
@@ -1054,7 +833,7 @@
       "destacada": false,
       "tema": "sacaron",
       "fecha": "Wed, 30 Dec 2026 09:25:44 +0000",
-      "id": 81
+      "id": 64
     },
     {
       "categoria": "sociedad",
@@ -1067,59 +846,7 @@
       "destacada": false,
       "tema": "celebra",
       "fecha": "Wed, 30 Dec 2026 08:12:10 -0500",
-      "id": 82
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Intervención del Representante Permanente de Cuba ante Naciones Unidas, Embajador Ernesto Soberón",
-      "resumen": "Intervención del Representante Permanente de Cuba ante Naciones Unidas, Embajador Ernesto Soberón, en la 10314.ª reunión del Consejo de Seguridad de las Naciones Unidas: «Amenazas a la paz y la seguridad internacionales Señor Presidente, resulta inaceptable que Estados Unidos traiga a esta sede, una",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/intervencion-del-representante-permanente-de-cuba-ante-naciones-unidas-embajador-ernesto-soberon/",
-      "destacada": false,
-      "tema": "intervención",
-      "fecha": "Wed, 30 Dec 2026 02:55:20 +0000",
-      "id": 83
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Aduana General de la República repudia agresión militar de Estados Unidos contra Cuba",
-      "resumen": "Los aduaneros calificaron de inaceptable la impunidad del Gobierno norteamericano. Recordaron que Cuba es una nación de paz que ha sido agredida, constituyendo un acto de agresión injustificado y una flagrante violación del Derecho Internacional y de la convivencia pacífica entre Estados La entrada ",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/aduana-general-de-la-republica-repudia-agresion-militar-de-estados-unidos-contra-cuba/",
-      "destacada": false,
-      "tema": "aduana",
-      "fecha": "Wed, 30 Dec 2026 00:09:44 +0000",
-      "id": 84
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Haydee, con su obra al servicio de la Patria puso en alto el heroísmo y la dignidad de la mujer cubana",
-      "resumen": "Haydee Santamaría Cuadrado, heroína de la Sierra y el Moncada, con su obra al servicio de la Patria puso en alto el heroísmo y la dignidad de la mujer cubana La entrada Haydee, con su obra al servicio de la Patria puso en alto el heroísmo y la dignidad de la mujer cubana se publicó primero en Tribun",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/haydee-con-su-obra-al-servicio-de-la-patria-puso-en-alto-el-heroismo-y-la-dignidad-de-la-mujer-cubana/",
-      "destacada": false,
-      "tema": "haydee",
-      "fecha": "Wed, 30 Dec 2026 00:08:58 +0000",
-      "id": 85
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Pa’Cuba en Pabexpo sigue junto a la familia",
-      "resumen": "El festival no abre al público el 31 de diciembre y el día primero de enero comienza después del mediodía La entrada Pa&#8217;Cuba en Pabexpo sigue junto a la familia se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/pacuba-en-pabexpo-sigue-junto-a-la-familia/",
-      "destacada": false,
-      "tema": "pabexpo",
-      "fecha": "Wed, 30 Dec 2026 00:06:50 +0000",
-      "id": 86
+      "id": 65
     }
   ]
 }
