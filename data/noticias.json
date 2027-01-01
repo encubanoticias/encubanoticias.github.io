@@ -1,20 +1,345 @@
 {
   "fecha": "2027-01-01",
-  "hora": "17:50",
-  "total": 65,
+  "hora": "23:02",
+  "total": 62,
   "noticias": [
     {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las cinco exigencias de Donald Trump al régimen cubano ante la amenaza de un nuevo ataque militar",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349942-cinco-exigencias-donald-trump-al-regimen-cubano",
+      "destacada": true,
+      "tema": "cinco",
+      "fecha": "Fri, 01 Jan 2027 23:24:31 +0100",
+      "id": 1
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Casa Blanca difunde una encuesta de McLaughlin con un 57 % de apoyo a ataques aéreos limitados en Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199894-s27061-nid349940-casa-blanca-difunde-encuesta-mclaughlin-57-apoyo",
+      "destacada": true,
+      "tema": "blanca",
+      "fecha": "Fri, 01 Jan 2027 23:02:05 +0100",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. prepara una posible segunda ronda de ataques contra Cuba, revela The Wall Street Journal",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349939-eeuu-prepara-posible-segunda-ronda-ataques-contra",
+      "destacada": true,
+      "tema": "prepara",
+      "fecha": "Fri, 01 Jan 2027 22:55:13 +0100",
+      "id": 3
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Reafirma Aviación Civil Cubana seguridad operacional",
+      "resumen": "La Aviación Civil Cubana reafirmó este 31 de diciembre que la seguridad operacional constituye un principio fundamental e irrenunciable, según destacó la Corporación de la Aviación Cubana S.A.(CACSA) en la red social Facebook La entrada Reafirma Aviación Civil Cubana seguridad operacional se publicó",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/reafirma-aviacion-civil-cubana-seguridad-operacional/",
+      "destacada": true,
+      "tema": "reafirma",
+      "fecha": "Fri, 01 Jan 2027 22:52:17 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Fakes News contra Cuba publicados en las últimas 24 horas",
+      "resumen": "El Observatorio de Medios de Cubadebate identificó 17 casos de desinformación, contenidos manipulados y afirmaciones no demostradas durante las últimas 48 horas, entre el 30 de diciembre de 2026 y el 1 de enero de 2027. El balance incorpora nuevas falsedades y actualizaciones de casos detectados ant",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/fakes-news-contra-cuba-publicados-en-las-ultimas-24-horas/",
+      "destacada": true,
+      "tema": "fakes",
+      "fecha": "Fri, 01 Jan 2027 22:42:49 +0000",
+      "id": 5
+    },
+    {
       "categoria": "politica",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Ortega y Murillo felicitan a Raúl Castro y Díaz-Canel por el 1 de enero sin mencionar el ataque de EE.UU.",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209395-s27061-nid349936-ortega-murillo-felicitan-raul-castro-diaz-canel-1",
+      "destacada": false,
+      "tema": "ortega",
+      "fecha": "Fri, 01 Jan 2027 22:40:47 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Desmiente Cuba narrativa en torno a la agresión estadounidense",
+      "resumen": "Cuba no prepara armamento ofensivo para agredir o amenazar a nadie, así quedó claro hoy durante un recorrido de la prensa nacional e internacional por áreas de la Empresa Militar Industrial \"Granma\", enclavada en la comunidad habanera de Casablanca, y objetivo del ataque perpetrado por fuerzas estad",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/desmiente-cuba-narrativa-en-torno-a-la-agresion-estadounidense/",
+      "destacada": false,
+      "tema": "desmiente",
+      "fecha": "Fri, 01 Jan 2027 22:29:53 +0000",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
       "fuente": "https://www.prensa-latina.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Mayoría de chilenos rechaza agresión de EEUU a Cuba, revela encuesta",
-      "resumen": "Santiago de Chile, 1 ene (Prensa Latina) La mayoría de chilenos desaprueba la agresión del gobierno de Estados Unidos contra Cuba y la proporción sube entre las personas de sexo femenino y los jóvenes, según la encuesta Black and White publicada hoy aquí.",
+      "titulo": "Asume gobernadora de Cusco, Perú,  que rechaza ataque a Cuba",
+      "resumen": "Lima, 1 ene (Prensa Latina) La nueva gobernadora de la región peruana sur-andina de Cusco, Verónica Mendoza, quien en reciente declaración rechazó el ataque militar de Estados Unidos contra Cuba, asumió hoy el cargo en una ceremonia con música y ritual andinos.",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/mayoria-de-chilenos-rechaza-agresion-de-eeuu-a-cuba-revela-encuesta/",
-      "destacada": true,
-      "tema": "mayoría",
-      "fecha": "Fri, 01 Jan 2027 17:45:07 +0000",
-      "id": 1
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/asume-gobernadora-de-cusco-peru-que-rechaza-ataque-a-cuba/",
+      "destacada": false,
+      "tema": "asume",
+      "fecha": "Fri, 01 Jan 2027 22:25:13 +0000",
+      "id": 8
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El difícil oficio de seguir viviendo en Cuba",
+      "resumen": "En la casa de Cary conviven tres generaciones, al igual que en muchos hogares cubanos. Cada una tiene su propia visión de la vida, sueños y aspiraciones acorde con la realidad que les ha tocado vivir. Pero, a todas las une la fuerza que solo emana de capear mejor el temporal. A sus 78 años, Cary ha ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/el-dificil-oficio-de-seguir-viviendo/",
+      "destacada": false,
+      "tema": "difícil",
+      "fecha": "Fri, 01 Jan 2027 22:20:58 +0000",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Manuel Marrero: «Al pueblo cubano, defensor de la vida y la paz, ninguna amenaza le impedirá celebrar en familia»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349926-manuel-marrero-al-pueblo-cubano-defensor-vida-paz",
+      "destacada": false,
+      "tema": "manuel",
+      "fecha": "Fri, 01 Jan 2027 21:55:38 +0100",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Congresista de EE.UU. advierte que ataques a Cuba podrían seguir hasta que caiga el régimen",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209363-s27061-nid349925-congresista-eeuu-advierte-ataques-cuba-podrian",
+      "destacada": false,
+      "tema": "congresista",
+      "fecha": "Fri, 01 Jan 2027 21:48:48 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "La ciencia que marcó el camino de La Habana en 2026",
+      "resumen": "La capital fue escenario de avances científicos, nuevas herramientas para la innovación, resultados en salud y proyectos ambientales y agroalimentarios que muestran la diversidad de aportes de la ciencia al desarrollo del país La entrada La ciencia que marcó el camino de La Habana en 2026 se publicó",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/la-ciencia-que-marco-el-camino-de-la-habana-en-2026/",
+      "destacada": false,
+      "tema": "ciencia",
+      "fecha": "Fri, 01 Jan 2027 21:46:17 +0000",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Marco Rubio canta «Fireball» de Pitbull en la fiesta de fin de año de Trump en Mar-a-Lago, en plena crisis con Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349932-marco-rubio-canta-fireball-pitbull-fiesta-fin-ano",
+      "destacada": false,
+      "tema": "marco",
+      "fecha": "Fri, 01 Jan 2027 21:36:18 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Relatora especial de la ONU Francesca Albanese condenó ataque de EEUU a Cuba",
+      "resumen": "La relatora especial de la Organización de las Naciones Unidas (ONU) para los territorios ocupados de Palestina, Francesca Albanese, expresó su solidaridad con el pueblo de Cuba y condenó el ataque del gobierno de Estados Unidos a instalaciones de la Empresa Militar Industrial Granma, enclavada en l",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/relatora-especial-de-la-onu-francesca-albanese-condeno-ataque-de-ee-uu-a-cuba/",
+      "destacada": false,
+      "tema": "relatora",
+      "fecha": "Fri, 01 Jan 2027 21:36:07 +0000",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La FAA prorroga hasta el 3 de enero la restricción de vuelos de EE.UU. sobre el oriente de Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199894-s27061-nid349934-faa-prorroga-3-enero-restriccion-vuelos-eeuu-oriente",
+      "destacada": false,
+      "tema": "prorroga",
+      "fecha": "Fri, 01 Jan 2027 21:33:18 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Mensaje de la FMC a las mujeres cubanas",
+      "resumen": "Por Cuba, por la vida, por la paz Las mujeres cubanas despedimos 2026 en circunstancias especialment...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2027/01/127105-mensaje-de-la-fmc-a-las-mujeres-cubanas.jpg?t=1798835472",
+      "enlace_original": "https://www.cubainformacion.tv/genero/20270101/127105/127105-mensaje-de-la-fmc-a-las-mujeres-cubanas",
+      "destacada": false,
+      "tema": "mensaje",
+      "fecha": "Fri, 01 Jan 27 21:30:00 +0100",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Inauguran en Artemisa el parque solar 22 de colaboración china",
+      "resumen": "Dedicado al aniversario 68 del triunfo de la Revolución Cubana, este Primero de Enero en el municipio artemiseño de Candelaria quedó inaugurado el parque fotovoltaico Tabaco Rubio",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20270101/inauguran-en-artemisa-el-parque-solar-22-de-colaboracion-china/",
+      "destacada": false,
+      "tema": "inauguran",
+      "fecha": "Fri, 01 Jan 2027 21:15:09 +0000",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Por muchos más cumpleaños",
+      "resumen": "Este primero de enero del 2027 Cuba entera late de alegría por los 68 almanaques del triunfo de la Revolución cubana",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20270101/por-muchos-mas-cumpleanos/",
+      "destacada": false,
+      "tema": "muchos",
+      "fecha": "Fri, 01 Jan 2027 20:59:05 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El 1ro de enero de 1959 inmortalizado en carteles y portadas de revistas (+ Fotos)",
+      "resumen": "El triunfo de la Revolución cubana el primero de enero de 1959 inspiró una rica producción gráfica —carteles, portadas de revistas, caricaturas y fotografías— que celebró, visual y artísticamente, el acontecimiento revolucionario y su impacto en América Latina. The post El 1ro de enero de 1959 inmor",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/el-1ro-de-enero-de-1959-inmortalizado-en-carteles-y-portadas-de-revistas-fotos/",
+      "destacada": false,
+      "tema": "enero",
+      "fecha": "Fri, 01 Jan 2027 20:45:07 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Ataque a Cuba es una amenaza a la región, advierte poeta peruano",
+      "resumen": "Lima, 1 ene (Prensa Latina) El reciente ataque y las amenazas de Estados Unidos implican una amenaza a los demás países latinoamericanos, advirtió hoy el notable poeta y lingüista peruano, Marco Martos.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/ataque-a-cuba-es-una-amenaza-a-la-region-advierte-poeta-peruano/",
+      "destacada": false,
+      "tema": "ataque",
+      "fecha": "Fri, 01 Jan 2027 20:28:58 +0000",
+      "id": 20
+    },
+    {
+      "categoria": "politica",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Secretario de MeRA25 Izquierda Unida expresa su solidaridad con Cuba y su presidente",
+      "resumen": "El secretario de MeRA25 Izquierda Unida, Yanis Varoufakis, envió una carta al presidente de Cuba, Miguel Díaz-Canel, en la que expresa su inquebrantable solidaridad con él; pero, sobre todo, con el pueblo de la nación caribeña en nombre también de la organización que dirige. The post Secretario de M",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/secretario-de-mera25-izquierda-unida-expresa-su-solidaridad-con-cuba-y-su-presidente/",
+      "destacada": false,
+      "tema": "secretario",
+      "fecha": "Fri, 01 Jan 2027 19:40:23 +0000",
+      "id": 21
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Sabor y tradición: Helado de choco plátano, roscón de yuca y hamburguesa con vegetales",
+      "resumen": "Silvia Mayra comparte una reflexión sobre la historia de la cocina cubana, las dificultades de abastecimiento y el valor de conservar las tradiciones culinarias. En esta edición propone tres recetas para aprovechar ingredientes disponibles: hamburguesa con vegetales, roscón de yuca y helado de choco",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/sabor-y-tradicion-helado-de-choco-platano-roscon-de-yuca-y-hamburguesa-con-vegetales/",
+      "destacada": false,
+      "tema": "sabor",
+      "fecha": "Fri, 01 Jan 2027 19:11:38 +0000",
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba muestra a la prensa internacional daños del ataque estadounidense y el tipo de drones fabricados en la Isla, sin capacidad ni carácter ofensivos",
+      "resumen": "El capitán de flotilla Lázaro Hernández informó que la empresa desarrollaba entre 20 y 30 drones aér...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2027/01/127103-cuba-muestra-a-la-prensa-internacional-danos-del-ataque-estadounidense-y-el-tipo-de-drones-fabricados-en-la-isla-sin-capacidad-ni-caracter-ofensivos.jpg?t=1798826748",
+      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20270101/127103/127103-cuba-muestra-a-la-prensa-internacional-danos-del-ataque-estadounidense-y-el-tipo-de-drones-fabricados-en-la-isla-sin-capacidad-ni-caracter-ofensivos",
+      "destacada": false,
+      "tema": "muestra",
+      "fecha": "Fri, 01 Jan 27 19:01:00 +0100",
+      "id": 23
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.14ymedio.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El régimen cubano admite que fabricaba drones en la instalación que presentó como una fábrica de sartenes",
+      "resumen": "Tras varios días de insistir en las producciones civiles del complejo industrial Granma, las autoridades reconocen sus actividades militares",
+      "imagen_url": "https://static.14ymedio.com/clip/c9cde1d2-7e92-416a-90f2-ee3d3436c88b_source-aspect-ratio_default_0.jpg",
+      "enlace_original": "https://www.14ymedio.com/cuba/cuba-admite-fabricacion-drones-instalacion-bombardeada-ee-uu_1_1135204.html",
+      "destacada": false,
+      "tema": "régimen",
+      "fecha": "Fri, 01 Jan 2027 18:56:06 +0000",
+      "id": 24
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Bienvenida mundial al 2027 con fuegos artificiales y luces (+Fotos)",
+      "resumen": "Con una mezcla de fuegos artificiales, luces, música y tradiciones, según la región del Planeta, el mundo le dio la bienvenida al 2027. The post Bienvenida mundial al 2027 con fuegos artificiales y luces (+Fotos) first appeared on Cubadebate.",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/bienvenida-mundial-al-2027-con-fuegos-artificiales-y-luces-fotos/",
+      "destacada": false,
+      "tema": "bienvenida",
+      "fecha": "Fri, 01 Jan 2027 18:21:38 +0000",
+      "id": 25
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Dan a conocer la Letra del año 2027",
+      "resumen": "Un grupo de sacerdotes cubanos de la religión Yoruba dio a conocer en la madrugada de este primero de enero la Letra del año, algunos consejos para enfrentar el nuevo período que comienza. La ceremonia, donde se reúnen practicantes consagrados de gran experiencia consagrados al culto de Ifá es una d",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/dan-a-conocer-la-letra-del-ano-2027/",
+      "destacada": false,
+      "tema": "conocer",
+      "fecha": "Fri, 01 Jan 2027 18:07:54 +0000",
+      "id": 26
     },
     {
       "categoria": "sociedad",
@@ -24,75 +349,23 @@
       "resumen": "El régimen cubano recibe 2027 en alarma de combate, con las calles militarizadas y un discurso de continuidad que choca con el temor a un estallido social y a otro ataque de EEUU.",
       "imagen_url": "",
       "enlace_original": "https://diariodecuba.com/cuba/1798821862_70543.html",
-      "destacada": true,
+      "destacada": false,
       "tema": "régimen",
       "fecha": "Fri, 01 Jan 2027 17:44:22 +0100",
-      "id": 2
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Constata prensa internacional en Cuba daños de ataque estadounidense",
-      "resumen": "La Habana, 1 ene (Prensa Latina) Representantes de la prensa internacional acreditada en Cuba constataron hoy aquí los daños ocasionados por el ataque realizado por Estados Unidos contra una instalación del Sistema Empresarial de las Fuerzas Armadas Revolucionarias (FAR).",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/constata-prensa-internacional-en-cuba-danos-de-ataque-estadounidense/",
-      "destacada": true,
-      "tema": "constata",
-      "fecha": "Fri, 01 Jan 2027 17:39:03 +0000",
-      "id": 3
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba pidió drones con más urgencia tras la captura de Maduro, según la inteligencia de EE.UU.",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349909-cuba-pidio-drones-urgencia-tras-captura-maduro-segun",
-      "destacada": true,
-      "tema": "pidió",
-      "fecha": "Fri, 01 Jan 2027 17:32:00 +0100",
-      "id": 4
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Rubén Blades cuestiona el ataque de EE.UU. a Cuba, pero aclara que no defiende a la dictadura",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209363-s27061-nid349902-ruben-blades-cuestiona-ataque-eeuu-cuba-aclara",
-      "destacada": true,
-      "tema": "rubén",
-      "fecha": "Fri, 01 Jan 2027 17:26:14 +0100",
-      "id": 5
+      "id": 27
     },
     {
       "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "EE.UU: Protestan en concurrida avenida de Palm Bay, en Florida, contra agresión a Cuba (+Fotos)",
-      "resumen": "Uno de los cruces más transitados de Palm Bay, en el estado de La Florida, fue el escenario propicio para que decenas de manifestantes protagonizaran una manifestación de condena contra la agresión del gobierno de Estados Unidos a Cuba. The post EE.UU: Protestan en concurrida avenida de Palm Bay, en",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/ee-uu-protestan-en-concurrida-avenida-de-palm-bay-en-florida-contra-agresion-a-cuba-fotos/",
-      "destacada": false,
-      "tema": "protestan",
-      "fecha": "Fri, 01 Jan 2027 17:23:21 +0000",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "El régimen cubano muestra drones a la prensa y asegura que EE.UU. no los destruyó todos",
-      "resumen": "",
+      "titulo": "Trump defiende su estrategia militar en Cuba, Venezuela e Irán en un mensaje de fin de año",
+      "resumen": "El presidente Donald Trump señaló que ningún militar estadounidense murió en las operaciones en Cuba y Venezuela durante 2026, al compartir una gráfica que compara las cifras de fallecidos en acciones militares recientes con las de guerras anteriores.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349907-regimen-cubano-muestra-drones-prensa-asegura-eeuu",
+      "enlace_original": "https://www.martinoticias.com/a/trump-destaca-que-ning%c3%ban-militar-estadounidense-muri%c3%b3-en-las-operaciones-en-cuba-y-venezuela/488950.html",
       "destacada": false,
-      "tema": "régimen",
-      "fecha": "Fri, 01 Jan 2027 17:22:05 +0100",
-      "id": 7
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 17:31:57 -0500",
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -105,33 +378,7 @@
       "destacada": false,
       "tema": "cierra",
       "fecha": "Fri, 01 Jan 2027 17:15:25 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba: el golpe que sacudió La Habana",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u209407-e192519-s27068-nid349906-cuba-golpe-sacudio-habana",
-      "destacada": false,
-      "tema": "golpe",
-      "fecha": "Fri, 01 Jan 2027 17:13:43 +0100",
-      "id": 9
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Celebran en Bangladesh fecha nacional de Cuba",
-      "resumen": "Dacca, 1 ene (Prensa Latina) Con motivo del 68 aniversario del triunfo de la Revolución Cubana, el grupo Bangladesh Global Farmy for the Study of Cuba y el diario Folk International organizaron un acto conmemorativo en la sede del Consulado de Cuba aquí.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/celebran-en-bangladesh-fecha-nacional-de-cuba/",
-      "destacada": false,
-      "tema": "celebran",
-      "fecha": "Fri, 01 Jan 2027 17:13:00 +0000",
-      "id": 10
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -144,72 +391,33 @@
       "destacada": false,
       "tema": "comienza",
       "fecha": "Fri, 01 Jan 2027 17:10:24 +0000",
-      "id": 11
+      "id": 30
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.tribuna.cu/",
       "fuente_tipo": "alternativa",
-      "titulo": "«No queda otra forma»: Hijo de Huber Matos advierte qué pasará si el régimen cubano no cede",
-      "resumen": "",
+      "titulo": "Crece el rechazo en Estados Unidos al ataque contra Cuba: congresistas exigen pruebas y acciones para frenar a Trump",
+      "resumen": "Senadores, representantes, autoridades locales y organizaciones de la sociedad civil estadounidense continúan cuestionando las justificaciones de la administración de Donald Trump para atacar militarmente a Cuba, mientras aumenta la presión para impedir nuevas acciones militares contra el archipiéla",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199370-s27061-nid349903-queda-otra-forma-hijo-huber-matos-advierte-pasara",
+      "enlace_original": "https://www.tribuna.cu/crece-el-rechazo-en-estados-unidos-al-ataque-contra-cuba-congresistas-exigen-pruebas-y-acciones-para-frenar-a-trump/",
       "destacada": false,
-      "tema": "queda",
-      "fecha": "Fri, 01 Jan 2027 17:04:24 +0100",
-      "id": 12
+      "tema": "crece",
+      "fecha": "Fri, 01 Jan 2027 17:01:39 +0000",
+      "id": 31
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Territorios británicos del Caribe piden a Londres reforzar la presencia naval tras el ataque de EE.UU. a Cuba",
-      "resumen": "",
+      "titulo": "Noticiero de Radio Martí 5:00 PM",
+      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209363-s27061-nid349901-territorios-britanicos-caribe-piden-londres-reforzar",
+      "enlace_original": "https://www.martinoticias.com/a/488067.html",
       "destacada": false,
-      "tema": "territorios",
-      "fecha": "Fri, 01 Jan 2027 17:04:13 +0100",
-      "id": 13
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Presidente Lukashenko felicita al pueblo de Cuba y reafirma su respaldo a la nación caribeña",
-      "resumen": "El presidente de Bielorrusia, Alexánder Lukashenko, envió un mensaje de felicitación al pueblo de Cuba con motivo del 68 aniversario del triunfo de la Revolución, a la cual reiteró su firme respaldo en medio de la agresión de Estados Unidos. The post Presidente Lukashenko felicita al pueblo de Cuba ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/presidente-lukashenko-felicita-al-pueblo-de-cuba-y-reafirma-su-respaldo-a-la-nacion-caribena/",
-      "destacada": false,
-      "tema": "presidente",
-      "fecha": "Fri, 01 Jan 2027 16:48:16 +0000",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El 62 % de los encuestados en Chile rechaza el ataque de EE.UU. a Cuba y 73 % considera probables nuevas acciones militares en la región",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209363-s27061-nid349900-62-encuestados-chile-rechaza-ataque-eeuu-cuba-73",
-      "destacada": false,
-      "tema": "encuestados",
-      "fecha": "Fri, 01 Jan 2027 16:42:17 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://actualidad.rt.com",
-      "fuente_tipo": "internacional",
-      "titulo": "RT logra acceder al LUGAR EXACTO del bombardeo estadounidense en La Habana",
-      "resumen": "Las pruebas recogidas sobre el terreno refutan la versión oficial de la Administración Trump sobre la supuesta presencia de drones ofensivos en las instalaciones.",
-      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2027.01/thumbnail/6b37d663e9ff713e653b9e3b.png",
-      "enlace_original": "https://actualidad-rt.com/actualidad/645778-rt-logra-acceder-lugar-exacto?utm_source=rss&utm_medium=rss&utm_campaign=all",
-      "destacada": false,
-      "tema": "logra",
-      "fecha": "Fri, 01 Jan 2027 16:38:19 +0000",
-      "id": 16
+      "tema": "noticiero",
+      "fecha": "Fri, 01 Jan 2027 17:00:30 -0500",
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -222,33 +430,46 @@
       "destacada": false,
       "tema": "recibió",
       "fecha": "Fri, 01 Jan 2027 16:33:13 +0000",
-      "id": 17
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Piden al Gobierno de Jamaica que impida el uso de sus puertos y aeropuertos para atacar a Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349894-piden-al-gobierno-jamaica-impida-uso-sus-puertos",
-      "destacada": false,
-      "tema": "piden",
-      "fecha": "Fri, 01 Jan 2027 15:52:41 +0100",
-      "id": 18
+      "id": 33
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Tras el ataque a Cuba, Adam Smith afirma que la única forma de frenar a Trump es apartarlo de la presidencia",
-      "resumen": "",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "En 2026 la asfixia de un pueblo se convirtió en política",
+      "resumen": "El bloqueo, este 2026 recrudecido hasta niveles nunca vistos con aranceles&nbsp;y sanciones secundarias, constituye un genocidio lento y silencioso en pleno siglo XXI",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199370-s27061-nid349898-tras-ataque-cuba-adam-smith-afirma-unica-forma",
+      "enlace_original": "http://www.granma.cu/cuba/2027-01-01/ano-2026-cuando-la-asfixia-de-un-pueblo-se-convirtio-en-politica-01-01-2027-16-01-29",
       "destacada": false,
-      "tema": "ataque",
-      "fecha": "Fri, 01 Jan 2027 15:45:02 +0100",
-      "id": 19
+      "tema": "asfixia",
+      "fecha": "Fri, 01 Jan 2027 16:01:29 -0500",
+      "id": 34
+    },
+    {
+      "categoria": "energia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las Noticias Como Son",
+      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/488053.html",
+      "destacada": false,
+      "tema": "noticias",
+      "fecha": "Fri, 01 Jan 2027 16:00:30 -0500",
+      "id": 35
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la Revolución",
+      "resumen": "El General de Ejército expresó su convicción de que un mejor 2027 es posible La entrada Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la Revolución se publicó primero en Tribuna de La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/raul-castro-felicita-al-heroico-pueblo-cuba-por-aniversario-68-de-la-revolucion/",
+      "destacada": false,
+      "tema": "castro",
+      "fecha": "Fri, 01 Jan 2027 15:50:01 +0000",
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -261,7 +482,7 @@
       "destacada": false,
       "tema": "letra",
       "fecha": "Fri, 01 Jan 2027 15:15:23 +0100",
-      "id": 20
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -274,7 +495,7 @@
       "destacada": false,
       "tema": "alertas",
       "fecha": "Fri, 01 Jan 2027 14:32:08 +0000",
-      "id": 21
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -287,7 +508,7 @@
       "destacada": false,
       "tema": "erasoen",
       "fecha": "Fri, 01 Jan 27 14:00:00 +0100",
-      "id": 22
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -300,7 +521,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Fri, 01 Jan 2027 13:57:53 +0100",
-      "id": 23
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -313,7 +534,7 @@
       "destacada": false,
       "tema": "peligro",
       "fecha": "Fri, 01 Jan 27 13:48:00 +0100",
-      "id": 24
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -326,7 +547,7 @@
       "destacada": false,
       "tema": "tenemos",
       "fecha": "Fri, 01 Jan 27 13:47:00 +0100",
-      "id": 25
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -339,7 +560,7 @@
       "destacada": false,
       "tema": "interrupción",
       "fecha": "Fri, 01 Jan 27 13:46:00 +0100",
-      "id": 26
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -352,7 +573,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 27 13:39:00 +0100",
-      "id": 27
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -365,7 +586,7 @@
       "destacada": false,
       "tema": "recientes",
       "fecha": "Fri, 01 Jan 27 13:33:00 +0100",
-      "id": 28
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -378,7 +599,7 @@
       "destacada": false,
       "tema": "archivo",
       "fecha": "Fri, 01 Jan 2027 13:28:25 +0000",
-      "id": 29
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -391,7 +612,7 @@
       "destacada": false,
       "tema": "cierres",
       "fecha": "Fri, 01 Jan 2027 13:27:18 +0100",
-      "id": 30
+      "id": 47
     },
     {
       "categoria": "politica",
@@ -404,7 +625,7 @@
       "destacada": false,
       "tema": "amenazas",
       "fecha": "Fri, 01 Jan 27 13:18:00 +0100",
-      "id": 31
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -417,7 +638,7 @@
       "destacada": false,
       "tema": "conmemora",
       "fecha": "Fri, 01 Jan 27 13:14:00 +0100",
-      "id": 32
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -430,20 +651,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 2027 13:13:02 +0000",
-      "id": 33
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Dan a conocer la Letra del Año 2027",
-      "resumen": "Un grupo de sacerdotes cubanos de la religión Yoruba dio a conocer en la madrugada de este primero de enero la Letra del Año, algunos consejos para enfrentar el nuevo período que comienza. A continuación, Cubadebate reproduce la Letra del año 2027. The post Dan a conocer la Letra del Año 2027 first ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/dan-a-conocer-la-letra-del-ano-2027/",
-      "destacada": false,
-      "tema": "conocer",
-      "fecha": "Fri, 01 Jan 2027 13:07:54 +0000",
-      "id": 34
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -456,46 +664,7 @@
       "destacada": false,
       "tema": "exitoso",
       "fecha": "Fri, 01 Jan 2027 13:00:10 +0100",
-      "id": 35
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "El ABC cuenta que en el astillero que bombardeó Trump en La Habana se fabricaban cocinas de carbón, de serrín y de leña",
-      "resumen": "Agresión imperialista El diario describe una planta «llena de cocinas volcadas y chamuscadas» en las...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2027/01/127092-el-abc-cuenta-que-en-el-astillero-que-bombardeo-trump-en-la-habana-se-fabricaban-cocinas-de-carbon-de-serrin-y-de-lena.jpg?t=1798804719",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20270101/127092/127092-el-abc-cuenta-que-en-el-astillero-que-bombardeo-trump-en-la-habana-se-fabricaban-cocinas-de-carbon-de-serrin-y-de-lena",
-      "destacada": false,
-      "tema": "cuenta",
-      "fecha": "Fri, 01 Jan 27 12:53:00 +0100",
-      "id": 36
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "“Una y mil veces” la solidaridad y el arte, esos poderosos “drones” cubanos",
-      "resumen": "Hay momentos en que las cosas comienzan a mezclársele a una en la cabeza. Por ejemplo, mientras escu...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2027/01/127091-una-y-mil-veces-la-solidaridad-y-el-arte-esos-poderosos-drones-cubanos.jpg?t=1798804396",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20270101/127091/127091-una-y-mil-veces-la-solidaridad-y-el-arte-esos-poderosos-drones-cubanos",
-      "destacada": false,
-      "tema": "veces",
-      "fecha": "Fri, 01 Jan 27 12:52:00 +0100",
-      "id": 37
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Qué trae la prensa cubana, viernes 1 de enero de 2027",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/que-trae-la-prensa-cubana-viernes-1-de-enero-de-2027/",
-      "destacada": false,
-      "tema": "prensa",
-      "fecha": "Fri, 01 Jan 2027 12:30:00 +0000",
-      "id": 38
+      "id": 51
     },
     {
       "categoria": "transporte",
@@ -508,20 +677,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Fri, 01 Jan 2027 12:23:47 +0100",
-      "id": 39
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 12:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488041.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Fri, 01 Jan 2027 12:00:00 -0500",
-      "id": 40
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -534,33 +690,7 @@
       "destacada": false,
       "tema": "merece",
       "fecha": "Fri, 01 Jan 2027 12:00:00 GMT",
-      "id": 41
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Mandatarios latinoamericanos llaman a la unidad y crecimiento en el 2027",
-      "resumen": "Los mandatarios latinoamericanos recibieron 2027 con llamados a la unidad, estabilidad y desarrollo. En Venezuela, Delcy Rodríguez destacó la recuperación económica, pero omitió mencionar a Nicolás Maduro y el ataque estadounidense contra una instalación militar en La bahía de La Habana",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/mandatarios-latinoamericanos-llaman-a-la-unidad-y-crecimiento-en-el-2027/488943.html",
-      "destacada": false,
-      "tema": "mandatarios",
-      "fecha": "Fri, 01 Jan 2027 11:54:40 -0500",
-      "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Barrio adentro",
-      "resumen": "La realidad de Cuba a través del testimonio de residentes dentro de la isla, quienes actualizarán el panorama interno de la mano de su conductora, la activista y escritora cubana Janisset Rivero.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488039.html",
-      "destacada": false,
-      "tema": "barrio",
-      "fecha": "Fri, 01 Jan 2027 11:30:00 -0500",
-      "id": 43
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -573,20 +703,7 @@
       "destacada": false,
       "tema": "muerte",
       "fecha": "Fri, 01 Jan 2027 11:23:51 +0000",
-      "id": 44
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.14ymedio.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Los yorubas oficialistas auguran prosperidad económica y los independientes, el vencimiento de los enemigos",
-      "resumen": "Shangó y Oggún, dos divinidades guerreras del panteón afrocubano, regirán las respectivas Letras del Año en medio de la confrontación con Estados Unidos",
-      "imagen_url": "https://static.14ymedio.com/clip/76e1c57f-09d2-431b-8b09-3ead070630f0_source-aspect-ratio_default_0.jpg",
-      "enlace_original": "https://www.14ymedio.com/cuba/yorubas-oficialistas-auguran-prosperidad-economica_1_1135191.html",
-      "destacada": false,
-      "tema": "yorubas",
-      "fecha": "Fri, 01 Jan 2027 11:12:11 +0000",
-      "id": 45
+      "id": 54
     },
     {
       "categoria": "economia",
@@ -599,20 +716,7 @@
       "destacada": false,
       "tema": "acuerdas",
       "fecha": "Fri, 01 Jan 2027 11:01:24 +0100",
-      "id": 46
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Preso político llama a la unidad y expresa su esperanza de una Cuba libre",
-      "resumen": "Bello Domínguez, quien cumple una condena de 15 años de prisión por su participación en las protestas antigubernamentales del 11 de julio de 2021, abogó por la excarcelación de los presos políticos y el respeto de los derechos fundamentales de todos los cubanos.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/preso-pol%c3%adtico-llama-a-la-unidad-y-expresa-su-esperanza-de-una-cuba-libre/488941.html",
-      "destacada": false,
-      "tema": "preso",
-      "fecha": "Fri, 01 Jan 2027 10:51:30 -0500",
-      "id": 47
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -625,7 +729,7 @@
       "destacada": false,
       "tema": "castro",
       "fecha": "Fri, 01 Jan 2027 10:49:41 +0000",
-      "id": 48
+      "id": 56
     },
     {
       "categoria": "sociedad",
@@ -638,7 +742,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 2027 10:29:00 +0100",
-      "id": 49
+      "id": 57
     },
     {
       "categoria": "politica",
@@ -651,7 +755,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 2027 10:01:41 -0500",
-      "id": 50
+      "id": 58
     },
     {
       "categoria": "sociedad",
@@ -664,20 +768,7 @@
       "destacada": false,
       "tema": "soberana",
       "fecha": "Fri, 01 Jan 2027 10:01:25 -0500",
-      "id": 51
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "El futuro es ya",
-      "resumen": "Un espacio donde analistas, expertos y activistas examinan y debaten las últimas noticias y acontecimientos que marcan la realidad cubana.”",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488037.html",
-      "destacada": false,
-      "tema": "futuro",
-      "fecha": "Fri, 01 Jan 2027 10:00:00 -0500",
-      "id": 52
+      "id": 59
     },
     {
       "categoria": "sociedad",
@@ -690,72 +781,7 @@
       "destacada": false,
       "tema": "santa",
       "fecha": "Fri, 01 Jan 2027 09:01:18 -0500",
-      "id": 53
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Trump sobre Cuba: \"Todas las opciones están abiertas\"",
-      "resumen": "Donald Trump aseguró que mantiene “todas las opciones abiertas” sobre Cuba, pocos días después del ataque estadounidense contra instalaciones militares en La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/trump-sobre-cuba-todas-las-opciones-est%c3%a1n-abiertas/488937.html",
-      "destacada": false,
-      "tema": "trump",
-      "fecha": "Fri, 01 Jan 2027 08:56:04 -0500",
-      "id": 54
-    },
-    {
-      "categoria": "economia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Martinoticias AM",
-      "resumen": "Revista informativa con los últimos acontecimientos ocurridos en Cuba y el mundo. Con entrevistas y temas de actualidad relacionados a la política, la economía y de interés general.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488036.html",
-      "destacada": false,
-      "tema": "martinoticias",
-      "fecha": "Fri, 01 Jan 2027 08:00:00 -0500",
-      "id": 55
-    },
-    {
-      "categoria": "energia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El difícil oficio de seguir viviendo",
-      "resumen": "En la casa de Cary conviven tres generaciones, al igual que en muchos hogares cubanos. Cada una tiene su propia visión de la vida, sueños y aspiraciones acorde con la realidad que les ha tocado vivir. Pero, a todas las une la fuerza que solo emana de capear mejor el temporal. The post El difícil ofi",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/el-dificil-oficio-de-seguir-viviendo/",
-      "destacada": false,
-      "tema": "difícil",
-      "fecha": "Fri, 01 Jan 2027 04:31:58 +0000",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Crece el rechazo en Estados Unidos al ataque contra Cuba: congresistas exigen pruebas y acciones para frenar a Trump",
-      "resumen": "Senadores, representantes, autoridades locales y organizaciones de la sociedad civil estadounidense continúan cuestionando las justificaciones de la administración de Donald Trump para atacar militarmente a Cuba, mientras aumenta la presión para impedir nuevas acciones militares contra el archipiéla",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/crece-el-rechazo-en-estados-unidos-al-ataque-contra-cuba-congresistas-exigen-pruebas-y-acciones-para-frenar-a-trump/",
-      "destacada": false,
-      "tema": "crece",
-      "fecha": "Fri, 01 Jan 2027 04:18:01 +0000",
-      "id": 57
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la Revolución",
-      "resumen": "El General de Ejército, Raúl Castro Ruz, líder al frente de la Revolución, envió hoy un mensaje de felicitación al heroico pueblo de Cuba con motivo del aniversario 68 del triunfo revolucionario y la llegada del nuevo año. The post Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/31/raul-castro-felicita-al-heroico-pueblo-cuba-por-aniversario-68-de-la-revolucion/",
-      "destacada": false,
-      "tema": "castro",
-      "fecha": "Fri, 01 Jan 2027 01:37:40 +0000",
-      "id": 58
+      "id": 60
     },
     {
       "categoria": "sociedad",
@@ -768,7 +794,7 @@
       "destacada": false,
       "tema": "mejor",
       "fecha": "Fri, 01 Jan 2027 01:36:32 +0000",
-      "id": 59
+      "id": 61
     },
     {
       "categoria": "sociedad",
@@ -781,72 +807,7 @@
       "destacada": false,
       "tema": "declaración",
       "fecha": "Fri, 01 Jan 2027 01:07:23 +0000",
-      "id": 60
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel: “Ni las amenazas ni los peligros han terminado, pero estamos en mejores condiciones para enfrentar el futuro” (+ Video)",
-      "resumen": "A mis queridos compatriotas: Ante todo, gracias. Gracias por la ejemplar resistencia al castigo colectivo que se ha impuesto a todo el pueblo cubano en este año que termina y por la inspiradora alegría que han sostenido en sus horas más oscuras. Sí, 2026 fue un año duro, doloroso, amargo y tremendam",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/diaz-canel-ni-las-amenazas-ni-los-peligros-han-terminado-pero-estamos-en-mejores-condiciones-para-enfrentar-el-futuro-video/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Thu, 31 Dec 2026 22:15:13 +0000",
-      "id": 61
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "La Habana cultural, un año para recordar",
-      "resumen": "Festivales, bienales, aniversarios y homenajes marcaron la agenda cultural de la capital durante 2026, un año en el que la creación artística también dialogó con la memoria histórica y la vida de sus comunidades La entrada La Habana cultural, un año para recordar se publicó primero en Tribuna de La ",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/la-habana-cultural-un-ano-para-recordar/",
-      "destacada": false,
-      "tema": "habana",
-      "fecha": "Thu, 31 Dec 2026 19:39:16 +0000",
       "id": 62
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Dirección General de Salud de La Habana visita Hospital Universitario General Calixto García",
-      "resumen": "Este recorrido reafirma la importancia del acompañamiento permanente, la supervisión de los servicios asistenciales y el compromiso de los equipos de Salud con una atención oportuna, humana y de calidad, también durante las jornadas festivas y de fin de año La entrada Dirección General de Salud de L",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/direccion-general-de-salud-de-la-habana-visita-hospital-universitario-general-calixto-garcia/",
-      "destacada": false,
-      "tema": "dirección",
-      "fecha": "Thu, 31 Dec 2026 19:26:46 +0000",
-      "id": 63
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel dedica mensaje de fin de año al pueblo cubano",
-      "resumen": "El mandatario destacó la capacidad de respuesta de la población ante el recrudecimiento del bloqueo y las tensiones con Estados Unidos, y transmitió sus deseos de un feliz 2027 La entrada Díaz-Canel dedica mensaje de fin de año al pueblo cubano se publicó primero en Tribuna de La Habana.",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/diaz-canel-dedica-mensaje-de-fin-de-ano-al-pueblo-cubano/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Thu, 31 Dec 2026 18:33:51 +0000",
-      "id": 64
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "La paz, para empezar",
-      "resumen": "La familia cubana ha tenido un año difícil. Lo ha tenido en la mesa, en los hospitales, en las casas donde varias generaciones comparten lo poco y en aquellas desde las cuales los hijos se marcharon buscando una vida mejor. Y ahora también tiene motivos para temer por algo tan elemental como seguir ",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/31/la-paz-para-empezar/",
-      "destacada": false,
-      "tema": "empezar",
-      "fecha": "Thu, 31 Dec 2026 18:02:19 +0000",
-      "id": 65
     }
   ]
 }
