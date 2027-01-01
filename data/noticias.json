@@ -1,124 +1,254 @@
 {
   "fecha": "2027-01-01",
-  "hora": "01:02",
-  "total": 57,
+  "hora": "09:03",
+  "total": 60,
   "noticias": [
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Trump desempolva una ley de la Guerra Fría para investigar los vínculos con el régimen cubano",
+      "titulo": "Letra del Año 2027 para Cuba",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349852-trump-desempolva-ley-guerra-fria-investigar-vinculos",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349867-letra-ano-2027-cuba",
       "destacada": true,
-      "tema": "trump",
-      "fecha": "Fri, 01 Jan 2027 01:13:03 +0100",
+      "tema": "letra",
+      "fecha": "Fri, 01 Jan 2027 09:31:48 +0100",
       "id": 1
     },
     {
-      "categoria": "transporte",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Florida estrena nuevas leyes este 1 de enero: Lo que deben saber los cubanos que viven en el estado",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349560-florida-estrena-nuevas-leyes-este-1-enero-deben",
+      "categoria": "salud",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "\"Plena solidaridad\": Lukashenko declara el apoyo inquebrantable a Cuba",
+      "resumen": "El presidente bielorruso felicitó al pueblo de la hermana Cuba con motivo del 68.º aniversario del triunfo de la Revolución y deseó \"excelente salud y mucho ánimo\" a Miguel Díaz-Canel.",
+      "imagen_url": "https://mf.b37mrtl.ru/actualidad/public_images/2027.01/thumbnail/6b37692e59bf5b584b196b81.jpg",
+      "enlace_original": "https://actualidad-rt.com/actualidad/645728-lukashenko-declara-apoyo-inquebrantable-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
       "destacada": true,
-      "tema": "transporte",
-      "fecha": "Fri, 01 Jan 2027 01:00:32 +0100",
+      "tema": "plena",
+      "fecha": "Fri, 01 Jan 2027 09:03:36 +0000",
       "id": 2
     },
     {
       "categoria": "sociedad",
       "fuente": "https://www.prensa-latina.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Raúl Castro felicita a Cuba por aniversario 68 de la Revolución",
-      "resumen": "La Habana, 31 dic (Prensa Latina) El líder de la Revolución cubana, general de Ejército Raúl Castro, envió hoy un mensaje de felicitación al pueblo de la isla con motivo del aniversario 68 del triunfo revolucionario y la llegada del nuevo año.",
+      "titulo": "Celebran en México aniversario 68 del triunfo de la Revolución cubana",
+      "resumen": "Ciudad de México, 1 ene (Prensa Latina) Trabajadores de la Embajada de Cuba en México celebraron hoy el aniversario 68 del triunfo de la Revolución y la llegada del nuevo año, con la convicción de resistir y vencer frente a la hostilidad estadounidense.",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/raul-castro-felicita-a-cuba-por-aniversario-68-de-la-revolucion/",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/celebran-en-mexico-aniversario-68-del-triunfo-de-la-revolucion-cubana/",
       "destacada": true,
-      "tema": "castro",
-      "fecha": "Fri, 01 Jan 2027 00:55:05 +0000",
+      "tema": "celebran",
+      "fecha": "Fri, 01 Jan 2027 07:49:40 +0000",
       "id": 3
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://actualidad.rt.com",
-      "fuente_tipo": "internacional",
-      "titulo": "Trump firma una nueva medida anticubana",
-      "resumen": "",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Celebran en Panamá aniversario 68 del triunfo de la Revolución cubana",
+      "resumen": "Ciudad de Panamá, 1 ene (Prensa Latina) Integrantes de la embajada de Cuba en Panamá y de su misión estatal celebraron hoy el aniversario 68 del triunfo de la Revolución, coincidente con el comienzo del nuevo año.",
       "imagen_url": "",
-      "enlace_original": "https://actualidad-rt.com/actualidad/645689-trump-abre-nuevo-frente-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/celebran-en-panama-aniversario-68-del-triunfo-de-la-revolucion-cubana/",
       "destacada": true,
-      "tema": "trump",
-      "fecha": "Fri, 01 Jan 2027 00:17:16 +0000",
+      "tema": "celebran",
+      "fecha": "Fri, 01 Jan 2027 07:11:53 +0000",
       "id": 4
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Así captaron las cámaras de un gimnasio de Casablanca, La Habana, el ataque de EE.UU.",
-      "resumen": "",
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba bajo asedio de EEUU, miembros del Congreso dicen NO",
+      "resumen": "Washington, 1 ene (Prensa Latina) Cuba recibe hoy el año 2027 bajo la amenaza de agresión del presidente Donald Trump, pese a la amplia oposición que generó entre miembros del Congreso de Estados Unidos el ataque del 28 de diciembre.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349851-asi-captaron-camaras-gimnasio-casablanca-habana",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/cuba-bajo-asedio-de-eeuu-miembros-del-congreso-dicen-no/",
       "destacada": true,
-      "tema": "captaron",
-      "fecha": "Fri, 01 Jan 2027 00:11:58 +0100",
+      "tema": "asedio",
+      "fecha": "Fri, 01 Jan 2027 07:10:55 +0000",
       "id": 5
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cubalex eleva a 106 los actos de represión en Cuba desde el ataque de EE.UU. al puerto de La Habana",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349849-cubalex-eleva-106-actos-represion-cuba-ataque-eeuu",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Incertidumbre y repudio tras ataque estadounidense a La Habana",
+      "resumen": "Daylenis Faure Wilson, trabajadora de una cafetería local en Casablanca, junto a sus hijos tras el a...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127083-incertidumbre-y-repudio-tras-ataque-estadounidense-a-la-habana.jpg?t=1798733424",
+      "enlace_original": "https://www.cubainformacion.tv/genero/20270101/127083/127083-incertidumbre-y-repudio-tras-ataque-estadounidense-a-la-habana",
       "destacada": false,
-      "tema": "cubalex",
-      "fecha": "Thu, 31 Dec 2026 23:38:32 +0100",
+      "tema": "incertidumbre",
+      "fecha": "Fri, 01 Jan 27 07:00:00 +0100",
       "id": 6
     },
     {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Trump ordena investigar a personas y organizaciones vinculadas al régimen cubano bajo la Ley de Control Comunista",
-      "resumen": "",
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba escribirá otra epopeya, afirman en Vietnam ante agresión de EEUU",
+      "resumen": "Hanói, 1 ene (Prensa Latina) El vicepresidente de la Asociación de Amistad Vietnam-Cuba, Nguyen Viet Thao, afirmó hoy que la isla escribirá una nueva epopeya cuando supere con éxito los riesgos de guerra derivados de la agresión militar de Estados Unidos.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349850-trump-ordena-investigar-personas-organizaciones",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/cuba-escribira-otra-epopeya-afirman-en-vietnam-ante-agresion-de-eeuu/",
       "destacada": false,
-      "tema": "trump",
-      "fecha": "Thu, 31 Dec 2026 23:37:17 +0100",
+      "tema": "escribirá",
+      "fecha": "Fri, 01 Jan 2027 06:40:32 +0000",
       "id": 7
     },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "La Casa Blanca señala a los demócratas que considera defensores del régimen cubano",
+      "titulo": "Cuba, entre los deseos de Año Nuevo de un exfuncionario de Trump",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349846-casa-blanca-senala-democratas-considera-defensores",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349855-cuba-deseos-ano-nuevo-exfuncionario-trump",
       "destacada": false,
-      "tema": "blanca",
-      "fecha": "Thu, 31 Dec 2026 23:27:42 +0100",
+      "tema": "deseos",
+      "fecha": "Fri, 01 Jan 2027 05:07:33 +0100",
       "id": 8
     },
     {
-      "categoria": "politica",
+      "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Demandan al Gobierno de Trump por los plazos de 10 días en cortes de inmigración: ¿Qué deben saber los cubanos?",
+      "titulo": "Trump despide 2026 con todas las opciones abiertas sobre Cuba: ¿Qué viene ahora?",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349591-demandan-al-gobierno-trump-plazos-10-dias-cortes",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349866-trump-despide-2026-todas-opciones-abiertas-cuba",
       "destacada": false,
-      "tema": "demandan",
-      "fecha": "Thu, 31 Dec 2026 23:24:49 +0100",
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 04:44:47 +0100",
       "id": 9
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "El difícil oficio de seguir viviendo",
+      "resumen": "En la casa de Cary conviven tres generaciones, al igual que en muchos hogares cubanos. Cada una tiene su propia visión de la vida, sueños y aspiraciones acorde con la realidad que les ha tocado vivir. Pero, a todas las une la fuerza que solo emana de capear mejor el temporal. The post El difícil ofi",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/el-dificil-oficio-de-seguir-viviendo/",
+      "destacada": false,
+      "tema": "difícil",
+      "fecha": "Fri, 01 Jan 2027 04:31:58 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Crece el rechazo en Estados Unidos al ataque contra Cuba: congresistas exigen pruebas y acciones para frenar a Trump",
+      "resumen": "Senadores, representantes, autoridades locales y organizaciones de la sociedad civil estadounidense continúan cuestionando las justificaciones de la administración de Donald Trump para atacar militarmente a Cuba, mientras aumenta la presión para impedir nuevas acciones militares contra el archipiéla",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/crece-el-rechazo-en-estados-unidos-al-ataque-contra-cuba-congresistas-exigen-pruebas-y-acciones-para-frenar-a-trump/",
+      "destacada": false,
+      "tema": "crece",
+      "fecha": "Fri, 01 Jan 2027 04:18:01 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump nombra a un nuevo embajador ante la ONU en plena crisis con Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349848-trump-nombra-nuevo-embajador-onu-plena-crisis-cuba",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 04:00:10 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Rosa María Payá calcula entre 18 y 36 meses para las primeras elecciones libres en Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349854-rosa-maria-paya-calcula-18-36-meses-primeras",
+      "destacada": false,
+      "tema": "maría",
+      "fecha": "Fri, 01 Jan 2027 03:56:40 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "transporte",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump no descarta enviar tropas a Cuba: «Todas las opciones están abiertas»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349864-trump-descarta-enviar-tropas-cuba-todas-opciones-estan",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 03:54:29 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "EE.UU. amplía las restricciones aéreas en Guantánamo y Cuba mantiene activas zonas peligrosas",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349862-eeuu-amplia-restricciones-aereas-guantanamo-cuba",
+      "destacada": false,
+      "tema": "amplía",
+      "fecha": "Fri, 01 Jan 2027 03:18:31 +0100",
+      "id": 15
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump cree que los Castro se irán de Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349863-trump-cree-castro-iran-cuba",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 03:14:53 +0100",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la Revolución",
+      "resumen": "El General de Ejército, Raúl Castro Ruz, líder al frente de la Revolución, envió hoy un mensaje de felicitación al heroico pueblo de Cuba con motivo del aniversario 68 del triunfo revolucionario y la llegada del nuevo año. The post Raúl Castro felicita al heroico pueblo Cuba por aniversario 68 de la",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/31/raul-castro-felicita-al-heroico-pueblo-cuba-por-aniversario-68-de-la-revolucion/",
+      "destacada": false,
+      "tema": "castro",
+      "fecha": "Fri, 01 Jan 2027 01:37:40 +0000",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Un mejor 2027 es posible",
+      "resumen": "Felicita el General de Ejército Raúl Castro Ruz, líder de la Revolución Cubana, a nuestro querido y heroico pueblo",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261231/un-mejor-2027-es-posible/",
+      "destacada": false,
+      "tema": "mejor",
+      "fecha": "Fri, 01 Jan 2027 01:36:32 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.trabajadores.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Declaración de representantes sindicales del mundo en solidaridad con Cuba",
+      "resumen": "Hacemos un llamado a las trabajadoras y trabajadores del mundo a actuar con firmeza y determinación en las calles, las redes y todos los escenarios posibles en defensa del derecho del pueblo cubano a la paz que merece para su progreso y bienestar.",
+      "imagen_url": "",
+      "enlace_original": "https://www.trabajadores.cu/20261231/declaracion-de-representantes-sindicales-del-mundo-en-solidaridad-con-cuba/",
+      "destacada": false,
+      "tema": "declaración",
+      "fecha": "Fri, 01 Jan 2027 01:07:23 +0000",
+      "id": 19
     },
     {
       "categoria": "sociedad",
@@ -131,20 +261,7 @@
       "destacada": false,
       "tema": "deseo",
       "fecha": "Thu, 31 Dec 26 23:20:00 +0100",
-      "id": 10
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Red de Puerto Rico advierta no permitir más agresiones contra Cuba",
-      "resumen": "San Juan, 31 dic (Prensa Latina) La Red de Puerto Rico en Solidaridad con Cuba, integrada por una treinta de organizaciones, llamó hoy a permanecer alerta ante posibles agresiones contra la nación antillana por parte del presidente de Estados Unidos, Donald Trump.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/red-de-puerto-rico-advierta-no-permitir-mas-agresiones-contra-cuba/",
-      "destacada": false,
-      "tema": "puerto",
-      "fecha": "Thu, 31 Dec 2026 23:16:15 +0000",
-      "id": 11
+      "id": 20
     },
     {
       "categoria": "politica",
@@ -157,20 +274,7 @@
       "destacada": false,
       "tema": "enfermizo",
       "fecha": "Thu, 31 Dec 26 23:15:00 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Funcionario de Trump cuestiona el ataque a Cuba: «No logra nada que nos ayude»",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349845-funcionario-trump-cuestiona-ataque-cuba-logra-nada",
-      "destacada": false,
-      "tema": "funcionario",
-      "fecha": "Thu, 31 Dec 2026 23:13:22 +0100",
-      "id": 13
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -183,20 +287,7 @@
       "destacada": false,
       "tema": "enero",
       "fecha": "Thu, 31 Dec 26 23:12:00 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.prensa-latina.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Angola y Cuba abordan cooperación en la defensa",
-      "resumen": "Luanda, 31 dic (Prensa Latina) El ministro de Defesa Nacional, Antiguos Combatientes y Veteranos de la Patria, Lúcio Amaral, recibió hoy al embajador de Cuba en Angola, Oscar León, con quien abordó la situación político-militar en la isla y la cooperación.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/angola-y-cuba-abordan-cooperacion-en-la-defensa/",
-      "destacada": false,
-      "tema": "angola",
-      "fecha": "Thu, 31 Dec 2026 22:29:37 +0000",
-      "id": 15
+      "id": 22
     },
     {
       "categoria": "politica",
@@ -209,7 +300,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Thu, 31 Dec 2026 22:15:13 +0000",
-      "id": 16
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -222,7 +313,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Thu, 31 Dec 2026 20:00:00 -0500",
-      "id": 17
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -235,7 +326,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Thu, 31 Dec 2026 19:39:16 +0000",
-      "id": 18
+      "id": 25
     },
     {
       "categoria": "salud",
@@ -248,7 +339,7 @@
       "destacada": false,
       "tema": "dirección",
       "fecha": "Thu, 31 Dec 2026 19:26:46 +0000",
-      "id": 19
+      "id": 26
     },
     {
       "categoria": "politica",
@@ -261,7 +352,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Thu, 31 Dec 2026 18:56:51 -0500",
-      "id": 20
+      "id": 27
     },
     {
       "categoria": "politica",
@@ -274,7 +365,20 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Thu, 31 Dec 2026 18:33:51 +0000",
-      "id": 21
+      "id": 28
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://giron.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "La paz, para empezar",
+      "resumen": "La familia cubana ha tenido un año difícil. Lo ha tenido en la mesa, en los hospitales, en las casas donde varias generaciones comparten lo poco y en aquellas desde las cuales los hijos se marcharon buscando una vida mejor. Y ahora también tiene motivos para temer por algo tan elemental como seguir ",
+      "imagen_url": "",
+      "enlace_original": "https://giron.cu/2026/12/31/la-paz-para-empezar/",
+      "destacada": false,
+      "tema": "empezar",
+      "fecha": "Thu, 31 Dec 2026 18:02:19 +0000",
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -287,7 +391,7 @@
       "destacada": false,
       "tema": "repudio",
       "fecha": "Thu, 31 Dec 2026 18:01:36 +0000",
-      "id": 22
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -300,7 +404,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Thu, 31 Dec 2026 17:31:21 +0100",
-      "id": 23
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -313,7 +417,7 @@
       "destacada": false,
       "tema": "contra",
       "fecha": "Thu, 31 Dec 2026 17:17:25 +0000",
-      "id": 24
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -326,7 +430,7 @@
       "destacada": false,
       "tema": "noticiero",
       "fecha": "Thu, 31 Dec 2026 17:00:30 -0500",
-      "id": 25
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -339,7 +443,7 @@
       "destacada": false,
       "tema": "cuánto",
       "fecha": "Thu, 31 Dec 2026 17:00:14 +0100",
-      "id": 26
+      "id": 34
     },
     {
       "categoria": "economia",
@@ -352,7 +456,7 @@
       "destacada": false,
       "tema": "despedir",
       "fecha": "Thu, 31 Dec 2026 16:30:44 +0000",
-      "id": 27
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -365,7 +469,7 @@
       "destacada": false,
       "tema": "fiesta",
       "fecha": "Thu, 31 Dec 2026 16:25:08 +0000",
-      "id": 28
+      "id": 36
     },
     {
       "categoria": "energia",
@@ -378,7 +482,7 @@
       "destacada": false,
       "tema": "noticias",
       "fecha": "Thu, 31 Dec 2026 16:05:30 -0500",
-      "id": 29
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -391,7 +495,7 @@
       "destacada": false,
       "tema": "historia",
       "fecha": "Thu, 31 Dec 2026 15:49:06 +0000",
-      "id": 30
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -404,7 +508,7 @@
       "destacada": false,
       "tema": "actualiza",
       "fecha": "Thu, 31 Dec 2026 15:39:02 +0100",
-      "id": 31
+      "id": 39
     },
     {
       "categoria": "energia",
@@ -417,7 +521,7 @@
       "destacada": false,
       "tema": "apagones",
       "fecha": "Thu, 31 Dec 2026 15:10:33 +0100",
-      "id": 32
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -430,7 +534,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Thu, 31 Dec 2026 14:29:59 +0100",
-      "id": 33
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -443,7 +547,7 @@
       "destacada": false,
       "tema": "resistir",
       "fecha": "Thu, 31 Dec 2026 14:18:02 +0100",
-      "id": 34
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -456,7 +560,20 @@
       "destacada": false,
       "tema": "juventud",
       "fecha": "Thu, 31 Dec 2026 14:12:47 -0500",
-      "id": 35
+      "id": 43
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Fidel desde una nueva dimensión",
+      "resumen": "A 68 años del triunfo de la Revolución, Fidel convoca e inspira. De ahí que los cubanos no acudamos a él como quien se acerca a los museos o a los libros de historia, sino a una figura que trasciende su tiempo y nos sigue acompañando",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-31/fidel-desde-una-nueva-dimension",
+      "destacada": false,
+      "tema": "fidel",
+      "fecha": "Thu, 31 Dec 2026 14:12:11 -0500",
+      "id": 44
     },
     {
       "categoria": "sociedad",
@@ -469,7 +586,7 @@
       "destacada": false,
       "tema": "debacle",
       "fecha": "Thu, 31 Dec 2026 13:58:59 +0000",
-      "id": 36
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -482,7 +599,7 @@
       "destacada": false,
       "tema": "quiere",
       "fecha": "Thu, 31 Dec 26 13:44:00 +0100",
-      "id": 37
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -495,7 +612,7 @@
       "destacada": false,
       "tema": "brillo",
       "fecha": "Thu, 31 Dec 2026 13:42:54 +0000",
-      "id": 38
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -508,7 +625,7 @@
       "destacada": false,
       "tema": "gritar",
       "fecha": "Thu, 31 Dec 2026 13:29:56 +0000",
-      "id": 39
+      "id": 48
     },
     {
       "categoria": "politica",
@@ -521,7 +638,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Thu, 31 Dec 2026 13:12:36 -0500",
-      "id": 40
+      "id": 49
     },
     {
       "categoria": "transporte",
@@ -534,7 +651,7 @@
       "destacada": false,
       "tema": "enviará",
       "fecha": "Thu, 31 Dec 2026 13:07:43 +0100",
-      "id": 41
+      "id": 50
     },
     {
       "categoria": "politica",
@@ -547,7 +664,7 @@
       "destacada": false,
       "tema": "juristas",
       "fecha": "Thu, 31 Dec 2026 13:00:55 +0000",
-      "id": 42
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -560,7 +677,7 @@
       "destacada": false,
       "tema": "contra",
       "fecha": "Thu, 31 Dec 2026 12:22:12 +0000",
-      "id": 43
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -573,7 +690,7 @@
       "destacada": false,
       "tema": "instigación",
       "fecha": "Thu, 31 Dec 2026 12:11:04 +0100",
-      "id": 44
+      "id": 53
     },
     {
       "categoria": "transporte",
@@ -586,7 +703,7 @@
       "destacada": false,
       "tema": "aviones",
       "fecha": "Thu, 31 Dec 2026 11:54:51 +0000",
-      "id": 45
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -599,7 +716,7 @@
       "destacada": false,
       "tema": "defensa",
       "fecha": "Thu, 31 Dec 26 11:51:00 +0100",
-      "id": 46
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -612,7 +729,7 @@
       "destacada": false,
       "tema": "concluye",
       "fecha": "Thu, 31 Dec 2026 11:26:41 +0100",
-      "id": 47
+      "id": 56
     },
     {
       "categoria": "sociedad",
@@ -625,7 +742,7 @@
       "destacada": false,
       "tema": "heridas",
       "fecha": "Thu, 31 Dec 2026 11:17:41 +0000",
-      "id": 48
+      "id": 57
     },
     {
       "categoria": "sociedad",
@@ -638,7 +755,7 @@
       "destacada": false,
       "tema": "ficha",
       "fecha": "Thu, 31 Dec 2026 11:11:11 GMT",
-      "id": 49
+      "id": 58
     },
     {
       "categoria": "sociedad",
@@ -651,7 +768,7 @@
       "destacada": false,
       "tema": "frente",
       "fecha": "Thu, 31 Dec 26 10:23:00 +0100",
-      "id": 50
+      "id": 59
     },
     {
       "categoria": "sociedad",
@@ -664,85 +781,7 @@
       "destacada": false,
       "tema": "manos",
       "fecha": "Thu, 31 Dec 2026 09:12:51 -0500",
-      "id": 51
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "Varias miles de personas marcharon en Madrid para decir &quot;No a la agresión contra Cuba&quot;",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127079-varias-miles-de-personas-marcharon-en-madrid-para-decir-no-a-la-agresion-contra-cuba.jpg?t=1798701993",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261231/127079/127079-varias-miles-de-personas-marcharon-en-madrid-para-decir-no-a-la-agresion-contra-cuba",
-      "destacada": false,
-      "tema": "varias",
-      "fecha": "Thu, 31 Dec 26 08:23:00 +0100",
-      "id": 52
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Felicita Díaz-Canel al «mil veces heroico pueblo de Cuba»",
-      "resumen": "El Presidente Cubano publicó en su cuenta en X un mensaje de felicitación para todo el pueblo cubano",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/cuba/2026-12-31/felicita-diaz-canel-al-mil-veces-heroico-pueblo-de-cuba-31-12-2026-08-12-12",
-      "destacada": false,
-      "tema": "felicita",
-      "fecha": "Thu, 31 Dec 2026 08:12:12 -0500",
-      "id": 53
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "«Morir por la patria es vivir»: comunicado de la Federación de Asociaciones de Cubanos Residentes en España",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127078-morir-por-la-patria-es-vivir-comunicado-de-la-federacion-de-asociaciones-de-cubanos-residentes-en-espana.jpg?t=1798700563",
-      "enlace_original": "https://www.cubainformacion.tv/emigracion/20261231/127078/127078-morir-por-la-patria-es-vivir-comunicado-de-la-federacion-de-asociaciones-de-cubanos-residentes-en-espana",
-      "destacada": false,
-      "tema": "morir",
-      "fecha": "Thu, 31 Dec 26 08:00:00 +0100",
-      "id": 54
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;Kubaren erresistentziaren alde&quot;: movilización en Laudio el 3 de enero, en defensa de la resistencia de Cuba",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127077-kubaren-erresistentziaren-alde-movilizacion-en-laudio-el-3-de-enero-en-defensa-de-la-resistencia-de-cuba.jpg?t=1798699965",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261231/127077/127077-kubaren-erresistentziaren-alde-movilizacion-en-laudio-el-3-de-enero-en-defensa-de-la-resistencia-de-cuba",
-      "destacada": false,
-      "tema": "kubaren",
-      "fecha": "Thu, 31 Dec 26 07:46:00 +0100",
-      "id": 55
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "&quot;Erasoen aurrean, Gora Kuba!”: convocan nuevas movilizaciones el sábado 2 de enero en Bilbo, Donostia, Gasteiz e Iruñea",
-      "resumen": "Cubainformación",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127076-erasoen-aurrean-gora-kuba-convocan-nuevas-movilizaciones-el-sabado-2-de-enero-en-bilbo-donostia-gasteiz-e-irunea.jpg?t=1798698270",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261231/127076/127076-erasoen-aurrean-gora-kuba-convocan-nuevas-movilizaciones-el-sabado-2-de-enero-en-bilbo-donostia-gasteiz-e-irunea",
-      "destacada": false,
-      "tema": "erasoen",
-      "fecha": "Thu, 31 Dec 26 07:18:00 +0100",
-      "id": 56
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://eltoque.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticias de la negociación de Donald Trump con Cuba",
-      "resumen": "La relación entre Estados Unidos y Cuba atraviesa uno de sus momentos más tensos en años, marcada por una combinación de presión económica, sanciones, crisis energética y contactos discretos, de los cuales, en muchos casos, solo se conoce lo que se filtra a la prensa. Desde elTOQUE monitoreamos la e",
-      "imagen_url": "https://media.eltoque.com/cdn-cgi/image/width=1920,quality=75,fit=scale-down,format=auto/https://media.eltoque.com/AP_26166797069886_6957a116f2.jpg",
-      "enlace_original": "https://eltoque.com/noticias-de-la-negociacion-de-donald-trump-con-cuba",
-      "destacada": false,
-      "tema": "noticias",
-      "fecha": "Thu, 31 Dec 2026 07:00:00 GMT",
-      "id": 57
+      "id": 60
     }
   ]
 }
