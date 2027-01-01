@@ -1,72 +1,267 @@
 {
-  "fecha": "2026-12-31",
-  "hora": "19:17",
-  "total": 66,
+  "fecha": "2027-01-01",
+  "hora": "01:02",
+  "total": 57,
   "noticias": [
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Analista geopolítico expone cinco razones por las que el régimen cubano amenaza la seguridad de Europa",
+      "titulo": "Trump desempolva una ley de la Guerra Fría para investigar los vínculos con el régimen cubano",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349814-analista-geopolitico-expone-cinco-razones-regimen",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349852-trump-desempolva-ley-guerra-fria-investigar-vinculos",
       "destacada": true,
-      "tema": "tipo_cambio",
-      "fecha": "Thu, 31 Dec 2026 19:23:31 +0100",
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 01:13:03 +0100",
       "id": 1
     },
     {
-      "categoria": "sociedad",
+      "categoria": "transporte",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Rolling Stone examina la influencia del magnate cubano Pepe Fanjul en la política de Trump hacia Cuba",
+      "titulo": "Florida estrena nuevas leyes este 1 de enero: Lo que deben saber los cubanos que viven en el estado",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349815-rolling-stone-examina-influencia-magnate-cubano-pepe",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349560-florida-estrena-nuevas-leyes-este-1-enero-deben",
       "destacada": true,
-      "tema": "rolling",
-      "fecha": "Thu, 31 Dec 2026 19:11:23 +0100",
+      "tema": "transporte",
+      "fecha": "Fri, 01 Jan 2027 01:00:32 +0100",
       "id": 2
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Lara Trump defiende el ataque a Cuba: «Uno de los objetivos era, al parecer, Mar-a-Lago»",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Raúl Castro felicita a Cuba por aniversario 68 de la Revolución",
+      "resumen": "La Habana, 31 dic (Prensa Latina) El líder de la Revolución cubana, general de Ejército Raúl Castro, envió hoy un mensaje de felicitación al pueblo de la isla con motivo del aniversario 68 del triunfo revolucionario y la llegada del nuevo año.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/raul-castro-felicita-a-cuba-por-aniversario-68-de-la-revolucion/",
+      "destacada": true,
+      "tema": "castro",
+      "fecha": "Fri, 01 Jan 2027 00:55:05 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://actualidad.rt.com",
+      "fuente_tipo": "internacional",
+      "titulo": "Trump firma una nueva medida anticubana",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349810-lara-trump-defiende-ataque-cuba-objetivos-era-al",
+      "enlace_original": "https://actualidad-rt.com/actualidad/645689-trump-abre-nuevo-frente-cuba?utm_source=rss&utm_medium=rss&utm_campaign=all",
       "destacada": true,
       "tema": "trump",
-      "fecha": "Thu, 31 Dec 2026 18:55:08 +0100",
-      "id": 3
+      "fecha": "Fri, 01 Jan 2027 00:17:16 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Así captaron las cámaras de un gimnasio de Casablanca, La Habana, el ataque de EE.UU.",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349851-asi-captaron-camaras-gimnasio-casablanca-habana",
+      "destacada": true,
+      "tema": "captaron",
+      "fecha": "Fri, 01 Jan 2027 00:11:58 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Cubalex eleva a 106 los actos de represión en Cuba desde el ataque de EE.UU. al puerto de La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349849-cubalex-eleva-106-actos-represion-cuba-ataque-eeuu",
+      "destacada": false,
+      "tema": "cubalex",
+      "fecha": "Thu, 31 Dec 2026 23:38:32 +0100",
+      "id": 6
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump ordena investigar a personas y organizaciones vinculadas al régimen cubano bajo la Ley de Control Comunista",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349850-trump-ordena-investigar-personas-organizaciones",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Thu, 31 Dec 2026 23:37:17 +0100",
+      "id": 7
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Casa Blanca señala a los demócratas que considera defensores del régimen cubano",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349846-casa-blanca-senala-democratas-considera-defensores",
+      "destacada": false,
+      "tema": "blanca",
+      "fecha": "Thu, 31 Dec 2026 23:27:42 +0100",
+      "id": 8
     },
     {
       "categoria": "politica",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Jueza de Miami obliga al Gobierno a probar que un cubano detenido por ICE es peligroso: qué significa para los detenidos que piden fianza",
+      "titulo": "Demandan al Gobierno de Trump por los plazos de 10 días en cortes de inmigración: ¿Qué deben saber los cubanos?",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e199894-s27061-nid349809-jueza-miami-obliga-al-gobierno-probar-cubano",
-      "destacada": true,
-      "tema": "jueza",
-      "fecha": "Thu, 31 Dec 2026 18:41:12 +0100",
-      "id": 4
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349591-demandan-al-gobierno-trump-plazos-10-dias-cortes",
+      "destacada": false,
+      "tema": "demandan",
+      "fecha": "Thu, 31 Dec 2026 23:24:49 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Un deseo para 2027",
+      "resumen": "Cristóbal León Campos - Cubainformación.- A las y los camaradas de ayer y hoy Mirar de frente la ll...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127088-un-deseo-para-2027.jpg?t=1798755609",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261231/127088/127088-un-deseo-para-2027",
+      "destacada": false,
+      "tema": "deseo",
+      "fecha": "Thu, 31 Dec 26 23:20:00 +0100",
+      "id": 10
     },
     {
       "categoria": "politica",
       "fuente": "https://www.prensa-latina.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Más diputados argentinos solicitan juicio político a presidente Milei",
-      "resumen": "Buenos Aires, 31 dic (Prensa Latina) Una docena de legisladores rubricaron la ampliación del pedido de juicio político al presidente Javier Milei impulsada por el diputado nacional Juan Marino, por plegarse al mandatario Donald Trump en su alevosa e ilegítima agresión contra Cuba.",
+      "titulo": "Red de Puerto Rico advierta no permitir más agresiones contra Cuba",
+      "resumen": "San Juan, 31 dic (Prensa Latina) La Red de Puerto Rico en Solidaridad con Cuba, integrada por una treinta de organizaciones, llamó hoy a permanecer alerta ante posibles agresiones contra la nación antillana por parte del presidente de Estados Unidos, Donald Trump.",
       "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/mas-diputados-argentinos-solicitan-juicio-politico-a-presidente-milei/",
-      "destacada": true,
-      "tema": "diputados",
-      "fecha": "Thu, 31 Dec 2026 18:34:48 +0000",
-      "id": 5
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/red-de-puerto-rico-advierta-no-permitir-mas-agresiones-contra-cuba/",
+      "destacada": false,
+      "tema": "puerto",
+      "fecha": "Thu, 31 Dec 2026 23:16:15 +0000",
+      "id": 11
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Pese al enfermizo empeño imperialista por destruirla, la Revolución Cubana cumple 68 años",
+      "resumen": "Desde el primero de enero de 1959 (incluso antes), los diferentes (y sin embargo iguales) gobiernos ...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127087-pese-al-enfermizo-empeno-imperialista-por-destruirla-la-revolucion-cubana-cumple-68-anos.jpg?t=1798755354",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261231/127087/127087-pese-al-enfermizo-empeno-imperialista-por-destruirla-la-revolucion-cubana-cumple-68-anos",
+      "destacada": false,
+      "tema": "enfermizo",
+      "fecha": "Thu, 31 Dec 26 23:15:00 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Funcionario de Trump cuestiona el ataque a Cuba: «No logra nada que nos ayude»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349845-funcionario-trump-cuestiona-ataque-cuba-logra-nada",
+      "destacada": false,
+      "tema": "funcionario",
+      "fecha": "Thu, 31 Dec 2026 23:13:22 +0100",
+      "id": 13
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cubainformacion.tv",
+      "fuente_tipo": "oficial",
+      "titulo": "Cuba 1 de enero de 1959 a espaldas de 1 de enero de 2027, y aquí no se rinde nadie",
+      "resumen": "1 de enero de 1959, no podemos olvidar, y el enemigo no olvida, fue la elevación de la clase obrera ...",
+      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127086-cuba-1-de-enero-de-1959-a-espaldas-de-1-de-enero-de-2027-y-aqui-no-se-rinde-nadie.jpg?t=1798755175",
+      "enlace_original": "https://www.cubainformacion.tv/la-columna/20261231/127086/127086-cuba-1-de-enero-de-1959-a-espaldas-de-1-de-enero-de-2027-y-aqui-no-se-rinde-nadie",
+      "destacada": false,
+      "tema": "enero",
+      "fecha": "Thu, 31 Dec 26 23:12:00 +0100",
+      "id": 14
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.prensa-latina.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Angola y Cuba abordan cooperación en la defensa",
+      "resumen": "Luanda, 31 dic (Prensa Latina) El ministro de Defesa Nacional, Antiguos Combatientes y Veteranos de la Patria, Lúcio Amaral, recibió hoy al embajador de Cuba en Angola, Oscar León, con quien abordó la situación político-militar en la isla y la cooperación.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/angola-y-cuba-abordan-cooperacion-en-la-defensa/",
+      "destacada": false,
+      "tema": "angola",
+      "fecha": "Thu, 31 Dec 2026 22:29:37 +0000",
+      "id": 15
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.radiocubana.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Díaz-Canel: “Ni las amenazas ni los peligros han terminado, pero estamos en mejores condiciones para enfrentar el futuro” (+ Video)",
+      "resumen": "A mis queridos compatriotas: Ante todo, gracias. Gracias por la ejemplar resistencia al castigo colectivo que se ha impuesto a todo el pueblo cubano en este año que termina y por la inspiradora alegría que han sostenido en sus horas más oscuras. Sí, 2026 fue un año duro, doloroso, amargo y tremendam",
+      "imagen_url": "",
+      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/diaz-canel-ni-las-amenazas-ni-los-peligros-han-terminado-pero-estamos-en-mejores-condiciones-para-enfrentar-el-futuro-video/",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Thu, 31 Dec 2026 22:15:13 +0000",
+      "id": 16
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Noticiero de Radio Martí 8:00 PM",
+      "resumen": "Un resumen de las noticias más importantes de Cuba y el mundo.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/487997.html",
+      "destacada": false,
+      "tema": "noticiero",
+      "fecha": "Thu, 31 Dec 2026 20:00:00 -0500",
+      "id": 17
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Habana cultural, un año para recordar",
+      "resumen": "Festivales, bienales, aniversarios y homenajes marcaron la agenda cultural de la capital durante 2026, un año en el que la creación artística también dialogó con la memoria histórica y la vida de sus comunidades La entrada La Habana cultural, un año para recordar se publicó primero en Tribuna de La ",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/la-habana-cultural-un-ano-para-recordar/",
+      "destacada": false,
+      "tema": "habana",
+      "fecha": "Thu, 31 Dec 2026 19:39:16 +0000",
+      "id": 18
+    },
+    {
+      "categoria": "salud",
+      "fuente": "https://www.tribuna.cu/",
+      "fuente_tipo": "alternativa",
+      "titulo": "Dirección General de Salud de La Habana visita Hospital Universitario General Calixto García",
+      "resumen": "Este recorrido reafirma la importancia del acompañamiento permanente, la supervisión de los servicios asistenciales y el compromiso de los equipos de Salud con una atención oportuna, humana y de calidad, también durante las jornadas festivas y de fin de año La entrada Dirección General de Salud de L",
+      "imagen_url": "",
+      "enlace_original": "https://www.tribuna.cu/direccion-general-de-salud-de-la-habana-visita-hospital-universitario-general-calixto-garcia/",
+      "destacada": false,
+      "tema": "dirección",
+      "fecha": "Thu, 31 Dec 2026 19:26:46 +0000",
+      "id": 19
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Trump ordena investigar vínculos con el régimen cubano bajo la Ley de Control Comunista",
+      "resumen": "El presidente Donald Trump ordenó al Departamento de Justicia de EEUU investigar a personas y organizaciones vinculadas al régimen cubano bajo la Ley de Control Comunista de 1954, días después de una operación estadounidense contra objetivos militares en La Habana.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/trump-ordena-investigar-vinculos-con-el-regimen-cubano-bajo-la-ley-de-control-comunista/488882.html",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Thu, 31 Dec 2026 18:56:51 -0500",
+      "id": 20
     },
     {
       "categoria": "politica",
@@ -79,59 +274,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Thu, 31 Dec 2026 18:33:51 +0000",
-      "id": 6
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Experto Hugo Acha sostiene que los drones mostrados por EE.UU. son «de ataque», pero ve pronto para saber si el programa cubano quedó neutralizado",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349808-experto-hugo-acha-sostiene-drones-mostrados-eeuu-son",
-      "destacada": false,
-      "tema": "experto",
-      "fecha": "Thu, 31 Dec 2026 18:19:08 +0100",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "«Arregla tu país primero»: Cubano estalla contra los extranjeros que opinan sobre Cuba tras el ataque de EE.UU.",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u65722-e65722-s27065-nid349807-arregla-pais-primero-cubano-estalla-contra",
-      "destacada": false,
-      "tema": "arregla",
-      "fecha": "Thu, 31 Dec 2026 18:18:50 +0100",
-      "id": 8
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Embajador en México: Cuba dispuesta a relación civilizada con EEUU",
-      "resumen": "Ciudad de México, 31 dic (Prensa Latina) Cuba mantiene hoy su disposición a tener una relación civilizada con Estados Unidos, afirmó el embajador de la isla en México, Eugenio Martínez, al añadir que lo que su país no admite es “una negociación bajo sometimiento”.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/embajador-en-mexico-cuba-dispuesta-a-relacion-civilizada-con-eeuu/",
-      "destacada": false,
-      "tema": "embajador",
-      "fecha": "Thu, 31 Dec 2026 18:17:49 +0000",
-      "id": 9
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://giron.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "La paz, para empezar",
-      "resumen": "La familia cubana ha tenido un año difícil. Lo ha tenido en la mesa, en los hospitales, en las casas donde varias generaciones comparten lo poco y en aquellas desde las cuales los hijos se marcharon buscando una vida mejor. Y ahora también tiene motivos para temer por algo tan elemental como seguir ",
-      "imagen_url": "",
-      "enlace_original": "https://giron.cu/2026/12/31/la-paz-para-empezar/",
-      "destacada": false,
-      "tema": "empezar",
-      "fecha": "Thu, 31 Dec 2026 18:02:19 +0000",
-      "id": 10
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -144,98 +287,7 @@
       "destacada": false,
       "tema": "repudio",
       "fecha": "Thu, 31 Dec 2026 18:01:36 +0000",
-      "id": 11
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "CNN: La CIA evaluó que los drones fabricados en Cuba no podían llegar a EE.UU. y que había recelos en el régimen",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e43231-s27061-nid349769-cnn-cia-evaluo-drones-fabricados-cuba-podian-llegar",
-      "destacada": false,
-      "tema": "evaluó",
-      "fecha": "Thu, 31 Dec 2026 18:00:49 +0100",
-      "id": 12
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Díaz-Canel alerta de posibles nuevos ataques de EE.UU. durante el aniversario de la Revolución",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349787-diaz-canel-alerta-posibles-nuevas-acciones-eeuu",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Thu, 31 Dec 2026 17:41:39 +0100",
-      "id": 13
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "«Te va a perseguir por el resto de tu vida»: Yordenis Ugás lanza una dura advertencia a los artistas y deportistas cubanos que callan",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u65722-e65722-s27065-nid349804-te-perseguir-resto-vida-yordenis-ugas-lanza-dura",
-      "destacada": false,
-      "tema": "perseguir",
-      "fecha": "Thu, 31 Dec 2026 17:41:36 +0100",
-      "id": 14
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "¿Cómo enviar paquetes a Cuba tras el ataque de EE.UU.? Agencias de Florida recomiendan una alternativa",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2026-12-31-u1-e135253-s27061-nid349806-enviar-paquetes-cuba-tras-ataque-eeuu-agencias",
-      "destacada": false,
-      "tema": "enviar",
-      "fecha": "Thu, 31 Dec 2026 17:39:56 +0100",
-      "id": 15
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Instan a Dominicana a defender soberanía de Cuba sin subordinación",
-      "resumen": "Santo Domingo, 31 dic (Prensa Latina) El articulista dominicano Fausto Herrera Catalino sostuvo hoy que las relaciones de cooperación con Estados Unidos no deben implicar subordinación política ni renuncia a la defensa de la soberanía de Cuba y la autodeterminación de los pueblos.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/instan-a-dominicana-a-defender-soberania-de-cuba-sin-subordinacion/",
-      "destacada": false,
-      "tema": "instan",
-      "fecha": "Thu, 31 Dec 2026 17:33:24 +0000",
-      "id": 16
-    },
-    {
-      "categoria": "salud",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Díaz-Canel: “Ni las amenazas ni los peligros han terminado, pero estamos en mejores condiciones para enfrentar el futuro” (+ Video)",
-      "resumen": "Miro el año que comienza con la esperanza serena de quien conoce la fuerza de este pueblo. Que este sea un año de más unidad, porque la patria se construye sumando. De más trabajo honesto, que es la forma más alta de patriotismo. De más creadores, más maestros, más científicos, más médicos, más mano",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/31/diaz-canel-ni-las-amenazas-ni-los-peligros-han-terminado-pero-estamos-en-mejores-condiciones-para-enfrentar-el-futuro-video/",
-      "destacada": false,
-      "tema": "canel",
-      "fecha": "Thu, 31 Dec 2026 17:32:53 +0000",
-      "id": 17
-    },
-    {
-      "categoria": "salud",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cubanos en China celebran aniversario 68 del triunfo de la Revolución",
-      "resumen": "Beijing, 1 ene (Prensa Latina) Cubanos residentes y del cuerpo diplomático acreditado en China saludaron hoy el aniversario 68 del triunfo de la Revolución y reafirmaron su compromiso con la defensa de la Patria, la soberanía nacional y la continuidad del proceso revolucionario.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2026/12/31/cubanos-en-china-celebran-aniversario-68-del-triunfo-de-la-revolucion/",
-      "destacada": false,
-      "tema": "cubanos",
-      "fecha": "Thu, 31 Dec 2026 17:32:22 +0000",
-      "id": 18
+      "id": 22
     },
     {
       "categoria": "sociedad",
@@ -248,7 +300,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Thu, 31 Dec 2026 17:31:21 +0100",
-      "id": 19
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -261,20 +313,20 @@
       "destacada": false,
       "tema": "contra",
       "fecha": "Thu, 31 Dec 2026 17:17:25 +0000",
-      "id": 20
+      "id": 24
     },
     {
-      "categoria": "politica",
-      "fuente": "https://www.tribuna.cu/",
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
       "fuente_tipo": "alternativa",
-      "titulo": "Sentir el compromiso de un momento histórico",
-      "resumen": "En el contexto del Día Nacional de la Defensa correspondiente a esta semana, el Presidente del Consejo de Defensa Nacional, Miguel Díaz-Canel Bermúdez, visitó el Consejo de Defensa de Zona “Víbora”, ubicado en el municipio capitalino de Diez de Octubre La entrada Sentir el compromiso de un momento h",
+      "titulo": "Noticiero de Radio Martí 5:00 PM",
+      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
       "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/sentir-el-compromiso-de-un-momento-historico/",
+      "enlace_original": "https://www.martinoticias.com/a/487991.html",
       "destacada": false,
-      "tema": "sentir",
-      "fecha": "Thu, 31 Dec 2026 17:10:06 +0000",
-      "id": 21
+      "tema": "noticiero",
+      "fecha": "Thu, 31 Dec 2026 17:00:30 -0500",
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -287,7 +339,7 @@
       "destacada": false,
       "tema": "cuánto",
       "fecha": "Thu, 31 Dec 2026 17:00:14 +0100",
-      "id": 22
+      "id": 26
     },
     {
       "categoria": "economia",
@@ -300,7 +352,7 @@
       "destacada": false,
       "tema": "despedir",
       "fecha": "Thu, 31 Dec 2026 16:30:44 +0000",
-      "id": 23
+      "id": 27
     },
     {
       "categoria": "sociedad",
@@ -313,20 +365,20 @@
       "destacada": false,
       "tema": "fiesta",
       "fecha": "Thu, 31 Dec 2026 16:25:08 +0000",
-      "id": 24
+      "id": 28
     },
     {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Cuba en la voz de sus deportistas",
-      "resumen": "Atletas cubanos ante el artero e ilegal ataque del actual gobierno estadounidense el pasado 28 de diciembre contra Cuba reafirman su defensa de la paz, la soberanía y la Patria, desde el beisbol, el boxeo y el deporte paralímpico. The post Cuba en la voz de sus deportistas first appeared on Cubadeba",
+      "categoria": "energia",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Las Noticias Como Son",
+      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
       "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/31/cuba-en-la-voz-de-sus-deportistas/",
+      "enlace_original": "https://www.martinoticias.com/a/487983.html",
       "destacada": false,
-      "tema": "deportistas",
-      "fecha": "Thu, 31 Dec 2026 15:54:50 +0000",
-      "id": 25
+      "tema": "noticias",
+      "fecha": "Thu, 31 Dec 2026 16:05:30 -0500",
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -339,7 +391,7 @@
       "destacada": false,
       "tema": "historia",
       "fecha": "Thu, 31 Dec 2026 15:49:06 +0000",
-      "id": 26
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -352,20 +404,7 @@
       "destacada": false,
       "tema": "actualiza",
       "fecha": "Thu, 31 Dec 2026 15:39:02 +0100",
-      "id": 27
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La tradicional carrera San Silvestre despidió este jueves el calendario deportivo cubano de 2026",
-      "resumen": "La tradicional carrera San Silvestre despidió este jueves el calendario deportivo cubano con una fiesta de resistencia y entusiasmo popular, animada por corredores que tomaron las calles alrededor de la Ciudad Deportiva capitalina. La competencia tuvo como vencedores a Rodney Estévez, integrante del",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2026/12/31/la-tradicional-carrera-san-silvestre-despidio-este-jueves-el-calendario-deportivo-cubano-de-2026/",
-      "destacada": false,
-      "tema": "tradicional",
-      "fecha": "Thu, 31 Dec 2026 15:18:13 +0000",
-      "id": 28
+      "id": 31
     },
     {
       "categoria": "energia",
@@ -378,7 +417,7 @@
       "destacada": false,
       "tema": "apagones",
       "fecha": "Thu, 31 Dec 2026 15:10:33 +0100",
-      "id": 29
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -391,7 +430,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Thu, 31 Dec 2026 14:29:59 +0100",
-      "id": 30
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -404,46 +443,20 @@
       "destacada": false,
       "tema": "resistir",
       "fecha": "Thu, 31 Dec 2026 14:18:02 +0100",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Despliegue militar y policial en Cuba busca intimidar al pueblo, advierten analistas",
-      "resumen": "Entre rumores de bombardeo y soldados armados en las esquinas, Cuba vuelve a medir el pulso de su propia vulnerabilidad. Tres voces miran el despliegue militar desde ángulos distintos, pero coinciden en lo esencial: el miedo es para la población.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/despliegue-militar-y-policial-en-cuba-busca-intimidar-al-pueblo-advierten-analistas/488880.html",
-      "destacada": false,
-      "tema": "despliegue",
-      "fecha": "Thu, 31 Dec 2026 14:04:49 -0500",
-      "id": 32
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "\"Tengo que pasarla solo\": la Navidad de un joven cubano",
-      "resumen": "\"Mi mamá está afuera, mi papá está muerto… tengo que pasarla solo\". A sus 26 años, este joven cubano dice que para él la Navidad es \"un simple fin de año\" y que en muchas mesas no habrá comida.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/tengo-que-pasarla-solo-la-navidad-de-un-joven-cubano/486627.html",
-      "destacada": false,
-      "tema": "tengo",
-      "fecha": "Thu, 31 Dec 2026 14:00:00 -0500",
-      "id": 33
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Cuba al Día",
-      "resumen": "El periodista Mario Pentón conecta cada día con sus invitados dentro y fuera de Cuba, en este espacio destinado a actualizar y analizar la temática cubana. Lunes a viernes a las 2 pm.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/487969.html",
-      "destacada": false,
-      "tema": "",
-      "fecha": "Thu, 31 Dec 2026 14:00:00 -0500",
       "id": 34
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "La juventud del mundo está con Cuba",
+      "resumen": "Con la participación de 150 organizaciones juveniles y estudiantiles de más de 60 países, se ratificó este jueves durante el Foro juvenil virtual Todas las voces con Cuba, el rechazo internacional a la agresión imperialista&nbsp;",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-31/la-juventud-del-mundo-esta-con-cuba-31-12-2026-14-12-47",
+      "destacada": false,
+      "tema": "juventud",
+      "fecha": "Thu, 31 Dec 2026 14:12:47 -0500",
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -456,19 +469,6 @@
       "destacada": false,
       "tema": "debacle",
       "fecha": "Thu, 31 Dec 2026 13:58:59 +0000",
-      "id": 35
-    },
-    {
-      "categoria": "energia",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Un año que cabe en las manos de un pueblo",
-      "resumen": "En casa, una maestra prepara sus clases mientras espera que la electricidad vuelva. En un hospital, alguien consuela mientras busca la manera de resolver la urgencia que provoca un medicamento que no llegó a Cuba a tiempo. Un campesino calcula cuánto puede sembrar con los recursos que tiene. En una ",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2026/12/31/un-ano-que-cabe-en-las-manos-de-un-pueblo/",
-      "destacada": false,
-      "tema": "manos",
-      "fecha": "Thu, 31 Dec 2026 13:48:49 +0000",
       "id": 36
     },
     {
@@ -511,6 +511,19 @@
       "id": 39
     },
     {
+      "categoria": "politica",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Díaz-Canel destaca la solidaridad de diversos líderes con Cuba",
+      "resumen": "«Líderes diversos, con los que he tenido comunicación en estos días, han expresado franca solidaridad con Cuba ante el escenario de cruenta agresión»",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/mundo/2026-12-31/diaz-canel-destaca-la-solidaridad-de-diversos-lideres-con-cuba-31-12-2026-13-12-36",
+      "destacada": false,
+      "tema": "canel",
+      "fecha": "Thu, 31 Dec 2026 13:12:36 -0500",
+      "id": 40
+    },
+    {
       "categoria": "transporte",
       "fuente": "https://www.diariodecuba.com",
       "fuente_tipo": "alternativa",
@@ -521,7 +534,7 @@
       "destacada": false,
       "tema": "enviará",
       "fecha": "Thu, 31 Dec 2026 13:07:43 +0100",
-      "id": 40
+      "id": 41
     },
     {
       "categoria": "politica",
@@ -534,33 +547,7 @@
       "destacada": false,
       "tema": "juristas",
       "fecha": "Thu, 31 Dec 2026 13:00:55 +0000",
-      "id": 41
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Opositor cubano Manuel Cuesta Morúa bajo vigilancia policial tras más de dos días detenido",
-      "resumen": "El opositor cubano Manuel Cuesta Morúa fue liberado en La Habana tras más de dos días detenido, con una multa de 7.000 pesos y bajo vigilancia de la Seguridad del Estado.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/liberan-al-opositor-cubano-manuel-cuesta-mor%c3%baa-con-una-multa-y-bajo-vigilancia-policial/488878.html",
-      "destacada": false,
-      "tema": "opositor",
-      "fecha": "Thu, 31 Dec 2026 12:58:55 -0500",
       "id": 42
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Militarización y aumento de represión en Cuba inquieta a América Latina",
-      "resumen": "América Latina sigue con expectativa los acontecimientos en Cuba, donde este jueves se intensificó la presencia militar con vehículos blindados, soldados armados y equipos de defensa desplegados en puntos estratégicos de La Habana tras los ataques estadounidenses contra instalaciones militares",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/lat-al-dia_123126_radio-marti-mp3/488877.html",
-      "destacada": false,
-      "tema": "militarización",
-      "fecha": "Thu, 31 Dec 2026 12:29:31 -0500",
-      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -573,7 +560,7 @@
       "destacada": false,
       "tema": "contra",
       "fecha": "Thu, 31 Dec 2026 12:22:12 +0000",
-      "id": 44
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -586,20 +573,7 @@
       "destacada": false,
       "tema": "instigación",
       "fecha": "Thu, 31 Dec 2026 12:11:04 +0100",
-      "id": 45
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 12:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/487965.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Thu, 31 Dec 2026 12:00:00 -0500",
-      "id": 46
+      "id": 44
     },
     {
       "categoria": "transporte",
@@ -612,7 +586,7 @@
       "destacada": false,
       "tema": "aviones",
       "fecha": "Thu, 31 Dec 2026 11:54:51 +0000",
-      "id": 47
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -625,7 +599,7 @@
       "destacada": false,
       "tema": "defensa",
       "fecha": "Thu, 31 Dec 26 11:51:00 +0100",
-      "id": 48
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -638,7 +612,7 @@
       "destacada": false,
       "tema": "concluye",
       "fecha": "Thu, 31 Dec 2026 11:26:41 +0100",
-      "id": 49
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -651,7 +625,7 @@
       "destacada": false,
       "tema": "heridas",
       "fecha": "Thu, 31 Dec 2026 11:17:41 +0000",
-      "id": 50
+      "id": 48
     },
     {
       "categoria": "sociedad",
@@ -664,7 +638,7 @@
       "destacada": false,
       "tema": "ficha",
       "fecha": "Thu, 31 Dec 2026 11:11:11 GMT",
-      "id": 51
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -677,7 +651,20 @@
       "destacada": false,
       "tema": "frente",
       "fecha": "Thu, 31 Dec 26 10:23:00 +0100",
-      "id": 52
+      "id": 50
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Un año que cabe en las manos de un pueblo",
+      "resumen": "Un año duro, marcado por la crisis y la presión externa, pero sostenido por millones de cubanos que siguen haciendo desde lo cotidiano; así se despide el 2026 y así se recibe un 2027 que también será exigente",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-31/un-ano-que-cabe-en-las-manos-de-un-pueblo-31-12-2026-09-12-51",
+      "destacada": false,
+      "tema": "manos",
+      "fecha": "Thu, 31 Dec 2026 09:12:51 -0500",
+      "id": 51
     },
     {
       "categoria": "sociedad",
@@ -690,6 +677,19 @@
       "destacada": false,
       "tema": "varias",
       "fecha": "Thu, 31 Dec 26 08:23:00 +0100",
+      "id": 52
+    },
+    {
+      "categoria": "politica",
+      "fuente": "https://www.granma.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Felicita Díaz-Canel al «mil veces heroico pueblo de Cuba»",
+      "resumen": "El Presidente Cubano publicó en su cuenta en X un mensaje de felicitación para todo el pueblo cubano",
+      "imagen_url": "",
+      "enlace_original": "http://www.granma.cu/cuba/2026-12-31/felicita-diaz-canel-al-mil-veces-heroico-pueblo-de-cuba-31-12-2026-08-12-12",
+      "destacada": false,
+      "tema": "felicita",
+      "fecha": "Thu, 31 Dec 2026 08:12:12 -0500",
       "id": 53
     },
     {
@@ -733,32 +733,6 @@
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "El embajador de Cuba en España, tajante ante el ataque de Trump: &quot;Vamos a resistir&quot;",
-      "resumen": "Diario Público",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127074-el-embajador-de-cuba-en-espana-tajante-ante-el-ataque-de-trump-vamos-a-resistir.jpg?t=1798697350",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261231/127074/127074-el-embajador-de-cuba-en-espana-tajante-ante-el-ataque-de-trump-vamos-a-resistir",
-      "destacada": false,
-      "tema": "embajador",
-      "fecha": "Thu, 31 Dec 26 07:08:00 +0100",
-      "id": 57
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "iViva Cuba Libre!: Con Filo",
-      "resumen": "Foto: Heydy Montes de Oca.",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127073-iviva-cuba-libre-con-filo.jpg?t=1798697053",
-      "enlace_original": "https://www.cubainformacion.tv/contra-cuba/20261231/127073/127073-iviva-cuba-libre-con-filo",
-      "destacada": false,
-      "tema": "iviva",
-      "fecha": "Thu, 31 Dec 26 07:02:00 +0100",
-      "id": 58
-    },
-    {
-      "categoria": "sociedad",
       "fuente": "https://eltoque.com",
       "fuente_tipo": "alternativa",
       "titulo": "Noticias de la negociación de Donald Trump con Cuba",
@@ -768,98 +742,7 @@
       "destacada": false,
       "tema": "noticias",
       "fecha": "Thu, 31 Dec 2026 07:00:00 GMT",
-      "id": 59
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cubainformacion.tv",
-      "fuente_tipo": "oficial",
-      "titulo": "“En consonancia con la tradición histórica del pueblo uruguayo”, cientos se manifestaron en Montevideo contra el ataque de EEUU contra Cuba",
-      "resumen": "Marcelo Abdala denunció que el bloqueo se convirtió “en una forma de genocidio a plazos”; mediante...",
-      "imagen_url": "https://www.cubainformacion.tv/storage/portadas/2026/12/127072-en-consonancia-con-la-tradicion-historica-del-pueblo-uruguayo-cientos-se-manifestaron-en-montevideo-contra-el-ataque-de-eeuu-contra-cuba.jpg?t=1798696878",
-      "enlace_original": "https://www.cubainformacion.tv/solidaridad/20261231/127072/127072-en-consonancia-con-la-tradicion-historica-del-pueblo-uruguayo-cientos-se-manifestaron-en-montevideo-contra-el-ataque-de-eeuu-contra-cuba",
-      "destacada": false,
-      "tema": "consonancia",
-      "fecha": "Thu, 31 Dec 26 06:59:00 +0100",
-      "id": 60
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Más de 390 representantes sindicales apoyan a Cuba tras agresión estadounidense",
-      "resumen": "Cuba es un faro de América, Cuba va a vencer, Cuba no es una amenaza para Estados Unidos, fueron algunas de las frases más repetidas en la videoconferencia celebrada en la Central de Trabajadores de Cuba este 30 de diciembre para condenar la agresión militar estadounidense a nuestro país",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/mas-de-390-representantes-sindicales-apoyan-a-cuba-tras-agresion-estadounidense/",
-      "destacada": false,
-      "tema": "representantes",
-      "fecha": "Thu, 31 Dec 2026 00:37:37 +0000",
-      "id": 61
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "La mayor protesta en la historia de Los Ángeles en defensa de Cuba, tendencia que se repite en todo EE. UU.",
-      "resumen": "Impulsada por el comité «Hands-off Cuba» (Manos fuera de Cuba) de Los Ángeles como respuesta de emergencia ante un posible nuevo ataque militar estadounidense contra la isla, una coalición de tres docenas de organizaciones se unió en la mayor protesta de este tipo en la historia de Los Ángeles",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/la-mayor-protesta-en-la-historia-de-los-angeles-en-defensa-de-cuba-tendencia-que-se-repite-en-ee-uu/",
-      "destacada": false,
-      "tema": "mayor",
-      "fecha": "Wed, 30 Dec 2026 21:18:53 +0000",
-      "id": 62
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.tribuna.cu/",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ministra de Justicia intercambia con trabajadores del sector en La Habana",
-      "resumen": "La ministra de Justicia, Rosabel Gamón Verde, realizó este miércoles una visita a la Unidad Notarial ubicada en las calles J y 23, en el municipio capitalino de Plaza de la Revolución, donde sostuvo un intercambio con los trabajadores del lugar como parte del seguimiento a los servicios que se brind",
-      "imagen_url": "",
-      "enlace_original": "https://www.tribuna.cu/ministra-de-justicia-intercambia-con-trabajadores-del-sector-en-la-habana/",
-      "destacada": false,
-      "tema": "ministra",
-      "fecha": "Wed, 30 Dec 2026 21:17:26 +0000",
-      "id": 63
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "ILWU condena agresión militar contra Cuba y exige ayuda humanitaria",
-      "resumen": "El sindicato estadounidense de estibadores y trabajadores de almacenes expresó su solidaridad con los trabajadores cubanos, defendió el derecho de la Isla a la autodeterminación y reclamó el diálogo entre ambos gobiernos para impedir nuevas acciones militares",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/ilwu-condena-agresion-militar-contra-cuba-y-exige-ayuda-humanitaria/",
-      "destacada": false,
-      "tema": "condena",
-      "fecha": "Wed, 30 Dec 2026 20:48:17 +0000",
-      "id": 64
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "CTC en Santiago de Cuba reafirma compromisos para 2027",
-      "resumen": "Así lo comentó a Trabajadores el secretario general de la organización proletaria aquí, Orlando Beltrán Minier",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261230/ctc-en-santiago-de-cuba-reafirma-compromisos-para-2027/",
-      "destacada": false,
-      "tema": "santiago",
-      "fecha": "Wed, 30 Dec 2026 20:37:31 +0000",
-      "id": 65
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.radiocubana.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "De Cuba, “Criterio compartido”: espacio que se construye entre todos",
-      "resumen": "Al evaluar los resultados del programa “Criterio compartido”, el primer secretario del Comité Central del Partido y presidente de la República de Cuba, Miguel Díaz-Canel Bermúdez, llamó la atención sobre la acogida que ha tenido en el pueblo como lo evidenciaron las 372 llamadas recibidas en solo 7 ",
-      "imagen_url": "",
-      "enlace_original": "https://www.radiocubana.cu/destacados-en-el-portal-de-la-radio/de-cuba-criterio-compartido-espacio-que-se-construye-entre-todos/",
-      "destacada": false,
-      "tema": "criterio",
-      "fecha": "Wed, 30 Dec 2026 19:38:11 +0000",
-      "id": 66
+      "id": 57
     }
   ]
 }
