@@ -1,46 +1,176 @@
 {
-  "fecha": "2027-01-01",
-  "hora": "23:02",
-  "total": 62,
+  "fecha": "2027-01-02",
+  "hora": "04:13",
+  "total": 57,
   "noticias": [
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Las cinco exigencias de Donald Trump al régimen cubano ante la amenaza de un nuevo ataque militar",
-      "resumen": "",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Embajador en Brasil destaca ejemplo de Cuba para América Latina",
+      "resumen": "Brasilia, 1 ene (Prensa Latina) El embajador de Cuba en Brasil, Víctor Cairo, afirmó hoy que la defensa de su país ante las amenazas y la agresión de Estados Unidos representa también la dignidad de América Latina y el Caribe.",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349942-cinco-exigencias-donald-trump-al-regimen-cubano",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/embajador-en-brasil-destaca-ejemplo-de-cuba-para-america-latina-2/",
       "destacada": true,
-      "tema": "cinco",
-      "fecha": "Fri, 01 Jan 2027 23:24:31 +0100",
+      "tema": "embajador",
+      "fecha": "Sat, 02 Jan 2027 03:52:02 +0000",
       "id": 1
     },
     {
       "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Diputados mexicanos rechazan cualquier intento de agresión a Cuba",
+      "resumen": "Ciudad de México, 1 ene (Prensa Latina) El Grupo de Hermandad México-Cuba de la Cámara de Diputados rechazó hoy cualquier intento de agresión contra la isla y exigió el fin del bloqueo estadounidense, en una declaratoria por el aniversario 68 de la Revolución.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/diputados-mexicanos-rechazan-cualquier-intento-de-agresion-a-cuba/",
+      "destacada": true,
+      "tema": "diputados",
+      "fecha": "Sat, 02 Jan 2027 03:28:43 +0000",
+      "id": 2
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Conmemoran en Nicaragua aniversario 68 de la Revolución Cubana",
+      "resumen": "Managua, 1 ene (Prensa Latina) La comunidad de cubanos residentes en Nicaragua junto a amigos de la isla y miembros de la misión estatal aquí, celebraron hoy el aniversario 68 del triunfo de la Revolución.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/conmemoran-en-nicaragua-aniversario-68-de-la-revolucion-cubana/",
+      "destacada": true,
+      "tema": "conmemoran",
+      "fecha": "Sat, 02 Jan 2027 03:09:10 +0000",
+      "id": 3
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.prensa-latina.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Brasileños reafirman solidaridad con Cuba y su Revolución",
+      "resumen": "Brasilia, 1 ene (Prensa Latina) Varias voces brasileñas reafirmaron hoy la solidaridad con Cuba y destacaron el legado de su Revolución, durante un acto político-cultural, por el aniversario 68 del triunfo de ese proceso, en la Embajada de la isla aquí.",
+      "imagen_url": "",
+      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/brasilenos-reafirman-solidaridad-con-cuba-y-su-revolucion/",
+      "destacada": true,
+      "tema": "brasileños",
+      "fecha": "Sat, 02 Jan 2027 03:05:38 +0000",
+      "id": 4
+    },
+    {
+      "categoria": "economia",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "La Casa Blanca difunde una encuesta de McLaughlin con un 57 % de apoyo a ataques aéreos limitados en Cuba",
+      "titulo": "El dólar vuelve a subir en Cuba: así cierra el mercado informal la primera jornada del año",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199894-s27061-nid349940-casa-blanca-difunde-encuesta-mclaughlin-57-apoyo",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-02-u1-e209395-s27061-nid349955-dolar-vuelve-subir-cuba-asi-cierra-mercado-informal",
       "destacada": true,
-      "tema": "blanca",
-      "fecha": "Fri, 01 Jan 2027 23:02:05 +0100",
-      "id": 2
+      "tema": "tipo_cambio",
+      "fecha": "Sat, 02 Jan 2027 02:24:21 +0100",
+      "id": 5
+    },
+    {
+      "categoria": "energia",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Inauguran en Artemisa nuevo parque fotovoltaico",
+      "resumen": "Dedicado al aniversario 68 del triunfo de la Revolución Cubana, este Primero de Enero en el municipio artemiseño de Candelaria quedó inaugurado el parque fotovoltaico Tabaco Rubio, con 5 megawatts (MW) de potencia y 2 de energía acumulada, el número 22 de un proyecto de colaboración con la isla de l",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/inauguran-en-artemisa-nuevo-parque-fotovoltaico/",
+      "destacada": false,
+      "tema": "inauguran",
+      "fecha": "Sat, 02 Jan 2027 02:22:03 +0000",
+      "id": 6
+    },
+    {
+      "categoria": "economia",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "Pagan fianza de más de 12,000 dólares por Steven Mylrea, el piloto canadiense que sobrevoló La Habana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-02-u1-e209395-s27061-nid349952-pagan-fianza-12000-dolares-steven-mylrea-piloto",
+      "destacada": false,
+      "tema": "tipo_cambio",
+      "fecha": "Sat, 02 Jan 2027 01:49:23 +0100",
+      "id": 7
     },
     {
       "categoria": "sociedad",
       "fuente": "https://www.cibercuba.com",
       "fuente_tipo": "alternativa",
-      "titulo": "EE.UU. prepara una posible segunda ronda de ataques contra Cuba, revela The Wall Street Journal",
+      "titulo": "Trump afirma a NBC que contempla nuevas acciones militares contra Cuba y niega discrepancias con JD Vance",
       "resumen": "",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349939-eeuu-prepara-posible-segunda-ronda-ataques-contra",
-      "destacada": true,
-      "tema": "prepara",
-      "fecha": "Fri, 01 Jan 2027 22:55:13 +0100",
-      "id": 3
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-02-u1-e199894-s27061-nid349954-trump-afirma-nbc-contempla-nuevas-acciones-militares",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Sat, 02 Jan 2027 01:48:18 +0100",
+      "id": 8
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "El canciller argentino responde con ironía a las críticas por los drones de Cuba: «Hola \"Carli\", buen año y buenas fuentes»",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-02-u1-e199894-s27061-nid349953-canciller-argentino-responde-ironia-criticas-drones",
+      "destacada": false,
+      "tema": "canciller",
+      "fecha": "Sat, 02 Jan 2027 01:24:40 +0100",
+      "id": 9
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Trump y las mentiras del poder",
+      "resumen": "Trump en su soberbia del poder miente escandalosamente. No es, sin embargo, el único responsable de la agresión a Cuba. Lo es también el Congreso de los EEUU, con su silencio cómplice y las mentiras durante más de 60 años contra Cuba, la maquinaria de la propaganda para imponer el bloqueo. The post ",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/opinion/2027/01/01/trump-y-las-mentiras-del-poder/",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Sat, 02 Jan 2027 01:02:31 +0000",
+      "id": 10
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "American Airlines amplía hasta el 6 de enero el plazo para cambiar sin cargo los vuelos a Cuba",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-02-u1-e199291-s27061-nid349937-american-airlines-amplia-6-enero-plazo-cambiar-cargo",
+      "destacada": false,
+      "tema": "american",
+      "fecha": "Sat, 02 Jan 2027 01:01:23 +0100",
+      "id": 11
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.cibercuba.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "«Estoy desesperada»: cubana de Florida teme que deporten a su esposo a la República Centroafricana",
+      "resumen": "",
+      "imagen_url": "",
+      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-02-u1-e199291-s27061-nid349935-estoy-desesperada-cubana-florida-teme-deporten",
+      "destacada": false,
+      "tema": "estoy",
+      "fecha": "Sat, 02 Jan 2027 00:45:22 +0100",
+      "id": 12
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Trump ordena nueva oleada de ataques contra Irán",
+      "resumen": "Estados Unidos lanzó una nueva ronda de ataques aéreos contra Irán, informó New York Post el 1 de enero (hora de EE.UU.) citando a una fuente familiarizada con el asunto. The post Trump ordena nueva oleada de ataques contra Irán first appeared on Cubadebate.",
+      "imagen_url": "",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/trump-ordena-nueva-oleada-de-ataques-contra-iran/",
+      "destacada": false,
+      "tema": "trump",
+      "fecha": "Fri, 01 Jan 2027 23:20:15 +0000",
+      "id": 13
     },
     {
       "categoria": "transporte",
@@ -50,10 +180,10 @@
       "resumen": "La Aviación Civil Cubana reafirmó este 31 de diciembre que la seguridad operacional constituye un principio fundamental e irrenunciable, según destacó la Corporación de la Aviación Cubana S.A.(CACSA) en la red social Facebook La entrada Reafirma Aviación Civil Cubana seguridad operacional se publicó",
       "imagen_url": "",
       "enlace_original": "https://www.tribuna.cu/reafirma-aviacion-civil-cubana-seguridad-operacional/",
-      "destacada": true,
+      "destacada": false,
       "tema": "reafirma",
       "fecha": "Fri, 01 Jan 2027 22:52:17 +0000",
-      "id": 4
+      "id": 14
     },
     {
       "categoria": "sociedad",
@@ -63,23 +193,10 @@
       "resumen": "El Observatorio de Medios de Cubadebate identificó 17 casos de desinformación, contenidos manipulados y afirmaciones no demostradas durante las últimas 48 horas, entre el 30 de diciembre de 2026 y el 1 de enero de 2027. El balance incorpora nuevas falsedades y actualizaciones de casos detectados ant",
       "imagen_url": "",
       "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/fakes-news-contra-cuba-publicados-en-las-ultimas-24-horas/",
-      "destacada": true,
+      "destacada": false,
       "tema": "fakes",
       "fecha": "Fri, 01 Jan 2027 22:42:49 +0000",
-      "id": 5
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Ortega y Murillo felicitan a Raúl Castro y Díaz-Canel por el 1 de enero sin mencionar el ataque de EE.UU.",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209395-s27061-nid349936-ortega-murillo-felicitan-raul-castro-diaz-canel-1",
-      "destacada": false,
-      "tema": "ortega",
-      "fecha": "Fri, 01 Jan 2027 22:40:47 +0100",
-      "id": 6
+      "id": 15
     },
     {
       "categoria": "sociedad",
@@ -92,20 +209,7 @@
       "destacada": false,
       "tema": "desmiente",
       "fecha": "Fri, 01 Jan 2027 22:29:53 +0000",
-      "id": 7
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Asume gobernadora de Cusco, Perú,  que rechaza ataque a Cuba",
-      "resumen": "Lima, 1 ene (Prensa Latina) La nueva gobernadora de la región peruana sur-andina de Cusco, Verónica Mendoza, quien en reciente declaración rechazó el ataque militar de Estados Unidos contra Cuba, asumió hoy el cargo en una ceremonia con música y ritual andinos.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/asume-gobernadora-de-cusco-peru-que-rechaza-ataque-a-cuba/",
-      "destacada": false,
-      "tema": "asume",
-      "fecha": "Fri, 01 Jan 2027 22:25:13 +0000",
-      "id": 8
+      "id": 16
     },
     {
       "categoria": "energia",
@@ -118,33 +222,20 @@
       "destacada": false,
       "tema": "difícil",
       "fecha": "Fri, 01 Jan 2027 22:20:58 +0000",
-      "id": 9
+      "id": 17
     },
     {
       "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Manuel Marrero: «Al pueblo cubano, defensor de la vida y la paz, ninguna amenaza le impedirá celebrar en familia»",
-      "resumen": "",
+      "fuente": "http://www.cubadebate.cu",
+      "fuente_tipo": "oficial",
+      "titulo": "Dan a conocer la Letra del año 2027",
+      "resumen": "Un grupo de sacerdotes cubanos de la religión Yoruba dio a conocer en la madrugada de este primero de enero la Letra del año, algunos consejos para enfrentar el nuevo período que comienza. La ceremonia, donde se reúnen practicantes consagrados de gran experiencia consagrados al culto de Ifá es una d",
       "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349926-manuel-marrero-al-pueblo-cubano-defensor-vida-paz",
+      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/dan-a-conocer-la-letra-del-ano-2027/",
       "destacada": false,
-      "tema": "manuel",
-      "fecha": "Fri, 01 Jan 2027 21:55:38 +0100",
-      "id": 10
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Congresista de EE.UU. advierte que ataques a Cuba podrían seguir hasta que caiga el régimen",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e209363-s27061-nid349925-congresista-eeuu-advierte-ataques-cuba-podrian",
-      "destacada": false,
-      "tema": "congresista",
-      "fecha": "Fri, 01 Jan 2027 21:48:48 +0100",
-      "id": 11
+      "tema": "conocer",
+      "fecha": "Fri, 01 Jan 2027 22:00:54 +0000",
+      "id": 18
     },
     {
       "categoria": "salud",
@@ -157,20 +248,7 @@
       "destacada": false,
       "tema": "ciencia",
       "fecha": "Fri, 01 Jan 2027 21:46:17 +0000",
-      "id": 12
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Marco Rubio canta «Fireball» de Pitbull en la fiesta de fin de año de Trump en Mar-a-Lago, en plena crisis con Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349932-marco-rubio-canta-fireball-pitbull-fiesta-fin-ano",
-      "destacada": false,
-      "tema": "marco",
-      "fecha": "Fri, 01 Jan 2027 21:36:18 +0100",
-      "id": 13
+      "id": 19
     },
     {
       "categoria": "politica",
@@ -183,20 +261,7 @@
       "destacada": false,
       "tema": "relatora",
       "fecha": "Fri, 01 Jan 2027 21:36:07 +0000",
-      "id": 14
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.cibercuba.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "La FAA prorroga hasta el 3 de enero la restricción de vuelos de EE.UU. sobre el oriente de Cuba",
-      "resumen": "",
-      "imagen_url": "",
-      "enlace_original": "https://www.cibercuba.com/noticias/2027-01-01-u1-e199894-s27061-nid349934-faa-prorroga-3-enero-restriccion-vuelos-eeuu-oriente",
-      "destacada": false,
-      "tema": "prorroga",
-      "fecha": "Fri, 01 Jan 2027 21:33:18 +0100",
-      "id": 15
+      "id": 20
     },
     {
       "categoria": "sociedad",
@@ -209,7 +274,7 @@
       "destacada": false,
       "tema": "mensaje",
       "fecha": "Fri, 01 Jan 27 21:30:00 +0100",
-      "id": 16
+      "id": 21
     },
     {
       "categoria": "sociedad",
@@ -222,7 +287,20 @@
       "destacada": false,
       "tema": "inauguran",
       "fecha": "Fri, 01 Jan 2027 21:15:09 +0000",
-      "id": 17
+      "id": 22
+    },
+    {
+      "categoria": "sociedad",
+      "fuente": "https://www.martinoticias.com",
+      "fuente_tipo": "alternativa",
+      "titulo": "La Barbacoa de Pepe",
+      "resumen": "La Barbacoa de Pepe es un muestrario de la nostalgia cubana con datos y curiosidades de los temas más variados, para la audiencia cubana. También trataremos temas internacionales y locales, siempre con el fin de educar al Cubano de la Isla. Con la elocuencia de Pepe Forte.",
+      "imagen_url": "",
+      "enlace_original": "https://www.martinoticias.com/a/488074.html",
+      "destacada": false,
+      "tema": "barbacoa",
+      "fecha": "Fri, 01 Jan 2027 21:00:00 -0500",
+      "id": 23
     },
     {
       "categoria": "sociedad",
@@ -235,59 +313,7 @@
       "destacada": false,
       "tema": "muchos",
       "fecha": "Fri, 01 Jan 2027 20:59:05 +0000",
-      "id": 18
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "El 1ro de enero de 1959 inmortalizado en carteles y portadas de revistas (+ Fotos)",
-      "resumen": "El triunfo de la Revolución cubana el primero de enero de 1959 inspiró una rica producción gráfica —carteles, portadas de revistas, caricaturas y fotografías— que celebró, visual y artísticamente, el acontecimiento revolucionario y su impacto en América Latina. The post El 1ro de enero de 1959 inmor",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/el-1ro-de-enero-de-1959-inmortalizado-en-carteles-y-portadas-de-revistas-fotos/",
-      "destacada": false,
-      "tema": "enero",
-      "fecha": "Fri, 01 Jan 2027 20:45:07 +0000",
-      "id": 19
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.prensa-latina.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Ataque a Cuba es una amenaza a la región, advierte poeta peruano",
-      "resumen": "Lima, 1 ene (Prensa Latina) El reciente ataque y las amenazas de Estados Unidos implican una amenaza a los demás países latinoamericanos, advirtió hoy el notable poeta y lingüista peruano, Marco Martos.",
-      "imagen_url": "",
-      "enlace_original": "https://www.prensa-latina.cu/2027/01/01/ataque-a-cuba-es-una-amenaza-a-la-region-advierte-poeta-peruano/",
-      "destacada": false,
-      "tema": "ataque",
-      "fecha": "Fri, 01 Jan 2027 20:28:58 +0000",
-      "id": 20
-    },
-    {
-      "categoria": "politica",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Secretario de MeRA25 Izquierda Unida expresa su solidaridad con Cuba y su presidente",
-      "resumen": "El secretario de MeRA25 Izquierda Unida, Yanis Varoufakis, envió una carta al presidente de Cuba, Miguel Díaz-Canel, en la que expresa su inquebrantable solidaridad con él; pero, sobre todo, con el pueblo de la nación caribeña en nombre también de la organización que dirige. The post Secretario de M",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/secretario-de-mera25-izquierda-unida-expresa-su-solidaridad-con-cuba-y-su-presidente/",
-      "destacada": false,
-      "tema": "secretario",
-      "fecha": "Fri, 01 Jan 2027 19:40:23 +0000",
-      "id": 21
-    },
-    {
-      "categoria": "transporte",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Sabor y tradición: Helado de choco plátano, roscón de yuca y hamburguesa con vegetales",
-      "resumen": "Silvia Mayra comparte una reflexión sobre la historia de la cocina cubana, las dificultades de abastecimiento y el valor de conservar las tradiciones culinarias. En esta edición propone tres recetas para aprovechar ingredientes disponibles: hamburguesa con vegetales, roscón de yuca y helado de choco",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/especiales/2027/01/01/sabor-y-tradicion-helado-de-choco-platano-roscon-de-yuca-y-hamburguesa-con-vegetales/",
-      "destacada": false,
-      "tema": "sabor",
-      "fecha": "Fri, 01 Jan 2027 19:11:38 +0000",
-      "id": 22
+      "id": 24
     },
     {
       "categoria": "sociedad",
@@ -300,7 +326,7 @@
       "destacada": false,
       "tema": "muestra",
       "fecha": "Fri, 01 Jan 27 19:01:00 +0100",
-      "id": 23
+      "id": 25
     },
     {
       "categoria": "sociedad",
@@ -313,32 +339,6 @@
       "destacada": false,
       "tema": "régimen",
       "fecha": "Fri, 01 Jan 2027 18:56:06 +0000",
-      "id": 24
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Bienvenida mundial al 2027 con fuegos artificiales y luces (+Fotos)",
-      "resumen": "Con una mezcla de fuegos artificiales, luces, música y tradiciones, según la región del Planeta, el mundo le dio la bienvenida al 2027. The post Bienvenida mundial al 2027 con fuegos artificiales y luces (+Fotos) first appeared on Cubadebate.",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/bienvenida-mundial-al-2027-con-fuegos-artificiales-y-luces-fotos/",
-      "destacada": false,
-      "tema": "bienvenida",
-      "fecha": "Fri, 01 Jan 2027 18:21:38 +0000",
-      "id": 25
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "http://www.cubadebate.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Dan a conocer la Letra del año 2027",
-      "resumen": "Un grupo de sacerdotes cubanos de la religión Yoruba dio a conocer en la madrugada de este primero de enero la Letra del año, algunos consejos para enfrentar el nuevo período que comienza. La ceremonia, donde se reúnen practicantes consagrados de gran experiencia consagrados al culto de Ifá es una d",
-      "imagen_url": "",
-      "enlace_original": "http://www.cubadebate.cu/noticias/2027/01/01/dan-a-conocer-la-letra-del-ano-2027/",
-      "destacada": false,
-      "tema": "conocer",
-      "fecha": "Fri, 01 Jan 2027 18:07:54 +0000",
       "id": 26
     },
     {
@@ -355,19 +355,6 @@
       "id": 27
     },
     {
-      "categoria": "politica",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Trump defiende su estrategia militar en Cuba, Venezuela e Irán en un mensaje de fin de año",
-      "resumen": "El presidente Donald Trump señaló que ningún militar estadounidense murió en las operaciones en Cuba y Venezuela durante 2026, al compartir una gráfica que compara las cifras de fallecidos en acciones militares recientes con las de guerras anteriores.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/trump-destaca-que-ning%c3%ban-militar-estadounidense-muri%c3%b3-en-las-operaciones-en-cuba-y-venezuela/488950.html",
-      "destacada": false,
-      "tema": "trump",
-      "fecha": "Fri, 01 Jan 2027 17:31:57 -0500",
-      "id": 28
-    },
-    {
       "categoria": "sociedad",
       "fuente": "https://www.diariodecuba.com",
       "fuente_tipo": "alternativa",
@@ -378,7 +365,7 @@
       "destacada": false,
       "tema": "cierra",
       "fecha": "Fri, 01 Jan 2027 17:15:25 +0100",
-      "id": 29
+      "id": 28
     },
     {
       "categoria": "sociedad",
@@ -391,7 +378,7 @@
       "destacada": false,
       "tema": "comienza",
       "fecha": "Fri, 01 Jan 2027 17:10:24 +0000",
-      "id": 30
+      "id": 29
     },
     {
       "categoria": "sociedad",
@@ -404,20 +391,7 @@
       "destacada": false,
       "tema": "crece",
       "fecha": "Fri, 01 Jan 2027 17:01:39 +0000",
-      "id": 31
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Noticiero de Radio Martí 5:00 PM",
-      "resumen": "Noticiero Radio Martí presenta los hechos que hacen noticia en Cuba y el mundo.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488067.html",
-      "destacada": false,
-      "tema": "noticiero",
-      "fecha": "Fri, 01 Jan 2027 17:00:30 -0500",
-      "id": 32
+      "id": 30
     },
     {
       "categoria": "sociedad",
@@ -430,7 +404,7 @@
       "destacada": false,
       "tema": "recibió",
       "fecha": "Fri, 01 Jan 2027 16:33:13 +0000",
-      "id": 33
+      "id": 31
     },
     {
       "categoria": "sociedad",
@@ -443,20 +417,7 @@
       "destacada": false,
       "tema": "asfixia",
       "fecha": "Fri, 01 Jan 2027 16:01:29 -0500",
-      "id": 34
-    },
-    {
-      "categoria": "energia",
-      "fuente": "https://www.martinoticias.com",
-      "fuente_tipo": "alternativa",
-      "titulo": "Las Noticias Como Son",
-      "resumen": "Una discusión dinámica y a fondo de las principales noticias del acontecer diario de Cuba y el mundo, con la conducción de los periodistas Amado Gil y José Luis Ramos. De lunes a viernes a las 4 pm.",
-      "imagen_url": "",
-      "enlace_original": "https://www.martinoticias.com/a/488053.html",
-      "destacada": false,
-      "tema": "noticias",
-      "fecha": "Fri, 01 Jan 2027 16:00:30 -0500",
-      "id": 35
+      "id": 32
     },
     {
       "categoria": "sociedad",
@@ -469,7 +430,7 @@
       "destacada": false,
       "tema": "castro",
       "fecha": "Fri, 01 Jan 2027 15:50:01 +0000",
-      "id": 36
+      "id": 33
     },
     {
       "categoria": "sociedad",
@@ -482,7 +443,7 @@
       "destacada": false,
       "tema": "letra",
       "fecha": "Fri, 01 Jan 2027 15:15:23 +0100",
-      "id": 37
+      "id": 34
     },
     {
       "categoria": "sociedad",
@@ -495,7 +456,7 @@
       "destacada": false,
       "tema": "alertas",
       "fecha": "Fri, 01 Jan 2027 14:32:08 +0000",
-      "id": 38
+      "id": 35
     },
     {
       "categoria": "sociedad",
@@ -508,7 +469,7 @@
       "destacada": false,
       "tema": "erasoen",
       "fecha": "Fri, 01 Jan 27 14:00:00 +0100",
-      "id": 39
+      "id": 36
     },
     {
       "categoria": "sociedad",
@@ -521,7 +482,7 @@
       "destacada": false,
       "tema": "habana",
       "fecha": "Fri, 01 Jan 2027 13:57:53 +0100",
-      "id": 40
+      "id": 37
     },
     {
       "categoria": "sociedad",
@@ -534,7 +495,7 @@
       "destacada": false,
       "tema": "peligro",
       "fecha": "Fri, 01 Jan 27 13:48:00 +0100",
-      "id": 41
+      "id": 38
     },
     {
       "categoria": "sociedad",
@@ -547,7 +508,7 @@
       "destacada": false,
       "tema": "tenemos",
       "fecha": "Fri, 01 Jan 27 13:47:00 +0100",
-      "id": 42
+      "id": 39
     },
     {
       "categoria": "sociedad",
@@ -560,7 +521,7 @@
       "destacada": false,
       "tema": "interrupción",
       "fecha": "Fri, 01 Jan 27 13:46:00 +0100",
-      "id": 43
+      "id": 40
     },
     {
       "categoria": "sociedad",
@@ -573,7 +534,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 27 13:39:00 +0100",
-      "id": 44
+      "id": 41
     },
     {
       "categoria": "sociedad",
@@ -586,7 +547,7 @@
       "destacada": false,
       "tema": "recientes",
       "fecha": "Fri, 01 Jan 27 13:33:00 +0100",
-      "id": 45
+      "id": 42
     },
     {
       "categoria": "sociedad",
@@ -599,7 +560,7 @@
       "destacada": false,
       "tema": "archivo",
       "fecha": "Fri, 01 Jan 2027 13:28:25 +0000",
-      "id": 46
+      "id": 43
     },
     {
       "categoria": "sociedad",
@@ -612,7 +573,7 @@
       "destacada": false,
       "tema": "cierres",
       "fecha": "Fri, 01 Jan 2027 13:27:18 +0100",
-      "id": 47
+      "id": 44
     },
     {
       "categoria": "politica",
@@ -625,7 +586,7 @@
       "destacada": false,
       "tema": "amenazas",
       "fecha": "Fri, 01 Jan 27 13:18:00 +0100",
-      "id": 48
+      "id": 45
     },
     {
       "categoria": "sociedad",
@@ -638,7 +599,7 @@
       "destacada": false,
       "tema": "conmemora",
       "fecha": "Fri, 01 Jan 27 13:14:00 +0100",
-      "id": 49
+      "id": 46
     },
     {
       "categoria": "sociedad",
@@ -651,7 +612,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 2027 13:13:02 +0000",
-      "id": 50
+      "id": 47
     },
     {
       "categoria": "sociedad",
@@ -664,7 +625,7 @@
       "destacada": false,
       "tema": "exitoso",
       "fecha": "Fri, 01 Jan 2027 13:00:10 +0100",
-      "id": 51
+      "id": 48
     },
     {
       "categoria": "transporte",
@@ -677,7 +638,7 @@
       "destacada": false,
       "tema": "canel",
       "fecha": "Fri, 01 Jan 2027 12:23:47 +0100",
-      "id": 52
+      "id": 49
     },
     {
       "categoria": "sociedad",
@@ -690,7 +651,7 @@
       "destacada": false,
       "tema": "merece",
       "fecha": "Fri, 01 Jan 2027 12:00:00 GMT",
-      "id": 53
+      "id": 50
     },
     {
       "categoria": "sociedad",
@@ -703,7 +664,7 @@
       "destacada": false,
       "tema": "muerte",
       "fecha": "Fri, 01 Jan 2027 11:23:51 +0000",
-      "id": 54
+      "id": 51
     },
     {
       "categoria": "economia",
@@ -716,7 +677,7 @@
       "destacada": false,
       "tema": "acuerdas",
       "fecha": "Fri, 01 Jan 2027 11:01:24 +0100",
-      "id": 55
+      "id": 52
     },
     {
       "categoria": "sociedad",
@@ -729,7 +690,7 @@
       "destacada": false,
       "tema": "castro",
       "fecha": "Fri, 01 Jan 2027 10:49:41 +0000",
-      "id": 56
+      "id": 53
     },
     {
       "categoria": "sociedad",
@@ -742,20 +703,7 @@
       "destacada": false,
       "tema": "trump",
       "fecha": "Fri, 01 Jan 2027 10:29:00 +0100",
-      "id": 57
-    },
-    {
-      "categoria": "politica",
-      "fuente": "https://www.granma.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Trump desata Cacería de Brujas contra quienes se oponen a su bombardeo a La Habana",
-      "resumen": "Para tratar de frenar el fuerte rechazo que el ilegal bombardeo efectuado contra Cuba el pasado 28 de diciembre ha provocado en los Estados Unidos, el presidente Trump ordenó al Departamento de Justicia de Estados Unidos investigar a personas y organizaciones vinculadas al régimen comunista de Cuba ",
-      "imagen_url": "",
-      "enlace_original": "http://www.granma.cu/mundo/2027-01-01/trump-desata-caceria-de-brujas-contra-quienes-se-oponen-a-su-bombardeo-a-la-habana-01-01-2027-10-01-41",
-      "destacada": false,
-      "tema": "trump",
-      "fecha": "Fri, 01 Jan 2027 10:01:41 -0500",
-      "id": 58
+      "id": 54
     },
     {
       "categoria": "sociedad",
@@ -768,7 +716,7 @@
       "destacada": false,
       "tema": "soberana",
       "fecha": "Fri, 01 Jan 2027 10:01:25 -0500",
-      "id": 59
+      "id": 55
     },
     {
       "categoria": "sociedad",
@@ -781,33 +729,20 @@
       "destacada": false,
       "tema": "santa",
       "fecha": "Fri, 01 Jan 2027 09:01:18 -0500",
-      "id": 60
+      "id": 56
     },
     {
-      "categoria": "sociedad",
+      "categoria": "politica",
       "fuente": "https://www.trabajadores.cu",
       "fuente_tipo": "oficial",
-      "titulo": "Un mejor 2027 es posible",
-      "resumen": "Felicita el General de Ejército Raúl Castro Ruz, líder de la Revolución Cubana, a nuestro querido y heroico pueblo",
+      "titulo": "Díaz-Canel: “Ni las amenazas ni los peligros han terminado, pero estamos en mejores condiciones para enfrentar el futuro” (+ Video)",
+      "resumen": "Miguel Díaz-Canel, Primer Secretario del Comité Central del Partido Comunista de Cuba y Presidente de la República, envió felicitaciones al pueblo cubano por el nuevo año 2027",
       "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261231/un-mejor-2027-es-posible/",
+      "enlace_original": "https://www.trabajadores.cu/20261231/diaz-canel-ni-las-amenazas-ni-los-peligros-han-terminado-pero-estamos-en-mejores-condiciones-para-enfrentar-el-futuro/",
       "destacada": false,
-      "tema": "mejor",
-      "fecha": "Fri, 01 Jan 2027 01:36:32 +0000",
-      "id": 61
-    },
-    {
-      "categoria": "sociedad",
-      "fuente": "https://www.trabajadores.cu",
-      "fuente_tipo": "oficial",
-      "titulo": "Declaración de representantes sindicales del mundo en solidaridad con Cuba",
-      "resumen": "Hacemos un llamado a las trabajadoras y trabajadores del mundo a actuar con firmeza y determinación en las calles, las redes y todos los escenarios posibles en defensa del derecho del pueblo cubano a la paz que merece para su progreso y bienestar.",
-      "imagen_url": "",
-      "enlace_original": "https://www.trabajadores.cu/20261231/declaracion-de-representantes-sindicales-del-mundo-en-solidaridad-con-cuba/",
-      "destacada": false,
-      "tema": "declaración",
-      "fecha": "Fri, 01 Jan 2027 01:07:23 +0000",
-      "id": 62
+      "tema": "canel",
+      "fecha": "Fri, 01 Jan 2027 04:16:55 +0000",
+      "id": 57
     }
   ]
 }
